@@ -1,0 +1,101 @@
+import type { DefCampo, Rol } from "@/lib/admin";
+
+/**
+ * Registro central de lo que el panel puede editar. Cada entidad define su tabla, el rol mínimo,
+ * los campos del formulario y las rutas públicas que se regeneran al guardar.
+ * Agregar un campo editable = agregarlo aquí (y a la tabla en Supabase).
+ */
+export type Entidad = { tabla: string; rol: Rol; campos: DefCampo[]; revalidar: string[]; unico?: boolean; orden?: string };
+const SI_NO = (n: string, e: string): DefCampo => ({ nombre: n, etiqueta: e, tipo: "booleano" });
+const ID = (ej: string): DefCampo => ({ nombre: "id", etiqueta: "Identificador web (minúsculas y guiones)", tipo: "texto", requerido: true, ayuda: `Ej.: ${ej}. Cambiarlo cambia la dirección de la página.` });
+
+export const ENTIDADES = {
+  servicios: {
+    tabla: "servicios", rol: "admin", revalidar: ["/", "/servicios", "/servicios/[id]"], orden: "orden",
+    campos: [
+      { nombre: "nombre", etiqueta: "Nombre", tipo: "texto", requerido: true },
+      ID("termografia → /servicios/termografia"),
+      { nombre: "imagen_url", etiqueta: "Fotografía", tipo: "imagen", ancho: "completo" },
+      { nombre: "corto", etiqueta: "Resumen (tarjetas)", tipo: "texto", ancho: "completo" },
+      { nombre: "titulo", etiqueta: "Título de la portada", tipo: "texto", ancho: "completo" },
+      { nombre: "intro", etiqueta: "Introducción", tipo: "area" },
+      { nombre: "aplica", etiqueta: "Dónde aplica (uno por línea)", tipo: "lista" },
+      { nombre: "entrega", etiqueta: "Qué recibe el cliente (uno por línea)", tipo: "lista" },
+      { nombre: "normas", etiqueta: "Normas (una por línea)", tipo: "lista" },
+      { nombre: "beneficios", etiqueta: "Beneficios (JSON)", tipo: "json", ayuda: '[{"t":"Título","d":"Descripción"}]' },
+      { nombre: "orden", etiqueta: "Orden", tipo: "numero" },
+      SI_NO("activo", "Visible en el sitio"),
+    ],
+  },
+  categorias: {
+    tabla: "categorias", rol: "admin", revalidar: ["/", "/productos"], orden: "orden",
+    campos: [
+      { nombre: "nombre", etiqueta: "Nombre", tipo: "texto", requerido: true },
+      ID("rodamientos"),
+      { nombre: "imagen_url", etiqueta: "Fotografía", tipo: "imagen", ancho: "completo" },
+      { nombre: "orden", etiqueta: "Orden", tipo: "numero" },
+      SI_NO("activa", "Visible en el sitio"),
+    ],
+  },
+  productos: {
+    tabla: "productos", rol: "admin", revalidar: ["/productos"], orden: "orden",
+    campos: [
+      { nombre: "nombre", etiqueta: "Nombre", tipo: "texto", requerido: true },
+      { nombre: "categoria_id", etiqueta: "Categoría", tipo: "seleccion", requerido: true },
+      { nombre: "referencia", etiqueta: "Referencia", tipo: "texto", ayuda: "Ej.: 6205-2RS" },
+      { nombre: "marca", etiqueta: "Marca", tipo: "texto" },
+      { nombre: "especificacion", etiqueta: "Especificación", tipo: "texto", ancho: "completo" },
+      { nombre: "aplicacion", etiqueta: "Aplicación (filtro del catálogo)", tipo: "texto" },
+      { nombre: "imagen_url", etiqueta: "Fotografía (si se deja vacía, se usa la de la categoría)", tipo: "imagen", ancho: "completo" },
+      { nombre: "precio", etiqueta: "Precio sin IVA (USD)", tipo: "numero" },
+      SI_NO("mostrar_precio", "Mostrar el precio en el sitio"),
+      { nombre: "orden", etiqueta: "Orden", tipo: "numero" },
+      SI_NO("destacado", "Destacado"),
+      SI_NO("activo", "Visible en el sitio"),
+    ],
+  },
+  zonas: {
+    tabla: "zonas_envio", rol: "admin", revalidar: ["/envios"], orden: "orden",
+    campos: [
+      { nombre: "id", etiqueta: "Nombre de la zona", tipo: "texto", requerido: true },
+      { nombre: "tiempo", etiqueta: "Tiempo de entrega", tipo: "texto", requerido: true, ayuda: "Ej.: 24 horas" },
+      { nombre: "descripcion", etiqueta: "Descripción", tipo: "texto", ancho: "completo" },
+      { nombre: "orden", etiqueta: "Orden", tipo: "numero" },
+    ],
+  },
+  tarifas: {
+    tabla: "tarifas_envio", rol: "admin", revalidar: ["/envios"], orden: "orden",
+    campos: [
+      { nombre: "provincia", etiqueta: "Provincia", tipo: "texto", requerido: true },
+      { nombre: "ciudad", etiqueta: "Ciudad de destino", tipo: "texto", requerido: true },
+      { nombre: "kg2", etiqueta: "2 kg (USD)", tipo: "numero", requerido: true },
+      { nombre: "kg5", etiqueta: "5 kg (USD)", tipo: "numero", requerido: true },
+      { nombre: "kg10", etiqueta: "10 kg (USD)", tipo: "numero", requerido: true },
+      { nombre: "zona_id", etiqueta: "Zona", tipo: "seleccion", requerido: true },
+      { nombre: "orden", etiqueta: "Orden", tipo: "numero" },
+    ],
+  },
+  sitio: {
+    tabla: "configuracion_sitio", rol: "admin", unico: true, revalidar: ["/", "/contacto", "/nosotros", "/envios"],
+    campos: [
+      { nombre: "telefono", etiqueta: "Teléfono", tipo: "texto" },
+      { nombre: "whatsapp_numero", etiqueta: "WhatsApp (5939…)", tipo: "texto", ayuda: "Solo números con código de país. Ej.: 593991234567" },
+      { nombre: "email", etiqueta: "Correo", tipo: "texto" },
+      { nombre: "horario", etiqueta: "Horario de atención", tipo: "texto" },
+      { nombre: "direccion", etiqueta: "Dirección", tipo: "texto", ancho: "completo" },
+      { nombre: "redes", etiqueta: "Redes sociales (JSON)", tipo: "json", ayuda: '{"facebook":"https://…","instagram":"https://…","linkedin":"https://…"}' },
+      SI_NO("datos_de_ejemplo", "Mostrar el aviso «Datos de contacto de ejemplo» (desmárquelo cuando los datos sean reales)"),
+      { nombre: "hero_titulo", etiqueta: "Portada: frase principal", tipo: "texto", ancho: "completo" },
+      { nombre: "hero_texto", etiqueta: "Portada: texto de introducción", tipo: "area" },
+      { nombre: "hero_imagen_url", etiqueta: "Portada: fotografía", tipo: "imagen", ancho: "completo" },
+      { nombre: "mision", etiqueta: "Misión", tipo: "area" },
+      { nombre: "vision", etiqueta: "Visión", tipo: "area" },
+      { nombre: "cobertura", etiqueta: "Cobertura (JSON)", tipo: "json", ayuda: '[{"n":"Tungurahua","d":"Base en Ambato…"}]' },
+      { nombre: "ventajas", etiqueta: "Por qué INGENIX (JSON)", tipo: "json", ayuda: '[{"t":"Título","d":"Texto","img":"/img/bombas.webp"}]' },
+      { nombre: "valores", etiqueta: "Valores (JSON)", tipo: "json", ayuda: '[{"t":"Valor","d":"Descripción"}]' },
+      { nombre: "envios_fuente", etiqueta: "Envíos: fuente de las tarifas", tipo: "area" },
+    ],
+  },
+} satisfies Record<string, Entidad>;
+
+export type NombreEntidad = keyof typeof ENTIDADES;

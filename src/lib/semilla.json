@@ -1,0 +1,1048 @@
+{
+ "sitio": {
+  "nombre_comercial": "INGENIX",
+  "telefono": "+593 99 000 0000",
+  "whatsapp_numero": "593990000000",
+  "email": "ventas@ingenix.ec",
+  "direccion": "Av. Ejemplo y Calle Modelo, Ambato, Tungurahua",
+  "horario": "Lunes a viernes, 08:00 a 17:30",
+  "redes": {},
+  "datos_de_ejemplo": true,
+  "hero_titulo": "Que ninguna máquina se detenga por sorpresa",
+  "hero_texto": null,
+  "hero_imagen_url": "/img/hero.webp",
+  "mision": "Ayudamos a industrias, empresas públicas y negocios del centro del Ecuador a mantener sus equipos operando: medimos su condición real con tecnología predictiva, convertimos esos datos en decisiones de mantenimiento claras y suministramos la maquinaria, los equipos y los repuestos adecuados de marcas confiables.",
+  "vision": "Ser la empresa de referencia en mantenimiento predictivo y suministro de equipos y repuestos industriales de la región, reconocida por la precisión de sus diagnósticos, la calidad de sus productos y su capacidad de ayudar a sus clientes a operar con más confiabilidad y menos costo.",
+  "cobertura": [
+   {
+    "n": "Tungurahua",
+    "d": "Base en Ambato. Atención el mismo día."
+   },
+   {
+    "n": "Cotopaxi",
+    "d": "Latacunga, Salcedo, Pujilí. Atención en 24 h."
+   },
+   {
+    "n": "Chimborazo",
+    "d": "Riobamba, Guano, Chambo. Atención en 24 h."
+   },
+   {
+    "n": "Pastaza",
+    "d": "Puyo, Mera, Shell. Atención en 24 a 48 h."
+   }
+  ],
+  "ventajas": [
+   {
+    "t": "Diagnóstico y suministro integrados",
+    "d": "Recomendamos el equipo o repuesto a partir de la medición real, no por catálogo, y lo suministramos de la marca que mejor se ajusta a su necesidad y presupuesto.",
+    "img": "/img/bombas.webp"
+   },
+   {
+    "t": "Varias técnicas en una sola visita",
+    "d": "Termografía, vibraciones, aislamiento, ultrasonido y escaneo 3D con un mismo proveedor y un solo informe.",
+    "img": "/img/banner-equipo.webp"
+   },
+   {
+    "t": "Informes que ayudan a decidir",
+    "d": "Semáforo de prioridades, causa probable y recomendación concreta para cada hallazgo, entregados en 48 horas hábiles.",
+    "img": "/img/control.webp"
+   },
+   {
+    "t": "Cerca de su planta",
+    "d": "Base en Ambato y respuesta el mismo día o al día siguiente en Tungurahua, Cotopaxi, Chimborazo y Pastaza.",
+    "img": "/img/chimborazo.webp"
+   }
+  ],
+  "valores": [
+   {
+    "t": "Rigor técnico",
+    "d": "Medimos con equipos calibrados, seguimos normas internacionales y respaldamos cada diagnóstico con datos."
+   },
+   {
+    "t": "Honestidad",
+    "d": "Decimos lo que encontramos, aunque eso signifique recomendar menos trabajo."
+   },
+   {
+    "t": "Seguridad primero",
+    "d": "Ningún trabajo es tan urgente como para hacerlo de forma insegura."
+   },
+   {
+    "t": "Compromiso con el cliente",
+    "d": "Cumplimos plazos y explicamos los resultados en un lenguaje útil para decidir."
+   },
+   {
+    "t": "Calidad en lo que entregamos",
+    "d": "Equipos y repuestos de marcas confiables, con garantía y trazabilidad."
+   },
+   {
+    "t": "Innovación",
+    "d": "Adoptamos IA, sensores y escaneo 3D cuando aportan valor real."
+   },
+   {
+    "t": "Sostenibilidad",
+    "d": "Alargar la vida de los equipos reduce desperdicio, energía y emisiones."
+   }
+  ],
+  "envios_fuente": "Cotizador nacional de Servientrega Ecuador, consultado el 18 de diciembre de 2026. Mercancía premier desde Ambato, sin seguro ni recolección, IVA incluido."
+ },
+ "servicios": [
+  {
+   "id": "termografia",
+   "nombre": "Termografía infrarroja",
+   "corto": "Encuentre puntos calientes en tableros, motores y conexiones antes de que fallen.",
+   "titulo": "Vea el calor que anuncia una falla",
+   "intro": "Con cámaras termográficas calibradas inspeccionamos sus equipos eléctricos y mecánicos en plena operación, sin detener la producción. Cada anomalía se clasifica por severidad para que usted repare primero lo que más riesgo tiene.",
+   "imagen_url": "/img/termografia.webp",
+   "aplica": [
+    "Tableros eléctricos y centros de control de motores",
+    "Transformadores secos, barras y conexiones",
+    "Seccionadores y breakers",
+    "Motores, rodamientos y acoplamientos",
+    "Bombas, reductores y trampas de vapor"
+   ],
+   "entrega": [
+    "Ruta de inspección planificada con el cliente",
+    "Ficha por hallazgo con imagen térmica y visible",
+    "Severidad por diferencia de temperatura (ΔT)",
+    "Resumen priorizado con semáforo y recomendación"
+   ],
+   "normas": [
+    "ISO 18434-1",
+    "ISO 18434-2",
+    "ASTM E1934",
+    "ANSI/NETA MTS",
+    "NFPA 70B",
+    "NFPA 70E"
+   ],
+   "beneficios": [
+    {
+     "t": "Sin paradas",
+     "d": "La inspección se hace con el equipo energizado y en carga."
+    },
+    {
+     "t": "Prioridades claras",
+     "d": "Cada hallazgo llega con su nivel de urgencia y la acción sugerida."
+    },
+    {
+     "t": "Menos riesgo eléctrico",
+     "d": "Detecta conexiones flojas y sobrecargas que pueden provocar incendios."
+    }
+   ],
+   "orden": 1,
+   "activo": true
+  },
+  {
+   "id": "vibraciones",
+   "nombre": "Análisis de vibraciones",
+   "corto": "Diagnostique desbalance, desalineación, holguras y fallas de rodamientos.",
+   "titulo": "Escuche lo que su máquina está diciendo",
+   "intro": "Medimos la vibración de sus máquinas rotativas y analizamos espectros, forma de onda y envolvente para identificar la causa de cada problema y su severidad según normas internacionales.",
+   "imagen_url": "/img/vibraciones.webp",
+   "aplica": [
+    "Motores eléctricos",
+    "Bombas centrífugas y de desplazamiento",
+    "Ventiladores y sopladores",
+    "Compresores",
+    "Reductores y transmisiones"
+   ],
+   "entrega": [
+    "Ficha técnica de la máquina y puntos de medición",
+    "Registro de mediciones por punto y dirección",
+    "Zona de severidad A, B, C o D",
+    "Diagnóstico con causa probable y recomendación"
+   ],
+   "normas": [
+    "ISO 20816-1",
+    "ISO 20816-3",
+    "ISO 13373-1/2/3",
+    "ISO 17359",
+    "ISO 18436-2"
+   ],
+   "beneficios": [
+    {
+     "t": "Causa, no síntoma",
+     "d": "Distinguimos desbalance, desalineación, holgura o falla de rodamiento."
+    },
+    {
+     "t": "Tendencias",
+     "d": "Con rutas periódicas vemos cómo evoluciona cada máquina."
+    },
+    {
+     "t": "Repuesto correcto",
+     "d": "Si hay que cambiar algo, le decimos qué y se lo suministramos."
+    }
+   ],
+   "orden": 2,
+   "activo": true
+  },
+  {
+   "id": "aislamiento",
+   "nombre": "Resistencia de aislamiento",
+   "corto": "Evalúe el estado de devanados, cables y transformadores con IR e índice de polarización.",
+   "titulo": "Sepa si su motor resistirá el próximo arranque",
+   "intro": "Medimos la resistencia de aislamiento (IR) y el índice de polarización (PI) de motores, generadores, transformadores y cables para detectar humedad, contaminación o envejecimiento antes de una falla a tierra.",
+   "imagen_url": "/img/aislamiento.webp",
+   "aplica": [
+    "Motores y generadores AC y DC",
+    "Transformadores secos",
+    "Cables de potencia",
+    "Tableros de baja y media tensión"
+   ],
+   "entrega": [
+    "Lista de verificación de desenergización y bloqueo (LOTO)",
+    "Protocolo de ensayo IR y PI",
+    "Corrección de valores por temperatura",
+    "Dictamen: apto, en observación o no apto"
+   ],
+   "normas": [
+    "IEEE Std 43",
+    "IEC 60034-27-4",
+    "ANSI/NETA MTS",
+    "NFPA 70B",
+    "NFPA 70E"
+   ],
+   "beneficios": [
+    {
+     "t": "Decisión antes de arrancar",
+     "d": "Evita encender un motor húmedo o con aislamiento dañado."
+    },
+    {
+     "t": "Seguridad primero",
+     "d": "Siempre con bloqueo y etiquetado, y permiso de trabajo."
+    },
+    {
+     "t": "Historial",
+     "d": "Comparamos con mediciones anteriores para ver el deterioro."
+    }
+   ],
+   "orden": 3,
+   "activo": true
+  },
+  {
+   "id": "ultrasonido",
+   "nombre": "Ultrasonido y temperatura de rodamientos",
+   "corto": "Lubrique por condición y detecte desgaste temprano en rodamientos.",
+   "titulo": "Lubrique lo justo, en el momento justo",
+   "intro": "Con ultrasonido de contacto y medición de temperatura evaluamos la lubricación y el desgaste de sus rodamientos. Así se engrasa cuando hace falta y en la cantidad correcta, ni más ni menos.",
+   "imagen_url": "/img/mecanico.webp",
+   "aplica": [
+    "Rodamientos de motores y bombas",
+    "Ventiladores y reductores",
+    "Transportadores",
+    "Fugas de aire comprimido",
+    "Descargas eléctricas superficiales"
+   ],
+   "entrega": [
+    "Ruta de lubricación y línea base ultrasónica",
+    "Registro de dB y temperatura por punto",
+    "Cantidad de grasa aplicada y respuesta",
+    "Alertas de rodamientos en deterioro"
+   ],
+   "normas": [
+    "ISO 29821",
+    "ISO 18436-8",
+    "ISO 18434-1",
+    "ISO 17359"
+   ],
+   "beneficios": [
+    {
+     "t": "Menos grasa desperdiciada",
+     "d": "El exceso de grasa también daña rodamientos."
+    },
+    {
+     "t": "Alerta temprana",
+     "d": "El ultrasonido detecta fallas antes que la vibración."
+    },
+    {
+     "t": "Fugas que cuestan",
+     "d": "Localizamos fugas de aire comprimido que elevan su factura eléctrica."
+    }
+   ],
+   "orden": 4,
+   "activo": true
+  },
+  {
+   "id": "planes",
+   "nombre": "Planes de mantenimiento",
+   "corto": "Planes preventivos y predictivos basados en criticidad y modos de falla.",
+   "titulo": "Un plan que se cumple porque tiene sentido",
+   "intro": "Analizamos la criticidad de sus activos y sus modos de falla para construir un plan de mantenimiento preventivo y predictivo realista: qué hacer, cada cuánto y con qué recursos.",
+   "imagen_url": "/img/planes.webp",
+   "aplica": [
+    "Plantas industriales",
+    "Estaciones de bombeo",
+    "Sistemas de agua potable y alcantarillado",
+    "Hospitales y edificios",
+    "Agroindustria"
+   ],
+   "entrega": [
+    "Inventario y jerarquía de activos",
+    "Matriz de criticidad",
+    "Análisis de modos de falla (AMEF)",
+    "Plan anual con tareas, frecuencias y repuestos"
+   ],
+   "normas": [
+    "ISO 55001",
+    "SAE JA1011",
+    "SAE JA1012",
+    "ISO 14224",
+    "IEC 60812",
+    "UNE-EN 13306"
+   ],
+   "beneficios": [
+    {
+     "t": "Recursos donde importan",
+     "d": "Más atención a los equipos críticos, menos a los que no lo son."
+    },
+    {
+     "t": "Presupuesto previsible",
+     "d": "Sabrá con anticipación qué repuestos y horas necesitará."
+    },
+    {
+     "t": "Indicadores",
+     "d": "Medimos disponibilidad y cumplimiento para mejorar cada año."
+    }
+   ],
+   "orden": 5,
+   "activo": true
+  },
+  {
+   "id": "escaneo-3d",
+   "nombre": "Escaneo 3D e ingeniería inversa",
+   "corto": "Digitalice piezas y equipos para fabricar repuestos o controlar dimensiones.",
+   "titulo": "Del repuesto que ya no existe al plano exacto",
+   "intro": "Digitalizamos piezas, equipos e instalaciones con escáneres 3D. Con la nube de puntos generamos modelos y planos para fabricar repuestos descontinuados, controlar desgaste o documentar su planta.",
+   "imagen_url": "/img/escaneo.webp",
+   "aplica": [
+    "Impulsores, carcasas y ejes",
+    "Bridas y piezas fundidas",
+    "Equipos completos",
+    "Áreas de planta"
+   ],
+   "entrega": [
+    "Solicitud y alcance del escaneo",
+    "Verificación del escáner con artefactos de referencia",
+    "Modelo 3D y comparación con CAD",
+    "Planos con tolerancias para fabricación"
+   ],
+   "normas": [
+    "VDI/VDE 2634-2",
+    "ISO 10360-13",
+    "ISO 17123-9",
+    "ISO 1101",
+    "ISO 2768-1"
+   ],
+   "beneficios": [
+    {
+     "t": "Repuestos descontinuados",
+     "d": "Fabrique localmente la pieza que ya no se consigue."
+    },
+    {
+     "t": "Control de desgaste",
+     "d": "Compare la pieza gastada con su modelo original."
+    },
+    {
+     "t": "Documentación",
+     "d": "Planos actualizados de equipos y áreas de planta."
+    }
+   ],
+   "orden": 6,
+   "activo": true
+  }
+ ],
+ "categorias": [
+  {
+   "id": "rodamientos",
+   "nombre": "Rodamientos y chumaceras",
+   "imagen_url": "/img/rodamientos.webp",
+   "orden": 1,
+   "activa": true
+  },
+  {
+   "id": "bandas",
+   "nombre": "Bandas y poleas",
+   "imagen_url": "/img/bandas.webp",
+   "orden": 2,
+   "activa": true
+  },
+  {
+   "id": "retenedores",
+   "nombre": "Retenedores y sellos",
+   "imagen_url": "/img/retenedores.webp",
+   "orden": 3,
+   "activa": true
+  },
+  {
+   "id": "filtros",
+   "nombre": "Filtros",
+   "imagen_url": "/img/filtros.webp",
+   "orden": 4,
+   "activa": true
+  },
+  {
+   "id": "repuestos",
+   "nombre": "Repuestos específicos",
+   "imagen_url": "/img/repuestos.webp",
+   "orden": 5,
+   "activa": true
+  },
+  {
+   "id": "equipos",
+   "nombre": "Maquinaria y equipos",
+   "imagen_url": "/img/equipos.webp",
+   "orden": 6,
+   "activa": true
+  }
+ ],
+ "productos": [
+  {
+   "id": "00000000-0000-4000-8000-000000000001",
+   "categoria_id": "rodamientos",
+   "nombre": "Rodamiento rígido de bolas",
+   "referencia": "6205-2RS",
+   "aplicacion": "Motores",
+   "especificacion": "25 × 52 × 15 mm · sellado",
+   "marca": null,
+   "imagen_url": null,
+   "precio": null,
+   "mostrar_precio": false,
+   "destacado": false,
+   "orden": 1,
+   "activo": true
+  },
+  {
+   "id": "00000000-0000-4000-8000-000000000002",
+   "categoria_id": "rodamientos",
+   "nombre": "Rodamiento rígido de bolas",
+   "referencia": "6308-ZZ",
+   "aplicacion": "Bombas",
+   "especificacion": "40 × 90 × 23 mm · blindado",
+   "marca": null,
+   "imagen_url": null,
+   "precio": null,
+   "mostrar_precio": false,
+   "destacado": false,
+   "orden": 2,
+   "activo": true
+  },
+  {
+   "id": "00000000-0000-4000-8000-000000000003",
+   "categoria_id": "rodamientos",
+   "nombre": "Rodamiento de rodillos cilíndricos",
+   "referencia": "NU 210",
+   "aplicacion": "Reductores",
+   "especificacion": "50 × 90 × 20 mm",
+   "marca": null,
+   "imagen_url": null,
+   "precio": null,
+   "mostrar_precio": false,
+   "destacado": false,
+   "orden": 3,
+   "activo": true
+  },
+  {
+   "id": "00000000-0000-4000-8000-000000000004",
+   "categoria_id": "rodamientos",
+   "nombre": "Rodamiento de rodillos a rótula",
+   "referencia": "22216 E",
+   "aplicacion": "Transportadores",
+   "especificacion": "80 × 140 × 33 mm",
+   "marca": null,
+   "imagen_url": null,
+   "precio": null,
+   "mostrar_precio": false,
+   "destacado": false,
+   "orden": 4,
+   "activo": true
+  },
+  {
+   "id": "00000000-0000-4000-8000-000000000005",
+   "categoria_id": "rodamientos",
+   "nombre": "Chumacera de piso",
+   "referencia": "UCP 205",
+   "aplicacion": "Transportadores",
+   "especificacion": "Eje 25 mm · hierro fundido",
+   "marca": null,
+   "imagen_url": null,
+   "precio": null,
+   "mostrar_precio": false,
+   "destacado": false,
+   "orden": 5,
+   "activo": true
+  },
+  {
+   "id": "00000000-0000-4000-8000-000000000006",
+   "categoria_id": "rodamientos",
+   "nombre": "Rodamiento de contacto angular",
+   "referencia": "7310 BEP",
+   "aplicacion": "Bombas",
+   "especificacion": "50 × 110 × 27 mm",
+   "marca": null,
+   "imagen_url": null,
+   "precio": null,
+   "mostrar_precio": false,
+   "destacado": false,
+   "orden": 6,
+   "activo": true
+  },
+  {
+   "id": "00000000-0000-4000-8000-000000000007",
+   "categoria_id": "bandas",
+   "nombre": "Banda en V clásica",
+   "referencia": "B-48",
+   "aplicacion": "Compresores",
+   "especificacion": "Sección B · 1219 mm ext.",
+   "marca": null,
+   "imagen_url": null,
+   "precio": null,
+   "mostrar_precio": false,
+   "destacado": false,
+   "orden": 7,
+   "activo": true
+  },
+  {
+   "id": "00000000-0000-4000-8000-000000000008",
+   "categoria_id": "bandas",
+   "nombre": "Banda en V de perfil estrecho",
+   "referencia": "SPA 1250",
+   "aplicacion": "Ventiladores",
+   "especificacion": "12,7 mm · alta potencia",
+   "marca": null,
+   "imagen_url": null,
+   "precio": null,
+   "mostrar_precio": false,
+   "destacado": false,
+   "orden": 8,
+   "activo": true
+  },
+  {
+   "id": "00000000-0000-4000-8000-000000000009",
+   "categoria_id": "bandas",
+   "nombre": "Banda sincrónica",
+   "referencia": "HTD 8M-1200-30",
+   "aplicacion": "Transportadores",
+   "especificacion": "Paso 8 mm · ancho 30 mm",
+   "marca": null,
+   "imagen_url": null,
+   "precio": null,
+   "mostrar_precio": false,
+   "destacado": false,
+   "orden": 9,
+   "activo": true
+  },
+  {
+   "id": "00000000-0000-4000-8000-000000000010",
+   "categoria_id": "bandas",
+   "nombre": "Polea en V de 2 canales",
+   "referencia": "2B 8\"",
+   "aplicacion": "Motores",
+   "especificacion": "Para buje cónico",
+   "marca": null,
+   "imagen_url": null,
+   "precio": null,
+   "mostrar_precio": false,
+   "destacado": false,
+   "orden": 10,
+   "activo": true
+  },
+  {
+   "id": "00000000-0000-4000-8000-000000000011",
+   "categoria_id": "retenedores",
+   "nombre": "Retenedor de doble labio",
+   "referencia": "TC 35×52×7",
+   "aplicacion": "Reductores",
+   "especificacion": "Nitrilo (NBR)",
+   "marca": null,
+   "imagen_url": null,
+   "precio": null,
+   "mostrar_precio": false,
+   "destacado": false,
+   "orden": 11,
+   "activo": true
+  },
+  {
+   "id": "00000000-0000-4000-8000-000000000012",
+   "categoria_id": "retenedores",
+   "nombre": "Retenedor de doble labio",
+   "referencia": "TC 60×80×10",
+   "aplicacion": "Bombas",
+   "especificacion": "Vitón (FKM) · alta temperatura",
+   "marca": null,
+   "imagen_url": null,
+   "precio": null,
+   "mostrar_precio": false,
+   "destacado": false,
+   "orden": 12,
+   "activo": true
+  },
+  {
+   "id": "00000000-0000-4000-8000-000000000013",
+   "categoria_id": "retenedores",
+   "nombre": "Sello mecánico para bomba",
+   "referencia": "Tipo 21 · 1-1/4\"",
+   "aplicacion": "Bombas",
+   "especificacion": "Carbón / cerámica",
+   "marca": null,
+   "imagen_url": null,
+   "precio": null,
+   "mostrar_precio": false,
+   "destacado": false,
+   "orden": 13,
+   "activo": true
+  },
+  {
+   "id": "00000000-0000-4000-8000-000000000014",
+   "categoria_id": "retenedores",
+   "nombre": "Kit de o-rings métricos",
+   "referencia": "Kit 382 piezas",
+   "aplicacion": "Hidráulica",
+   "especificacion": "NBR 70 Shore A",
+   "marca": null,
+   "imagen_url": null,
+   "precio": null,
+   "mostrar_precio": false,
+   "destacado": false,
+   "orden": 14,
+   "activo": true
+  },
+  {
+   "id": "00000000-0000-4000-8000-000000000015",
+   "categoria_id": "filtros",
+   "nombre": "Filtro de aceite hidráulico",
+   "referencia": "10 µm · roscado",
+   "aplicacion": "Hidráulica",
+   "especificacion": "Elemento de fibra de vidrio",
+   "marca": null,
+   "imagen_url": null,
+   "precio": null,
+   "mostrar_precio": false,
+   "destacado": false,
+   "orden": 15,
+   "activo": true
+  },
+  {
+   "id": "00000000-0000-4000-8000-000000000016",
+   "categoria_id": "filtros",
+   "nombre": "Filtro de aire para compresor",
+   "referencia": "Cartucho",
+   "aplicacion": "Compresores",
+   "especificacion": "Celulosa · alta eficiencia",
+   "marca": null,
+   "imagen_url": null,
+   "precio": null,
+   "mostrar_precio": false,
+   "destacado": false,
+   "orden": 16,
+   "activo": true
+  },
+  {
+   "id": "00000000-0000-4000-8000-000000000017",
+   "categoria_id": "filtros",
+   "nombre": "Separador aire-aceite",
+   "referencia": "Tipo spin-on",
+   "aplicacion": "Compresores",
+   "especificacion": "Para compresor de tornillo",
+   "marca": null,
+   "imagen_url": null,
+   "precio": null,
+   "mostrar_precio": false,
+   "destacado": false,
+   "orden": 17,
+   "activo": true
+  },
+  {
+   "id": "00000000-0000-4000-8000-000000000018",
+   "categoria_id": "filtros",
+   "nombre": "Filtro de combustible",
+   "referencia": "Con separador de agua",
+   "aplicacion": "Generadores",
+   "especificacion": "30 µm",
+   "marca": null,
+   "imagen_url": null,
+   "precio": null,
+   "mostrar_precio": false,
+   "destacado": false,
+   "orden": 18,
+   "activo": true
+  },
+  {
+   "id": "00000000-0000-4000-8000-000000000019",
+   "categoria_id": "repuestos",
+   "nombre": "Acople flexible de mandíbula",
+   "referencia": "L-100",
+   "aplicacion": "Motores",
+   "especificacion": "Con araña de poliuretano",
+   "marca": null,
+   "imagen_url": null,
+   "precio": null,
+   "mostrar_precio": false,
+   "destacado": false,
+   "orden": 19,
+   "activo": true
+  },
+  {
+   "id": "00000000-0000-4000-8000-000000000020",
+   "categoria_id": "repuestos",
+   "nombre": "Impulsor de bomba por muestra",
+   "referencia": "Fabricación",
+   "aplicacion": "Bombas",
+   "especificacion": "Bronce o acero inoxidable",
+   "marca": null,
+   "imagen_url": null,
+   "precio": null,
+   "mostrar_precio": false,
+   "destacado": false,
+   "orden": 20,
+   "activo": true
+  },
+  {
+   "id": "00000000-0000-4000-8000-000000000021",
+   "categoria_id": "repuestos",
+   "nombre": "Engrane recto por plano",
+   "referencia": "Módulo a pedido",
+   "aplicacion": "Reductores",
+   "especificacion": "Acero AISI 4140",
+   "marca": null,
+   "imagen_url": null,
+   "precio": null,
+   "mostrar_precio": false,
+   "destacado": false,
+   "orden": 21,
+   "activo": true
+  },
+  {
+   "id": "00000000-0000-4000-8000-000000000022",
+   "categoria_id": "equipos",
+   "nombre": "Motor eléctrico trifásico",
+   "referencia": "5 HP · 1750 r/min",
+   "aplicacion": "Motores",
+   "especificacion": "IE3 · 220/440 V",
+   "marca": null,
+   "imagen_url": null,
+   "precio": null,
+   "mostrar_precio": false,
+   "destacado": false,
+   "orden": 22,
+   "activo": true
+  },
+  {
+   "id": "00000000-0000-4000-8000-000000000023",
+   "categoria_id": "equipos",
+   "nombre": "Bomba centrífuga",
+   "referencia": "2 HP",
+   "aplicacion": "Bombas",
+   "especificacion": "Para agua limpia",
+   "marca": null,
+   "imagen_url": null,
+   "precio": null,
+   "mostrar_precio": false,
+   "destacado": false,
+   "orden": 23,
+   "activo": true
+  },
+  {
+   "id": "00000000-0000-4000-8000-000000000024",
+   "categoria_id": "equipos",
+   "nombre": "Variador de frecuencia",
+   "referencia": "7,5 HP",
+   "aplicacion": "Motores",
+   "especificacion": "Entrada trifásica 220 V",
+   "marca": null,
+   "imagen_url": null,
+   "precio": null,
+   "mostrar_precio": false,
+   "destacado": false,
+   "orden": 24,
+   "activo": true
+  },
+  {
+   "id": "00000000-0000-4000-8000-000000000025",
+   "categoria_id": "equipos",
+   "nombre": "Motorreductor de ejes paralelos",
+   "referencia": "Relación a pedido",
+   "aplicacion": "Transportadores",
+   "especificacion": "Según torque y velocidad",
+   "marca": null,
+   "imagen_url": null,
+   "precio": null,
+   "mostrar_precio": false,
+   "destacado": false,
+   "orden": 25,
+   "activo": true
+  }
+ ],
+ "zonas": [
+  {
+   "id": "Local",
+   "tiempo": "24 horas",
+   "descripcion": "Entrega en Ambato y alrededores.",
+   "orden": 1
+  },
+  {
+   "id": "Sierra",
+   "tiempo": "24 horas",
+   "descripcion": "Ciudades principales de la Sierra y Esmeraldas.",
+   "orden": 2
+  },
+  {
+   "id": "Regional",
+   "tiempo": "24 a 48 horas",
+   "descripcion": "Costa, Austro y Puyo.",
+   "orden": 3
+  },
+  {
+   "id": "Especial",
+   "tiempo": "48 a 72 horas",
+   "descripcion": "Amazonía y Santa Elena.",
+   "orden": 4
+  },
+  {
+   "id": "Insular",
+   "tiempo": "Más de 72 horas",
+   "descripcion": "Galápagos, sujeto a vuelos de carga.",
+   "orden": 5
+  }
+ ],
+ "tarifas": [
+  {
+   "id": "00000000-0000-4000-9000-000000000001",
+   "provincia": "Tungurahua",
+   "ciudad": "Ambato",
+   "kg2": 2.67,
+   "kg5": 3.79,
+   "kg10": 5.04,
+   "zona_id": "Local",
+   "orden": 1
+  },
+  {
+   "id": "00000000-0000-4000-9000-000000000002",
+   "provincia": "Cotopaxi",
+   "ciudad": "Latacunga",
+   "kg2": 5.5,
+   "kg5": 7.1,
+   "kg10": 8.56,
+   "zona_id": "Sierra",
+   "orden": 2
+  },
+  {
+   "id": "00000000-0000-4000-9000-000000000003",
+   "provincia": "Chimborazo",
+   "ciudad": "Riobamba",
+   "kg2": 5.5,
+   "kg5": 7.1,
+   "kg10": 8.56,
+   "zona_id": "Sierra",
+   "orden": 3
+  },
+  {
+   "id": "00000000-0000-4000-9000-000000000004",
+   "provincia": "Bolívar",
+   "ciudad": "Guaranda",
+   "kg2": 5.5,
+   "kg5": 7.1,
+   "kg10": 8.56,
+   "zona_id": "Sierra",
+   "orden": 4
+  },
+  {
+   "id": "00000000-0000-4000-9000-000000000005",
+   "provincia": "Pichincha",
+   "ciudad": "Quito",
+   "kg2": 5.5,
+   "kg5": 7.1,
+   "kg10": 8.56,
+   "zona_id": "Sierra",
+   "orden": 5
+  },
+  {
+   "id": "00000000-0000-4000-9000-000000000006",
+   "provincia": "Imbabura",
+   "ciudad": "Ibarra",
+   "kg2": 5.5,
+   "kg5": 7.1,
+   "kg10": 8.56,
+   "zona_id": "Sierra",
+   "orden": 6
+  },
+  {
+   "id": "00000000-0000-4000-9000-000000000007",
+   "provincia": "Carchi",
+   "ciudad": "Tulcán",
+   "kg2": 5.5,
+   "kg5": 7.1,
+   "kg10": 8.56,
+   "zona_id": "Sierra",
+   "orden": 7
+  },
+  {
+   "id": "00000000-0000-4000-9000-000000000008",
+   "provincia": "Santo Domingo de los Tsáchilas",
+   "ciudad": "Santo Domingo",
+   "kg2": 5.5,
+   "kg5": 7.1,
+   "kg10": 8.56,
+   "zona_id": "Sierra",
+   "orden": 8
+  },
+  {
+   "id": "00000000-0000-4000-9000-000000000009",
+   "provincia": "Esmeraldas",
+   "ciudad": "Esmeraldas",
+   "kg2": 5.5,
+   "kg5": 7.1,
+   "kg10": 8.56,
+   "zona_id": "Sierra",
+   "orden": 9
+  },
+  {
+   "id": "00000000-0000-4000-9000-000000000010",
+   "provincia": "Pastaza",
+   "ciudad": "Puyo",
+   "kg2": 6.16,
+   "kg5": 8.31,
+   "kg10": 10.41,
+   "zona_id": "Regional",
+   "orden": 10
+  },
+  {
+   "id": "00000000-0000-4000-9000-000000000011",
+   "provincia": "Guayas",
+   "ciudad": "Guayaquil",
+   "kg2": 6.16,
+   "kg5": 8.31,
+   "kg10": 10.41,
+   "zona_id": "Regional",
+   "orden": 11
+  },
+  {
+   "id": "00000000-0000-4000-9000-000000000012",
+   "provincia": "Los Ríos",
+   "ciudad": "Babahoyo",
+   "kg2": 6.16,
+   "kg5": 8.31,
+   "kg10": 10.41,
+   "zona_id": "Regional",
+   "orden": 12
+  },
+  {
+   "id": "00000000-0000-4000-9000-000000000013",
+   "provincia": "Manabí",
+   "ciudad": "Portoviejo",
+   "kg2": 6.16,
+   "kg5": 8.31,
+   "kg10": 10.41,
+   "zona_id": "Regional",
+   "orden": 13
+  },
+  {
+   "id": "00000000-0000-4000-9000-000000000014",
+   "provincia": "El Oro",
+   "ciudad": "Machala",
+   "kg2": 6.16,
+   "kg5": 8.31,
+   "kg10": 10.41,
+   "zona_id": "Regional",
+   "orden": 14
+  },
+  {
+   "id": "00000000-0000-4000-9000-000000000015",
+   "provincia": "Azuay",
+   "ciudad": "Cuenca",
+   "kg2": 6.16,
+   "kg5": 8.31,
+   "kg10": 10.41,
+   "zona_id": "Regional",
+   "orden": 15
+  },
+  {
+   "id": "00000000-0000-4000-9000-000000000016",
+   "provincia": "Cañar",
+   "ciudad": "Azogues",
+   "kg2": 6.16,
+   "kg5": 8.31,
+   "kg10": 10.41,
+   "zona_id": "Regional",
+   "orden": 16
+  },
+  {
+   "id": "00000000-0000-4000-9000-000000000017",
+   "provincia": "Loja",
+   "ciudad": "Loja",
+   "kg2": 6.16,
+   "kg5": 8.31,
+   "kg10": 10.41,
+   "zona_id": "Regional",
+   "orden": 17
+  },
+  {
+   "id": "00000000-0000-4000-9000-000000000018",
+   "provincia": "Napo",
+   "ciudad": "Tena",
+   "kg2": 7.29,
+   "kg5": 10.55,
+   "kg10": 12.89,
+   "zona_id": "Especial",
+   "orden": 18
+  },
+  {
+   "id": "00000000-0000-4000-9000-000000000019",
+   "provincia": "Morona Santiago",
+   "ciudad": "Macas",
+   "kg2": 7.29,
+   "kg5": 10.55,
+   "kg10": 12.89,
+   "zona_id": "Especial",
+   "orden": 19
+  },
+  {
+   "id": "00000000-0000-4000-9000-000000000020",
+   "provincia": "Zamora Chinchipe",
+   "ciudad": "Zamora",
+   "kg2": 7.29,
+   "kg5": 10.55,
+   "kg10": 12.89,
+   "zona_id": "Especial",
+   "orden": 20
+  },
+  {
+   "id": "00000000-0000-4000-9000-000000000021",
+   "provincia": "Sucumbíos",
+   "ciudad": "Lago Agrio",
+   "kg2": 7.29,
+   "kg5": 10.55,
+   "kg10": 12.89,
+   "zona_id": "Especial",
+   "orden": 21
+  },
+  {
+   "id": "00000000-0000-4000-9000-000000000022",
+   "provincia": "Orellana",
+   "ciudad": "El Coca",
+   "kg2": 7.29,
+   "kg5": 10.55,
+   "kg10": 12.89,
+   "zona_id": "Especial",
+   "orden": 22
+  },
+  {
+   "id": "00000000-0000-4000-9000-000000000023",
+   "provincia": "Santa Elena",
+   "ciudad": "Santa Elena",
+   "kg2": 7.29,
+   "kg5": 10.55,
+   "kg10": 12.89,
+   "zona_id": "Especial",
+   "orden": 23
+  },
+  {
+   "id": "00000000-0000-4000-9000-000000000024",
+   "provincia": "Galápagos",
+   "ciudad": "Santa Cruz",
+   "kg2": 13.33,
+   "kg5": 26.4,
+   "kg10": 48.2,
+   "zona_id": "Insular",
+   "orden": 24
+  }
+ ]
+}
