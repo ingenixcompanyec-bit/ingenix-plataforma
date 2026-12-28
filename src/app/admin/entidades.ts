@@ -38,7 +38,7 @@ export const ENTIDADES = {
     ],
   },
   productos: {
-    tabla: "productos", rol: "admin", revalidar: ["/productos"], orden: "orden",
+    tabla: "productos", rol: "admin", revalidar: ["/productos", "/productos/[id]"], orden: "orden",
     campos: [
       { nombre: "nombre", etiqueta: "Nombre", tipo: "texto", requerido: true },
       { nombre: "categoria_id", etiqueta: "Categoría", tipo: "seleccion", requerido: true },
@@ -47,6 +47,10 @@ export const ENTIDADES = {
       { nombre: "especificacion", etiqueta: "Especificación", tipo: "texto", ancho: "completo" },
       { nombre: "aplicacion", etiqueta: "Aplicación (filtro del catálogo)", tipo: "texto" },
       { nombre: "imagen_url", etiqueta: "Fotografía (si se deja vacía, se usa la de la categoría)", tipo: "imagen", ancho: "completo" },
+      { nombre: "especificaciones", etiqueta: "Ficha técnica (JSON)", tipo: "json", ayuda: '[{"s":"Dimensiones","f":[["d","Diámetro interior","25","mm"],["D","Diámetro exterior","52","mm"]]},{"s":"Datos de cálculo","f":[["C","Carga dinámica","14,8","kN"]]}] · cada fila: [símbolo, propiedad, valor, unidad]' },
+      { nombre: "equivalencias", etiqueta: "Equivalencias / referencias cruzadas (una por línea)", tipo: "lista", ayuda: "Ej.: SKF 6205-2RSH · NSK 6205DDU · Fram PH3614" },
+      { nombre: "aplicaciones", etiqueta: "Vehículos o equipos donde se usa (uno por línea)", tipo: "lista", ayuda: "Ej.: Kia Soluto 1.4 (2019 en adelante)" },
+      { nombre: "ficha_url", etiqueta: "Ficha técnica del fabricante (enlace PDF, opcional)", tipo: "texto", ancho: "completo" },
       { nombre: "precio", etiqueta: "Precio sin IVA (USD)", tipo: "numero" },
       SI_NO("mostrar_precio", "Mostrar el precio en el sitio"),
       { nombre: "orden", etiqueta: "Orden", tipo: "numero" },

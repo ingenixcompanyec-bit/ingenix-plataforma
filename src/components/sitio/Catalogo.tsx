@@ -14,7 +14,7 @@ export function Catalogo({ categorias, productos, inicial }: { categorias: Categ
   const lista = useMemo(() => {
     const t = q.trim().toLowerCase();
     return productos.filter((p) => (cat === "todas" || p.categoria_id === cat) && (apl === "todas" || p.aplicacion === apl)
-      && (!t || `${p.nombre} ${p.referencia} ${p.especificacion} ${p.aplicacion} ${p.marca ?? ""} ${catDe[p.categoria_id]?.nombre}`.toLowerCase().includes(t)));
+      && (!t || `${p.nombre} ${p.referencia} ${p.especificacion} ${p.aplicacion} ${p.marca ?? ""} ${(p.equivalencias ?? []).join(" ")} ${(p.aplicaciones ?? []).join(" ")} ${catDe[p.categoria_id]?.nombre}`.toLowerCase().includes(t)));
   }, [productos, cat, apl, q, catDe]);
   const cambiarCat = (v: string) => { setCat(v); history.replaceState(null, "", v === "todas" ? "/productos" : `/productos?cat=${v}`); };
   return (
@@ -56,8 +56,9 @@ function Tarjeta({ p, foto, cat }: { p: Producto; foto: string | null; cat: stri
       <div className="art">{foto && <Image src={foto} alt="" fill sizes="(max-width: 600px) 100vw, 260px" style={{ objectFit: "cover" }} />}</div>
       <div className="body">
         {p.referencia && <div className="ref">{p.referencia}</div>}
-        <h3>{p.nombre}</h3>
+        <h3><Link href={`/productos/${p.id}`} className="prod-link">{p.nombre}</Link></h3>
         <p>{[p.marca, p.especificacion, p.aplicacion].filter(Boolean).join(" · ")}</p>
+        {p.especificaciones?.length ? <Link href={`/productos/${p.id}`} className="ficha-link">Ver ficha técnica</Link> : null}
         {p.mostrar_precio && p.precio != null && <p className="precio">{dinero(p.precio)} <small className="note">+ IVA</small></p>}
       </div>
       <div className="act">

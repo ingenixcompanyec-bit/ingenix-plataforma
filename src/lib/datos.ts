@@ -21,6 +21,8 @@ export type Categoria = { id: string; nombre: string; imagen_url: string | null;
 export type Producto = {
   id: string; categoria_id: string; nombre: string; referencia: string | null; aplicacion: string | null;
   especificacion: string | null; marca: string | null; imagen_url: string | null; precio: number | null; mostrar_precio: boolean; destacado: boolean;
+  /** Ficha técnica: [{ s: sección, f: [[símbolo, propiedad, valor, unidad]] }] */
+  especificaciones?: { s: string; f: [string, string, string, string][] }[]; equivalencias?: string[]; aplicaciones?: string[]; ficha_url?: string | null;
 };
 export type Zona = { id: string; tiempo: string; descripcion: string | null; orden: number };
 export type Aliado = { id: string; tipo: "marca" | "cliente"; nombre: string; logo_url: string | null; enlace: string | null; descripcion: string | null; orden: number };
@@ -62,6 +64,7 @@ export const envios = cache(async () => {
   const [z, t] = await Promise.all([leer<Zona>("zonas_envio", "orden"), leer<Tarifa>("tarifas_envio", "orden")]);
   return { zonas: z.length ? z : (semilla.zonas as Zona[]), tarifas: t.length ? t : (semilla.tarifas as Tarifa[]) };
 });
+export const producto = async (id: string) => (await productos()).find((p) => p.id === id) ?? null;
 export const servicio = async (id: string) => (await servicios()).find((s) => s.id === id) ?? null;
 /** Marcas y clientes visibles. Sin base de datos, la página muestra los espacios vacíos. */
 export const aliados = cache(async () => {
