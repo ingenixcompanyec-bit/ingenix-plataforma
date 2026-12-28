@@ -374,3 +374,18 @@ table.ship{width:100%;border-collapse:collapse;background:var(--bg);font-size:15
 .ok-box{background:var(--bg);border-left:4px solid #1e7a3c;padding:16px;display:grid;gap:8px}
 .err{color:#b3261e;font-size:14px}
 .prod .precio{font-weight:600;color:var(--strong);font-size:16px}
+
+/* Marcas y clientes: muro de logos */
+section .kicker{display:block;font-size:14px;font-weight:600;color:var(--blue);margin-bottom:10px}
+#marcas .lead,#clientes .lead{max-width:62ch;margin-top:14px}
+.logos{list-style:none;margin:40px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));border-top:1px solid var(--line);border-left:1px solid var(--line)}
+.logo{background:var(--bg);min-height:132px;border-right:1px solid var(--line);border-bottom:1px solid var(--line)}
+.logo>a,.logo>div{height:100%;display:grid;place-items:center;align-content:center;gap:8px;padding:24px 20px;text-align:center;color:inherit;text-decoration:none}
+.logo img{max-width:100%;max-height:56px;width:auto;height:auto;object-fit:contain;filter:grayscale(1);opacity:.75;transition:filter .3s,opacity .3s}
+.logo a:hover img,.logo a:focus-visible img{filter:none;opacity:1}
+.logo small{font-size:13px;color:var(--soft,#6b6f7a)}
+.logo__nombre{font-size:19px;font-weight:600;letter-spacing:-.01em;color:var(--ink,#393C47)}
+.logo--vacio{display:grid;place-items:center;background:repeating-linear-gradient(135deg,var(--bg) 0 10px,var(--panel) 10px 20px)}
+.logo--vacio span{font-size:13px;color:#8a8f9c;border:1px dashed #c5c9d3;border-radius:999px;padding:6px 14px;background:var(--bg)}
+.panel-band .logo--vacio{background:repeating-linear-gradient(135deg,#fff 0 10px,var(--panel) 10px 20px)}
+@media (prefers-reduced-motion:reduce){.logo img{transition:none}}

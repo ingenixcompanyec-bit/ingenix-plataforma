@@ -12,7 +12,7 @@ export default async function LayoutSitio({ children }: { children: React.ReactN
   const grupos: GrupoMenu[] = [
     ["Servicios", [["/servicios", "Todos los servicios"], ...sv.map((x) => [`/servicios/${x.id}`, x.nombre] as [string, string])]],
     ["Productos", [["/productos", "Catálogo completo"], ...cs.map((c) => [`/productos?cat=${c.id}`, c.nombre] as [string, string])]],
-    ["Empresa", [["/nosotros", "Nosotros"], ["/envios", "Envíos y entregas"], ["/contacto", "Contacto"], ["/cotizacion", "Mi cotización"]]],
+    ["Empresa", [["/nosotros", "Nosotros"], ["/marcas-y-clientes", "Marcas y clientes"], ["/envios", "Envíos y entregas"], ["/contacto", "Contacto"], ["/cotizacion", "Mi cotización"]]],
   ];
   const negocio = {
     "@context": "https://schema.org", "@type": "LocalBusiness", name: "INGENIX", url: env.sitioUrl, image: `${env.sitioUrl}/img/hero.webp`,

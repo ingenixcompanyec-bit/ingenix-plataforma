@@ -185,3 +185,6 @@
 .adm-totales { display: grid; grid-template-columns: auto 140px; gap: 6px 16px; justify-content: end; font-variant-numeric: tabular-nums; }
 .adm-totales strong { text-align: right; }
 .adm-tarjeta { background: var(--color-paper); border-radius: 18px; padding: 20px; display: grid; gap: 8px; }
+.adm-aliado { display: inline-flex; align-items: center; gap: 12px; }
+.adm-aliado img { width: 72px; height: 32px; object-fit: contain; }
+.adm-aliado__vacio { width: 72px; height: 32px; display: inline-grid; place-items: center; font-size: 11px; color: #8a8f9c; border: 1px dashed #c5c9d3; border-radius: 6px; }

@@ -75,6 +75,18 @@ export const ENTIDADES = {
       { nombre: "orden", etiqueta: "Orden", tipo: "numero" },
     ],
   },
+  aliados: {
+    tabla: "aliados", rol: "admin", revalidar: ["/", "/marcas-y-clientes"], orden: "orden",
+    campos: [
+      { nombre: "nombre", etiqueta: "Nombre de la marca o empresa", tipo: "texto", requerido: true },
+      { nombre: "tipo", etiqueta: "Sección", tipo: "seleccion", requerido: true },
+      { nombre: "logo_url", etiqueta: "Logo (PNG o WebP con fondo transparente, de preferencia horizontal)", tipo: "imagen", ancho: "completo" },
+      { nombre: "enlace", etiqueta: "Sitio web (opcional)", tipo: "texto", ayuda: "Ej.: https://www.grundfos.com" },
+      { nombre: "descripcion", etiqueta: "Texto corto (opcional)", tipo: "texto", ancho: "completo", ayuda: "Ej.: Distribuidor autorizado · Bombas" },
+      { nombre: "orden", etiqueta: "Orden", tipo: "numero" },
+      SI_NO("activo", "Visible en el sitio"),
+    ],
+  },
   sitio: {
     tabla: "configuracion_sitio", rol: "admin", unico: true, revalidar: ["/", "/contacto", "/nosotros", "/envios"],
     campos: [

@@ -9,6 +9,7 @@ const ITEMS: { href: string; texto: string; solo?: "admin" }[] = [
   { href: "/admin/productos", texto: "Productos", solo: "admin" },
   { href: "/admin/servicios", texto: "Servicios", solo: "admin" },
   { href: "/admin/envios", texto: "Envíos", solo: "admin" },
+  { href: "/admin/marcas", texto: "Marcas y clientes", solo: "admin" },
   { href: "/admin/configuracion", texto: "Contenido y contacto", solo: "admin" },
   { href: "/admin/usuarios", texto: "Usuarios", solo: "admin" },
   { href: "/admin/actividad", texto: "Actividad", solo: "admin" },

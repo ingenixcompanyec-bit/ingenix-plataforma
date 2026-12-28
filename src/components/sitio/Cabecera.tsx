@@ -47,6 +47,7 @@ export function Cabecera({ grupos }: { grupos: GrupoMenu[] }) {
             <nav className="main-nav" aria-label="Principal">
               <Link href="/productos" className={activo("/productos")}>Productos</Link>
               <Link href="/servicios" className={activo("/servicios")}>Servicios</Link>
+              <Link href="/marcas-y-clientes" className={activo("/marcas-y-clientes")}>Marcas</Link>
               <Link href="/envios" className={activo("/envios")}>Envíos</Link>
             </nav>
           </div>
