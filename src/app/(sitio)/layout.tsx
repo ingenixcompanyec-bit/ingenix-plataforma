@@ -11,7 +11,7 @@ export default async function LayoutSitio({ children }: { children: React.ReactN
   const [s, sv, cs] = await Promise.all([sitio(), servicios(), categorias()]);
   const grupos: GrupoMenu[] = [
     ["Servicios", [["/servicios", "Todos los servicios"], ...sv.map((x) => [`/servicios/${x.id}`, x.nombre] as [string, string])]],
-    ["Productos", [["/productos", "Catálogo completo"], ...cs.map((c) => [`/productos?cat=${c.id}`, c.nombre] as [string, string])]],
+    ["Productos", [["/productos", "Catálogo completo"], ...cs.map((c) => [`/productos/${c.id}`, c.nombre] as [string, string])]],
     ["Empresa", [["/nosotros", "Nosotros"], ["/marcas-y-clientes", "Marcas y clientes"], ["/envios", "Envíos y entregas"], ["/contacto", "Contacto"], ["/cotizacion", "Mi cotización"]]],
   ];
   const negocio = {

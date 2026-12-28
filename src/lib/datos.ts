@@ -2,6 +2,7 @@ import "server-only";
 import { cache } from "react";
 import { conBaseDeDatos } from "@/lib/env";
 import { supabasePublico } from "@/lib/supabase/server";
+export { urlProducto } from "./urls";
 import semilla from "./semilla.json";
 
 /* Tipos del contenido público */
@@ -22,7 +23,7 @@ export type Producto = {
   id: string; categoria_id: string; nombre: string; referencia: string | null; aplicacion: string | null;
   especificacion: string | null; marca: string | null; imagen_url: string | null; precio: number | null; mostrar_precio: boolean; destacado: boolean;
   /** Ficha técnica: [{ s: sección, f: [[símbolo, propiedad, valor, unidad]] }] */
-  especificaciones?: { s: string; f: [string, string, string, string][] }[]; equivalencias?: string[]; aplicaciones?: string[]; ficha_url?: string | null;
+  especificaciones?: { s: string; f: [string, string, string, string][] }[]; equivalencias?: string[]; aplicaciones?: string[]; ficha_url?: string | null; esquema_url?: string | null; slug?: string;
 };
 export type Zona = { id: string; tiempo: string; descripcion: string | null; orden: number };
 export type Aliado = { id: string; tipo: "marca" | "cliente"; nombre: string; logo_url: string | null; enlace: string | null; descripcion: string | null; orden: number };
@@ -56,15 +57,26 @@ export const categorias = cache(async () => {
   const d = await leer<Categoria>("categorias", "orden", "activa");
   return d.length ? d : (semilla.categorias as Categoria[]);
 });
+const aSlug = (t: string) => t.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
+/** Agrega a cada producto su dirección amigable: /productos/rodamientos/6205-2rs (o el id si la referencia se repite). */
+function conUrl(lista: Producto[]): Producto[] {
+  const cuenta = new Map<string, number>();
+  for (const p of lista) { const k = `${p.categoria_id}/${aSlug(p.referencia || p.nombre)}`; cuenta.set(k, (cuenta.get(k) ?? 0) + 1); }
+  return lista.map((p) => {
+    const s = aSlug(p.referencia || p.nombre);
+    return { ...p, slug: s && cuenta.get(`${p.categoria_id}/${s}`) === 1 ? s : p.id };
+  });
+}
 export const productos = cache(async () => {
   const d = await leer<Producto>("productos", "orden", "activo");
-  return d.length ? d : (semilla.productos as Producto[]);
+  return conUrl(d.length ? d : (semilla.productos as unknown as Producto[]));
 });
 export const envios = cache(async () => {
   const [z, t] = await Promise.all([leer<Zona>("zonas_envio", "orden"), leer<Tarifa>("tarifas_envio", "orden")]);
   return { zonas: z.length ? z : (semilla.zonas as Zona[]), tarifas: t.length ? t : (semilla.tarifas as Tarifa[]) };
 });
-export const producto = async (id: string) => (await productos()).find((p) => p.id === id) ?? null;
+export const producto = async (cat: string, item: string) => (await productos()).find((p) => p.categoria_id === cat && (p.slug === item || p.id === item)) ?? null;
+export const categoria = async (id: string) => (await categorias()).find((c) => c.id === id) ?? null;
 export const servicio = async (id: string) => (await servicios()).find((s) => s.id === id) ?? null;
 /** Marcas y clientes visibles. Sin base de datos, la página muestra los espacios vacíos. */
 export const aliados = cache(async () => {

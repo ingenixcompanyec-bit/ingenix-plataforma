@@ -408,7 +408,104 @@
    "mostrar_precio": false,
    "destacado": false,
    "orden": 1,
-   "activo": true
+   "activo": true,
+   "especificaciones": [
+    {
+     "s": "Dimensiones",
+     "f": [
+      [
+       "d",
+       "Diámetro interior",
+       "25",
+       "mm"
+      ],
+      [
+       "D",
+       "Diámetro exterior",
+       "52",
+       "mm"
+      ],
+      [
+       "B",
+       "Ancho",
+       "15",
+       "mm"
+      ]
+     ]
+    },
+    {
+     "s": "Datos de cálculo",
+     "f": [
+      [
+       "C",
+       "Capacidad de carga dinámica básica",
+       "14,8",
+       "kN"
+      ],
+      [
+       "C₀",
+       "Capacidad de carga estática básica",
+       "7,8",
+       "kN"
+      ],
+      [
+       "n",
+       "Velocidad límite (lubricación con grasa)",
+       "18.000",
+       "r/min"
+      ]
+     ]
+    },
+    {
+     "s": "Variantes disponibles",
+     "f": [
+      [
+       "",
+       "Abierto",
+       "Sin protección",
+       ""
+      ],
+      [
+       "ZZ / 2Z",
+       "Blindado",
+       "Tapas metálicas a ambos lados",
+       ""
+      ],
+      [
+       "2RS / 2RSH",
+       "Sellado",
+       "Sellos de caucho a ambos lados",
+       ""
+      ],
+      [
+       "C3",
+       "Juego interno",
+       "Mayor que el normal, para motores y altas temperaturas",
+       ""
+      ]
+     ]
+    },
+    {
+     "s": "Nota",
+     "f": [
+      [
+       "",
+       "Valores de referencia",
+       "Datos típicos de la serie ISO; la capacidad y la velocidad varían ligeramente según el fabricante (SKF, NSK, FAG, NTN, Timken).",
+       ""
+      ]
+     ]
+    }
+   ],
+   "equivalencias": [
+    "SKF 6205-2RSH",
+    "NSK 6205DDU",
+    "FAG 6205-2RSR",
+    "NTN 6205LLU"
+   ],
+   "aplicaciones": [
+    "Motores eléctricos, bombas, ventiladores y transmisiones"
+   ]
   },
   {
    "id": "00000000-0000-4000-8000-000000000002",
@@ -423,7 +520,104 @@
    "mostrar_precio": false,
    "destacado": false,
    "orden": 2,
-   "activo": true
+   "activo": true,
+   "especificaciones": [
+    {
+     "s": "Dimensiones",
+     "f": [
+      [
+       "d",
+       "Diámetro interior",
+       "40",
+       "mm"
+      ],
+      [
+       "D",
+       "Diámetro exterior",
+       "90",
+       "mm"
+      ],
+      [
+       "B",
+       "Ancho",
+       "23",
+       "mm"
+      ]
+     ]
+    },
+    {
+     "s": "Datos de cálculo",
+     "f": [
+      [
+       "C",
+       "Capacidad de carga dinámica básica",
+       "42,3",
+       "kN"
+      ],
+      [
+       "C₀",
+       "Capacidad de carga estática básica",
+       "24",
+       "kN"
+      ],
+      [
+       "n",
+       "Velocidad límite (lubricación con grasa)",
+       "11.000",
+       "r/min"
+      ]
+     ]
+    },
+    {
+     "s": "Variantes disponibles",
+     "f": [
+      [
+       "",
+       "Abierto",
+       "Sin protección",
+       ""
+      ],
+      [
+       "ZZ / 2Z",
+       "Blindado",
+       "Tapas metálicas a ambos lados",
+       ""
+      ],
+      [
+       "2RS / 2RSH",
+       "Sellado",
+       "Sellos de caucho a ambos lados",
+       ""
+      ],
+      [
+       "C3",
+       "Juego interno",
+       "Mayor que el normal, para motores y altas temperaturas",
+       ""
+      ]
+     ]
+    },
+    {
+     "s": "Nota",
+     "f": [
+      [
+       "",
+       "Valores de referencia",
+       "Datos típicos de la serie ISO; la capacidad y la velocidad varían ligeramente según el fabricante (SKF, NSK, FAG, NTN, Timken).",
+       ""
+      ]
+     ]
+    }
+   ],
+   "equivalencias": [
+    "SKF 6308-2Z",
+    "NSK 6308ZZ",
+    "FAG 6308-2ZR",
+    "NTN 6308ZZ"
+   ],
+   "aplicaciones": [
+    "Motores, bombas y reductores con cargas altas"
+   ]
   },
   {
    "id": "00000000-0000-4000-8000-000000000003",
@@ -438,7 +632,10 @@
    "mostrar_precio": false,
    "destacado": false,
    "orden": 3,
-   "activo": true
+   "activo": true,
+   "especificaciones": [],
+   "equivalencias": [],
+   "aplicaciones": []
   },
   {
    "id": "00000000-0000-4000-8000-000000000004",
@@ -453,7 +650,10 @@
    "mostrar_precio": false,
    "destacado": false,
    "orden": 4,
-   "activo": true
+   "activo": true,
+   "especificaciones": [],
+   "equivalencias": [],
+   "aplicaciones": []
   },
   {
    "id": "00000000-0000-4000-8000-000000000005",
@@ -468,7 +668,10 @@
    "mostrar_precio": false,
    "destacado": false,
    "orden": 5,
-   "activo": true
+   "activo": true,
+   "especificaciones": [],
+   "equivalencias": [],
+   "aplicaciones": []
   },
   {
    "id": "00000000-0000-4000-8000-000000000006",
@@ -483,7 +686,10 @@
    "mostrar_precio": false,
    "destacado": false,
    "orden": 6,
-   "activo": true
+   "activo": true,
+   "especificaciones": [],
+   "equivalencias": [],
+   "aplicaciones": []
   },
   {
    "id": "00000000-0000-4000-8000-000000000007",
@@ -498,7 +704,10 @@
    "mostrar_precio": false,
    "destacado": false,
    "orden": 7,
-   "activo": true
+   "activo": true,
+   "especificaciones": [],
+   "equivalencias": [],
+   "aplicaciones": []
   },
   {
    "id": "00000000-0000-4000-8000-000000000008",
@@ -513,7 +722,10 @@
    "mostrar_precio": false,
    "destacado": false,
    "orden": 8,
-   "activo": true
+   "activo": true,
+   "especificaciones": [],
+   "equivalencias": [],
+   "aplicaciones": []
   },
   {
    "id": "00000000-0000-4000-8000-000000000009",
@@ -528,7 +740,10 @@
    "mostrar_precio": false,
    "destacado": false,
    "orden": 9,
-   "activo": true
+   "activo": true,
+   "especificaciones": [],
+   "equivalencias": [],
+   "aplicaciones": []
   },
   {
    "id": "00000000-0000-4000-8000-000000000010",
@@ -543,7 +758,10 @@
    "mostrar_precio": false,
    "destacado": false,
    "orden": 10,
-   "activo": true
+   "activo": true,
+   "especificaciones": [],
+   "equivalencias": [],
+   "aplicaciones": []
   },
   {
    "id": "00000000-0000-4000-8000-000000000011",
@@ -558,7 +776,10 @@
    "mostrar_precio": false,
    "destacado": false,
    "orden": 11,
-   "activo": true
+   "activo": true,
+   "especificaciones": [],
+   "equivalencias": [],
+   "aplicaciones": []
   },
   {
    "id": "00000000-0000-4000-8000-000000000012",
@@ -573,7 +794,10 @@
    "mostrar_precio": false,
    "destacado": false,
    "orden": 12,
-   "activo": true
+   "activo": true,
+   "especificaciones": [],
+   "equivalencias": [],
+   "aplicaciones": []
   },
   {
    "id": "00000000-0000-4000-8000-000000000013",
@@ -588,7 +812,10 @@
    "mostrar_precio": false,
    "destacado": false,
    "orden": 13,
-   "activo": true
+   "activo": true,
+   "especificaciones": [],
+   "equivalencias": [],
+   "aplicaciones": []
   },
   {
    "id": "00000000-0000-4000-8000-000000000014",
@@ -603,7 +830,10 @@
    "mostrar_precio": false,
    "destacado": false,
    "orden": 14,
-   "activo": true
+   "activo": true,
+   "especificaciones": [],
+   "equivalencias": [],
+   "aplicaciones": []
   },
   {
    "id": "00000000-0000-4000-8000-000000000015",
@@ -618,7 +848,10 @@
    "mostrar_precio": false,
    "destacado": false,
    "orden": 15,
-   "activo": true
+   "activo": true,
+   "especificaciones": [],
+   "equivalencias": [],
+   "aplicaciones": []
   },
   {
    "id": "00000000-0000-4000-8000-000000000016",
@@ -633,7 +866,10 @@
    "mostrar_precio": false,
    "destacado": false,
    "orden": 16,
-   "activo": true
+   "activo": true,
+   "especificaciones": [],
+   "equivalencias": [],
+   "aplicaciones": []
   },
   {
    "id": "00000000-0000-4000-8000-000000000017",
@@ -648,7 +884,10 @@
    "mostrar_precio": false,
    "destacado": false,
    "orden": 17,
-   "activo": true
+   "activo": true,
+   "especificaciones": [],
+   "equivalencias": [],
+   "aplicaciones": []
   },
   {
    "id": "00000000-0000-4000-8000-000000000018",
@@ -663,7 +902,10 @@
    "mostrar_precio": false,
    "destacado": false,
    "orden": 18,
-   "activo": true
+   "activo": true,
+   "especificaciones": [],
+   "equivalencias": [],
+   "aplicaciones": []
   },
   {
    "id": "00000000-0000-4000-8000-000000000019",
@@ -678,7 +920,10 @@
    "mostrar_precio": false,
    "destacado": false,
    "orden": 19,
-   "activo": true
+   "activo": true,
+   "especificaciones": [],
+   "equivalencias": [],
+   "aplicaciones": []
   },
   {
    "id": "00000000-0000-4000-8000-000000000020",
@@ -693,7 +938,10 @@
    "mostrar_precio": false,
    "destacado": false,
    "orden": 20,
-   "activo": true
+   "activo": true,
+   "especificaciones": [],
+   "equivalencias": [],
+   "aplicaciones": []
   },
   {
    "id": "00000000-0000-4000-8000-000000000021",
@@ -708,7 +956,10 @@
    "mostrar_precio": false,
    "destacado": false,
    "orden": 21,
-   "activo": true
+   "activo": true,
+   "especificaciones": [],
+   "equivalencias": [],
+   "aplicaciones": []
   },
   {
    "id": "00000000-0000-4000-8000-000000000022",
@@ -723,7 +974,10 @@
    "mostrar_precio": false,
    "destacado": false,
    "orden": 22,
-   "activo": true
+   "activo": true,
+   "especificaciones": [],
+   "equivalencias": [],
+   "aplicaciones": []
   },
   {
    "id": "00000000-0000-4000-8000-000000000023",
@@ -738,7 +992,10 @@
    "mostrar_precio": false,
    "destacado": false,
    "orden": 23,
-   "activo": true
+   "activo": true,
+   "especificaciones": [],
+   "equivalencias": [],
+   "aplicaciones": []
   },
   {
    "id": "00000000-0000-4000-8000-000000000024",
@@ -753,7 +1010,10 @@
    "mostrar_precio": false,
    "destacado": false,
    "orden": 24,
-   "activo": true
+   "activo": true,
+   "especificaciones": [],
+   "equivalencias": [],
+   "aplicaciones": []
   },
   {
    "id": "00000000-0000-4000-8000-000000000025",
@@ -768,7 +1028,3965 @@
    "mostrar_precio": false,
    "destacado": false,
    "orden": 25,
-   "activo": true
+   "activo": true,
+   "especificaciones": [],
+   "equivalencias": [],
+   "aplicaciones": []
+  },
+  {
+   "id": "af5a8ccf-3983-5da9-a2a8-dac1daae043b",
+   "categoria_id": "rodamientos",
+   "nombre": "Rodamiento rígido de bolas, serie ligera",
+   "referencia": "6000",
+   "aplicacion": "Motores",
+   "especificacion": "10 × 26 × 8 mm",
+   "marca": null,
+   "imagen_url": null,
+   "precio": null,
+   "mostrar_precio": false,
+   "destacado": false,
+   "orden": 101,
+   "activo": true,
+   "especificaciones": [
+    {
+     "s": "Dimensiones",
+     "f": [
+      [
+       "d",
+       "Diámetro interior",
+       "10",
+       "mm"
+      ],
+      [
+       "D",
+       "Diámetro exterior",
+       "26",
+       "mm"
+      ],
+      [
+       "B",
+       "Ancho",
+       "8",
+       "mm"
+      ]
+     ]
+    },
+    {
+     "s": "Datos de cálculo",
+     "f": [
+      [
+       "C",
+       "Capacidad de carga dinámica básica",
+       "4,75",
+       "kN"
+      ],
+      [
+       "C₀",
+       "Capacidad de carga estática básica",
+       "1,96",
+       "kN"
+      ],
+      [
+       "n",
+       "Velocidad límite (lubricación con grasa)",
+       "40.000",
+       "r/min"
+      ]
+     ]
+    },
+    {
+     "s": "Variantes disponibles",
+     "f": [
+      [
+       "",
+       "Abierto",
+       "Sin protección",
+       ""
+      ],
+      [
+       "ZZ / 2Z",
+       "Blindado",
+       "Tapas metálicas a ambos lados",
+       ""
+      ],
+      [
+       "2RS / 2RSH",
+       "Sellado",
+       "Sellos de caucho a ambos lados",
+       ""
+      ],
+      [
+       "C3",
+       "Juego interno",
+       "Mayor que el normal, para motores y altas temperaturas",
+       ""
+      ]
+     ]
+    },
+    {
+     "s": "Nota",
+     "f": [
+      [
+       "",
+       "Valores de referencia",
+       "Datos típicos de la serie ISO; la capacidad y la velocidad varían ligeramente según el fabricante (SKF, NSK, FAG, NTN, Timken).",
+       ""
+      ]
+     ]
+    }
+   ],
+   "equivalencias": [
+    "SKF 6000",
+    "NSK 6000",
+    "FAG 6000",
+    "NTN 6000",
+    "Timken 6000"
+   ],
+   "aplicaciones": [
+    "Motores pequeños, ventiladores y electrodomésticos"
+   ]
+  },
+  {
+   "id": "f470fd1f-f260-5812-9988-527c06d38930",
+   "categoria_id": "rodamientos",
+   "nombre": "Rodamiento rígido de bolas, serie ligera",
+   "referencia": "6001",
+   "aplicacion": "Motores",
+   "especificacion": "12 × 28 × 8 mm",
+   "marca": null,
+   "imagen_url": null,
+   "precio": null,
+   "mostrar_precio": false,
+   "destacado": false,
+   "orden": 102,
+   "activo": true,
+   "especificaciones": [
+    {
+     "s": "Dimensiones",
+     "f": [
+      [
+       "d",
+       "Diámetro interior",
+       "12",
+       "mm"
+      ],
+      [
+       "D",
+       "Diámetro exterior",
+       "28",
+       "mm"
+      ],
+      [
+       "B",
+       "Ancho",
+       "8",
+       "mm"
+      ]
+     ]
+    },
+    {
+     "s": "Datos de cálculo",
+     "f": [
+      [
+       "C",
+       "Capacidad de carga dinámica básica",
+       "5,4",
+       "kN"
+      ],
+      [
+       "C₀",
+       "Capacidad de carga estática básica",
+       "2,36",
+       "kN"
+      ],
+      [
+       "n",
+       "Velocidad límite (lubricación con grasa)",
+       "38.000",
+       "r/min"
+      ]
+     ]
+    },
+    {
+     "s": "Variantes disponibles",
+     "f": [
+      [
+       "",
+       "Abierto",
+       "Sin protección",
+       ""
+      ],
+      [
+       "ZZ / 2Z",
+       "Blindado",
+       "Tapas metálicas a ambos lados",
+       ""
+      ],
+      [
+       "2RS / 2RSH",
+       "Sellado",
+       "Sellos de caucho a ambos lados",
+       ""
+      ],
+      [
+       "C3",
+       "Juego interno",
+       "Mayor que el normal, para motores y altas temperaturas",
+       ""
+      ]
+     ]
+    },
+    {
+     "s": "Nota",
+     "f": [
+      [
+       "",
+       "Valores de referencia",
+       "Datos típicos de la serie ISO; la capacidad y la velocidad varían ligeramente según el fabricante (SKF, NSK, FAG, NTN, Timken).",
+       ""
+      ]
+     ]
+    }
+   ],
+   "equivalencias": [
+    "SKF 6001",
+    "NSK 6001",
+    "FAG 6001",
+    "NTN 6001",
+    "Timken 6001"
+   ],
+   "aplicaciones": [
+    "Motores pequeños, ventiladores y electrodomésticos"
+   ]
+  },
+  {
+   "id": "bb407d77-bbd4-5dc5-bd68-c4d0575c0fbb",
+   "categoria_id": "rodamientos",
+   "nombre": "Rodamiento rígido de bolas, serie ligera",
+   "referencia": "6002",
+   "aplicacion": "Motores",
+   "especificacion": "15 × 32 × 9 mm",
+   "marca": null,
+   "imagen_url": null,
+   "precio": null,
+   "mostrar_precio": false,
+   "destacado": false,
+   "orden": 103,
+   "activo": true,
+   "especificaciones": [
+    {
+     "s": "Dimensiones",
+     "f": [
+      [
+       "d",
+       "Diámetro interior",
+       "15",
+       "mm"
+      ],
+      [
+       "D",
+       "Diámetro exterior",
+       "32",
+       "mm"
+      ],
+      [
+       "B",
+       "Ancho",
+       "9",
+       "mm"
+      ]
+     ]
+    },
+    {
+     "s": "Datos de cálculo",
+     "f": [
+      [
+       "C",
+       "Capacidad de carga dinámica básica",
+       "5,85",
+       "kN"
+      ],
+      [
+       "C₀",
+       "Capacidad de carga estática básica",
+       "2,85",
+       "kN"
+      ],
+      [
+       "n",
+       "Velocidad límite (lubricación con grasa)",
+       "32.000",
+       "r/min"
+      ]
+     ]
+    },
+    {
+     "s": "Variantes disponibles",
+     "f": [
+      [
+       "",
+       "Abierto",
+       "Sin protección",
+       ""
+      ],
+      [
+       "ZZ / 2Z",
+       "Blindado",
+       "Tapas metálicas a ambos lados",
+       ""
+      ],
+      [
+       "2RS / 2RSH",
+       "Sellado",
+       "Sellos de caucho a ambos lados",
+       ""
+      ],
+      [
+       "C3",
+       "Juego interno",
+       "Mayor que el normal, para motores y altas temperaturas",
+       ""
+      ]
+     ]
+    },
+    {
+     "s": "Nota",
+     "f": [
+      [
+       "",
+       "Valores de referencia",
+       "Datos típicos de la serie ISO; la capacidad y la velocidad varían ligeramente según el fabricante (SKF, NSK, FAG, NTN, Timken).",
+       ""
+      ]
+     ]
+    }
+   ],
+   "equivalencias": [
+    "SKF 6002",
+    "NSK 6002",
+    "FAG 6002",
+    "NTN 6002",
+    "Timken 6002"
+   ],
+   "aplicaciones": [
+    "Motores pequeños, ventiladores y electrodomésticos"
+   ]
+  },
+  {
+   "id": "2bd52cb6-1269-53cf-8b78-debd46da4eea",
+   "categoria_id": "rodamientos",
+   "nombre": "Rodamiento rígido de bolas, serie ligera",
+   "referencia": "6003",
+   "aplicacion": "Motores",
+   "especificacion": "17 × 35 × 10 mm",
+   "marca": null,
+   "imagen_url": null,
+   "precio": null,
+   "mostrar_precio": false,
+   "destacado": false,
+   "orden": 104,
+   "activo": true,
+   "especificaciones": [
+    {
+     "s": "Dimensiones",
+     "f": [
+      [
+       "d",
+       "Diámetro interior",
+       "17",
+       "mm"
+      ],
+      [
+       "D",
+       "Diámetro exterior",
+       "35",
+       "mm"
+      ],
+      [
+       "B",
+       "Ancho",
+       "10",
+       "mm"
+      ]
+     ]
+    },
+    {
+     "s": "Datos de cálculo",
+     "f": [
+      [
+       "C",
+       "Capacidad de carga dinámica básica",
+       "6,37",
+       "kN"
+      ],
+      [
+       "C₀",
+       "Capacidad de carga estática básica",
+       "3,25",
+       "kN"
+      ],
+      [
+       "n",
+       "Velocidad límite (lubricación con grasa)",
+       "28.000",
+       "r/min"
+      ]
+     ]
+    },
+    {
+     "s": "Variantes disponibles",
+     "f": [
+      [
+       "",
+       "Abierto",
+       "Sin protección",
+       ""
+      ],
+      [
+       "ZZ / 2Z",
+       "Blindado",
+       "Tapas metálicas a ambos lados",
+       ""
+      ],
+      [
+       "2RS / 2RSH",
+       "Sellado",
+       "Sellos de caucho a ambos lados",
+       ""
+      ],
+      [
+       "C3",
+       "Juego interno",
+       "Mayor que el normal, para motores y altas temperaturas",
+       ""
+      ]
+     ]
+    },
+    {
+     "s": "Nota",
+     "f": [
+      [
+       "",
+       "Valores de referencia",
+       "Datos típicos de la serie ISO; la capacidad y la velocidad varían ligeramente según el fabricante (SKF, NSK, FAG, NTN, Timken).",
+       ""
+      ]
+     ]
+    }
+   ],
+   "equivalencias": [
+    "SKF 6003",
+    "NSK 6003",
+    "FAG 6003",
+    "NTN 6003",
+    "Timken 6003"
+   ],
+   "aplicaciones": [
+    "Motores pequeños, ventiladores y electrodomésticos"
+   ]
+  },
+  {
+   "id": "2c188b33-fd38-585c-aecb-f390c7fc27d7",
+   "categoria_id": "rodamientos",
+   "nombre": "Rodamiento rígido de bolas, serie ligera",
+   "referencia": "6004",
+   "aplicacion": "Motores",
+   "especificacion": "20 × 42 × 12 mm",
+   "marca": null,
+   "imagen_url": null,
+   "precio": null,
+   "mostrar_precio": false,
+   "destacado": false,
+   "orden": 105,
+   "activo": true,
+   "especificaciones": [
+    {
+     "s": "Dimensiones",
+     "f": [
+      [
+       "d",
+       "Diámetro interior",
+       "20",
+       "mm"
+      ],
+      [
+       "D",
+       "Diámetro exterior",
+       "42",
+       "mm"
+      ],
+      [
+       "B",
+       "Ancho",
+       "12",
+       "mm"
+      ]
+     ]
+    },
+    {
+     "s": "Datos de cálculo",
+     "f": [
+      [
+       "C",
+       "Capacidad de carga dinámica básica",
+       "9,95",
+       "kN"
+      ],
+      [
+       "C₀",
+       "Capacidad de carga estática básica",
+       "5",
+       "kN"
+      ],
+      [
+       "n",
+       "Velocidad límite (lubricación con grasa)",
+       "24.000",
+       "r/min"
+      ]
+     ]
+    },
+    {
+     "s": "Variantes disponibles",
+     "f": [
+      [
+       "",
+       "Abierto",
+       "Sin protección",
+       ""
+      ],
+      [
+       "ZZ / 2Z",
+       "Blindado",
+       "Tapas metálicas a ambos lados",
+       ""
+      ],
+      [
+       "2RS / 2RSH",
+       "Sellado",
+       "Sellos de caucho a ambos lados",
+       ""
+      ],
+      [
+       "C3",
+       "Juego interno",
+       "Mayor que el normal, para motores y altas temperaturas",
+       ""
+      ]
+     ]
+    },
+    {
+     "s": "Nota",
+     "f": [
+      [
+       "",
+       "Valores de referencia",
+       "Datos típicos de la serie ISO; la capacidad y la velocidad varían ligeramente según el fabricante (SKF, NSK, FAG, NTN, Timken).",
+       ""
+      ]
+     ]
+    }
+   ],
+   "equivalencias": [
+    "SKF 6004",
+    "NSK 6004",
+    "FAG 6004",
+    "NTN 6004",
+    "Timken 6004"
+   ],
+   "aplicaciones": [
+    "Motores pequeños, ventiladores y electrodomésticos"
+   ]
+  },
+  {
+   "id": "0e1d7057-cccd-5338-9000-0f003dc379e8",
+   "categoria_id": "rodamientos",
+   "nombre": "Rodamiento rígido de bolas, serie ligera",
+   "referencia": "6005",
+   "aplicacion": "Motores",
+   "especificacion": "25 × 47 × 12 mm",
+   "marca": null,
+   "imagen_url": null,
+   "precio": null,
+   "mostrar_precio": false,
+   "destacado": false,
+   "orden": 106,
+   "activo": true,
+   "especificaciones": [
+    {
+     "s": "Dimensiones",
+     "f": [
+      [
+       "d",
+       "Diámetro interior",
+       "25",
+       "mm"
+      ],
+      [
+       "D",
+       "Diámetro exterior",
+       "47",
+       "mm"
+      ],
+      [
+       "B",
+       "Ancho",
+       "12",
+       "mm"
+      ]
+     ]
+    },
+    {
+     "s": "Datos de cálculo",
+     "f": [
+      [
+       "C",
+       "Capacidad de carga dinámica básica",
+       "11,9",
+       "kN"
+      ],
+      [
+       "C₀",
+       "Capacidad de carga estática básica",
+       "6,55",
+       "kN"
+      ],
+      [
+       "n",
+       "Velocidad límite (lubricación con grasa)",
+       "20.000",
+       "r/min"
+      ]
+     ]
+    },
+    {
+     "s": "Variantes disponibles",
+     "f": [
+      [
+       "",
+       "Abierto",
+       "Sin protección",
+       ""
+      ],
+      [
+       "ZZ / 2Z",
+       "Blindado",
+       "Tapas metálicas a ambos lados",
+       ""
+      ],
+      [
+       "2RS / 2RSH",
+       "Sellado",
+       "Sellos de caucho a ambos lados",
+       ""
+      ],
+      [
+       "C3",
+       "Juego interno",
+       "Mayor que el normal, para motores y altas temperaturas",
+       ""
+      ]
+     ]
+    },
+    {
+     "s": "Nota",
+     "f": [
+      [
+       "",
+       "Valores de referencia",
+       "Datos típicos de la serie ISO; la capacidad y la velocidad varían ligeramente según el fabricante (SKF, NSK, FAG, NTN, Timken).",
+       ""
+      ]
+     ]
+    }
+   ],
+   "equivalencias": [
+    "SKF 6005",
+    "NSK 6005",
+    "FAG 6005",
+    "NTN 6005",
+    "Timken 6005"
+   ],
+   "aplicaciones": [
+    "Motores pequeños, ventiladores y electrodomésticos"
+   ]
+  },
+  {
+   "id": "708dde9c-971b-546c-aa45-cac051a116b3",
+   "categoria_id": "rodamientos",
+   "nombre": "Rodamiento rígido de bolas, serie ligera",
+   "referencia": "6006",
+   "aplicacion": "Motores",
+   "especificacion": "30 × 55 × 13 mm",
+   "marca": null,
+   "imagen_url": null,
+   "precio": null,
+   "mostrar_precio": false,
+   "destacado": false,
+   "orden": 107,
+   "activo": true,
+   "especificaciones": [
+    {
+     "s": "Dimensiones",
+     "f": [
+      [
+       "d",
+       "Diámetro interior",
+       "30",
+       "mm"
+      ],
+      [
+       "D",
+       "Diámetro exterior",
+       "55",
+       "mm"
+      ],
+      [
+       "B",
+       "Ancho",
+       "13",
+       "mm"
+      ]
+     ]
+    },
+    {
+     "s": "Datos de cálculo",
+     "f": [
+      [
+       "C",
+       "Capacidad de carga dinámica básica",
+       "13,8",
+       "kN"
+      ],
+      [
+       "C₀",
+       "Capacidad de carga estática básica",
+       "8,3",
+       "kN"
+      ],
+      [
+       "n",
+       "Velocidad límite (lubricación con grasa)",
+       "17.000",
+       "r/min"
+      ]
+     ]
+    },
+    {
+     "s": "Variantes disponibles",
+     "f": [
+      [
+       "",
+       "Abierto",
+       "Sin protección",
+       ""
+      ],
+      [
+       "ZZ / 2Z",
+       "Blindado",
+       "Tapas metálicas a ambos lados",
+       ""
+      ],
+      [
+       "2RS / 2RSH",
+       "Sellado",
+       "Sellos de caucho a ambos lados",
+       ""
+      ],
+      [
+       "C3",
+       "Juego interno",
+       "Mayor que el normal, para motores y altas temperaturas",
+       ""
+      ]
+     ]
+    },
+    {
+     "s": "Nota",
+     "f": [
+      [
+       "",
+       "Valores de referencia",
+       "Datos típicos de la serie ISO; la capacidad y la velocidad varían ligeramente según el fabricante (SKF, NSK, FAG, NTN, Timken).",
+       ""
+      ]
+     ]
+    }
+   ],
+   "equivalencias": [
+    "SKF 6006",
+    "NSK 6006",
+    "FAG 6006",
+    "NTN 6006",
+    "Timken 6006"
+   ],
+   "aplicaciones": [
+    "Motores pequeños, ventiladores y electrodomésticos"
+   ]
+  },
+  {
+   "id": "f9132010-3132-5d6c-a817-b3bdd54e145f",
+   "categoria_id": "rodamientos",
+   "nombre": "Rodamiento rígido de bolas, serie ligera",
+   "referencia": "6007",
+   "aplicacion": "Motores",
+   "especificacion": "35 × 62 × 14 mm",
+   "marca": null,
+   "imagen_url": null,
+   "precio": null,
+   "mostrar_precio": false,
+   "destacado": false,
+   "orden": 108,
+   "activo": true,
+   "especificaciones": [
+    {
+     "s": "Dimensiones",
+     "f": [
+      [
+       "d",
+       "Diámetro interior",
+       "35",
+       "mm"
+      ],
+      [
+       "D",
+       "Diámetro exterior",
+       "62",
+       "mm"
+      ],
+      [
+       "B",
+       "Ancho",
+       "14",
+       "mm"
+      ]
+     ]
+    },
+    {
+     "s": "Datos de cálculo",
+     "f": [
+      [
+       "C",
+       "Capacidad de carga dinámica básica",
+       "16,8",
+       "kN"
+      ],
+      [
+       "C₀",
+       "Capacidad de carga estática básica",
+       "10,2",
+       "kN"
+      ],
+      [
+       "n",
+       "Velocidad límite (lubricación con grasa)",
+       "15.000",
+       "r/min"
+      ]
+     ]
+    },
+    {
+     "s": "Variantes disponibles",
+     "f": [
+      [
+       "",
+       "Abierto",
+       "Sin protección",
+       ""
+      ],
+      [
+       "ZZ / 2Z",
+       "Blindado",
+       "Tapas metálicas a ambos lados",
+       ""
+      ],
+      [
+       "2RS / 2RSH",
+       "Sellado",
+       "Sellos de caucho a ambos lados",
+       ""
+      ],
+      [
+       "C3",
+       "Juego interno",
+       "Mayor que el normal, para motores y altas temperaturas",
+       ""
+      ]
+     ]
+    },
+    {
+     "s": "Nota",
+     "f": [
+      [
+       "",
+       "Valores de referencia",
+       "Datos típicos de la serie ISO; la capacidad y la velocidad varían ligeramente según el fabricante (SKF, NSK, FAG, NTN, Timken).",
+       ""
+      ]
+     ]
+    }
+   ],
+   "equivalencias": [
+    "SKF 6007",
+    "NSK 6007",
+    "FAG 6007",
+    "NTN 6007",
+    "Timken 6007"
+   ],
+   "aplicaciones": [
+    "Motores pequeños, ventiladores y electrodomésticos"
+   ]
+  },
+  {
+   "id": "bb9f1f1a-c62f-5b84-a6e9-49841b472a9c",
+   "categoria_id": "rodamientos",
+   "nombre": "Rodamiento rígido de bolas, serie ligera",
+   "referencia": "6008",
+   "aplicacion": "Motores",
+   "especificacion": "40 × 68 × 15 mm",
+   "marca": null,
+   "imagen_url": null,
+   "precio": null,
+   "mostrar_precio": false,
+   "destacado": false,
+   "orden": 109,
+   "activo": true,
+   "especificaciones": [
+    {
+     "s": "Dimensiones",
+     "f": [
+      [
+       "d",
+       "Diámetro interior",
+       "40",
+       "mm"
+      ],
+      [
+       "D",
+       "Diámetro exterior",
+       "68",
+       "mm"
+      ],
+      [
+       "B",
+       "Ancho",
+       "15",
+       "mm"
+      ]
+     ]
+    },
+    {
+     "s": "Datos de cálculo",
+     "f": [
+      [
+       "C",
+       "Capacidad de carga dinámica básica",
+       "17,8",
+       "kN"
+      ],
+      [
+       "C₀",
+       "Capacidad de carga estática básica",
+       "11",
+       "kN"
+      ],
+      [
+       "n",
+       "Velocidad límite (lubricación con grasa)",
+       "14.000",
+       "r/min"
+      ]
+     ]
+    },
+    {
+     "s": "Variantes disponibles",
+     "f": [
+      [
+       "",
+       "Abierto",
+       "Sin protección",
+       ""
+      ],
+      [
+       "ZZ / 2Z",
+       "Blindado",
+       "Tapas metálicas a ambos lados",
+       ""
+      ],
+      [
+       "2RS / 2RSH",
+       "Sellado",
+       "Sellos de caucho a ambos lados",
+       ""
+      ],
+      [
+       "C3",
+       "Juego interno",
+       "Mayor que el normal, para motores y altas temperaturas",
+       ""
+      ]
+     ]
+    },
+    {
+     "s": "Nota",
+     "f": [
+      [
+       "",
+       "Valores de referencia",
+       "Datos típicos de la serie ISO; la capacidad y la velocidad varían ligeramente según el fabricante (SKF, NSK, FAG, NTN, Timken).",
+       ""
+      ]
+     ]
+    }
+   ],
+   "equivalencias": [
+    "SKF 6008",
+    "NSK 6008",
+    "FAG 6008",
+    "NTN 6008",
+    "Timken 6008"
+   ],
+   "aplicaciones": [
+    "Motores pequeños, ventiladores y electrodomésticos"
+   ]
+  },
+  {
+   "id": "23f94746-6b34-50af-b579-d42f29730a2c",
+   "categoria_id": "rodamientos",
+   "nombre": "Rodamiento rígido de bolas, serie ligera",
+   "referencia": "6009",
+   "aplicacion": "Motores",
+   "especificacion": "45 × 75 × 16 mm",
+   "marca": null,
+   "imagen_url": null,
+   "precio": null,
+   "mostrar_precio": false,
+   "destacado": false,
+   "orden": 110,
+   "activo": true,
+   "especificaciones": [
+    {
+     "s": "Dimensiones",
+     "f": [
+      [
+       "d",
+       "Diámetro interior",
+       "45",
+       "mm"
+      ],
+      [
+       "D",
+       "Diámetro exterior",
+       "75",
+       "mm"
+      ],
+      [
+       "B",
+       "Ancho",
+       "16",
+       "mm"
+      ]
+     ]
+    },
+    {
+     "s": "Datos de cálculo",
+     "f": [
+      [
+       "C",
+       "Capacidad de carga dinámica básica",
+       "22,1",
+       "kN"
+      ],
+      [
+       "C₀",
+       "Capacidad de carga estática básica",
+       "14,6",
+       "kN"
+      ],
+      [
+       "n",
+       "Velocidad límite (lubricación con grasa)",
+       "12.000",
+       "r/min"
+      ]
+     ]
+    },
+    {
+     "s": "Variantes disponibles",
+     "f": [
+      [
+       "",
+       "Abierto",
+       "Sin protección",
+       ""
+      ],
+      [
+       "ZZ / 2Z",
+       "Blindado",
+       "Tapas metálicas a ambos lados",
+       ""
+      ],
+      [
+       "2RS / 2RSH",
+       "Sellado",
+       "Sellos de caucho a ambos lados",
+       ""
+      ],
+      [
+       "C3",
+       "Juego interno",
+       "Mayor que el normal, para motores y altas temperaturas",
+       ""
+      ]
+     ]
+    },
+    {
+     "s": "Nota",
+     "f": [
+      [
+       "",
+       "Valores de referencia",
+       "Datos típicos de la serie ISO; la capacidad y la velocidad varían ligeramente según el fabricante (SKF, NSK, FAG, NTN, Timken).",
+       ""
+      ]
+     ]
+    }
+   ],
+   "equivalencias": [
+    "SKF 6009",
+    "NSK 6009",
+    "FAG 6009",
+    "NTN 6009",
+    "Timken 6009"
+   ],
+   "aplicaciones": [
+    "Motores pequeños, ventiladores y electrodomésticos"
+   ]
+  },
+  {
+   "id": "3aaa6c72-8f38-57d0-a4ec-c804f78b4229",
+   "categoria_id": "rodamientos",
+   "nombre": "Rodamiento rígido de bolas, serie ligera",
+   "referencia": "6010",
+   "aplicacion": "Motores",
+   "especificacion": "50 × 80 × 16 mm",
+   "marca": null,
+   "imagen_url": null,
+   "precio": null,
+   "mostrar_precio": false,
+   "destacado": false,
+   "orden": 111,
+   "activo": true,
+   "especificaciones": [
+    {
+     "s": "Dimensiones",
+     "f": [
+      [
+       "d",
+       "Diámetro interior",
+       "50",
+       "mm"
+      ],
+      [
+       "D",
+       "Diámetro exterior",
+       "80",
+       "mm"
+      ],
+      [
+       "B",
+       "Ancho",
+       "16",
+       "mm"
+      ]
+     ]
+    },
+    {
+     "s": "Datos de cálculo",
+     "f": [
+      [
+       "C",
+       "Capacidad de carga dinámica básica",
+       "22,9",
+       "kN"
+      ],
+      [
+       "C₀",
+       "Capacidad de carga estática básica",
+       "16",
+       "kN"
+      ],
+      [
+       "n",
+       "Velocidad límite (lubricación con grasa)",
+       "11.000",
+       "r/min"
+      ]
+     ]
+    },
+    {
+     "s": "Variantes disponibles",
+     "f": [
+      [
+       "",
+       "Abierto",
+       "Sin protección",
+       ""
+      ],
+      [
+       "ZZ / 2Z",
+       "Blindado",
+       "Tapas metálicas a ambos lados",
+       ""
+      ],
+      [
+       "2RS / 2RSH",
+       "Sellado",
+       "Sellos de caucho a ambos lados",
+       ""
+      ],
+      [
+       "C3",
+       "Juego interno",
+       "Mayor que el normal, para motores y altas temperaturas",
+       ""
+      ]
+     ]
+    },
+    {
+     "s": "Nota",
+     "f": [
+      [
+       "",
+       "Valores de referencia",
+       "Datos típicos de la serie ISO; la capacidad y la velocidad varían ligeramente según el fabricante (SKF, NSK, FAG, NTN, Timken).",
+       ""
+      ]
+     ]
+    }
+   ],
+   "equivalencias": [
+    "SKF 6010",
+    "NSK 6010",
+    "FAG 6010",
+    "NTN 6010",
+    "Timken 6010"
+   ],
+   "aplicaciones": [
+    "Motores pequeños, ventiladores y electrodomésticos"
+   ]
+  },
+  {
+   "id": "364b1db3-80bc-5823-8f78-86e56e5d152d",
+   "categoria_id": "rodamientos",
+   "nombre": "Rodamiento rígido de bolas",
+   "referencia": "6200",
+   "aplicacion": "Motores",
+   "especificacion": "10 × 30 × 9 mm",
+   "marca": null,
+   "imagen_url": null,
+   "precio": null,
+   "mostrar_precio": false,
+   "destacado": false,
+   "orden": 112,
+   "activo": true,
+   "especificaciones": [
+    {
+     "s": "Dimensiones",
+     "f": [
+      [
+       "d",
+       "Diámetro interior",
+       "10",
+       "mm"
+      ],
+      [
+       "D",
+       "Diámetro exterior",
+       "30",
+       "mm"
+      ],
+      [
+       "B",
+       "Ancho",
+       "9",
+       "mm"
+      ]
+     ]
+    },
+    {
+     "s": "Datos de cálculo",
+     "f": [
+      [
+       "C",
+       "Capacidad de carga dinámica básica",
+       "5,4",
+       "kN"
+      ],
+      [
+       "C₀",
+       "Capacidad de carga estática básica",
+       "2,36",
+       "kN"
+      ],
+      [
+       "n",
+       "Velocidad límite (lubricación con grasa)",
+       "36.000",
+       "r/min"
+      ]
+     ]
+    },
+    {
+     "s": "Variantes disponibles",
+     "f": [
+      [
+       "",
+       "Abierto",
+       "Sin protección",
+       ""
+      ],
+      [
+       "ZZ / 2Z",
+       "Blindado",
+       "Tapas metálicas a ambos lados",
+       ""
+      ],
+      [
+       "2RS / 2RSH",
+       "Sellado",
+       "Sellos de caucho a ambos lados",
+       ""
+      ],
+      [
+       "C3",
+       "Juego interno",
+       "Mayor que el normal, para motores y altas temperaturas",
+       ""
+      ]
+     ]
+    },
+    {
+     "s": "Nota",
+     "f": [
+      [
+       "",
+       "Valores de referencia",
+       "Datos típicos de la serie ISO; la capacidad y la velocidad varían ligeramente según el fabricante (SKF, NSK, FAG, NTN, Timken).",
+       ""
+      ]
+     ]
+    }
+   ],
+   "equivalencias": [
+    "SKF 6200",
+    "NSK 6200",
+    "FAG 6200",
+    "NTN 6200",
+    "Timken 6200"
+   ],
+   "aplicaciones": [
+    "Motores eléctricos, bombas, ventiladores y transmisiones"
+   ]
+  },
+  {
+   "id": "c2a967d8-446d-5466-afde-4738a4188acf",
+   "categoria_id": "rodamientos",
+   "nombre": "Rodamiento rígido de bolas",
+   "referencia": "6201",
+   "aplicacion": "Motores",
+   "especificacion": "12 × 32 × 10 mm",
+   "marca": null,
+   "imagen_url": null,
+   "precio": null,
+   "mostrar_precio": false,
+   "destacado": false,
+   "orden": 113,
+   "activo": true,
+   "especificaciones": [
+    {
+     "s": "Dimensiones",
+     "f": [
+      [
+       "d",
+       "Diámetro interior",
+       "12",
+       "mm"
+      ],
+      [
+       "D",
+       "Diámetro exterior",
+       "32",
+       "mm"
+      ],
+      [
+       "B",
+       "Ancho",
+       "10",
+       "mm"
+      ]
+     ]
+    },
+    {
+     "s": "Datos de cálculo",
+     "f": [
+      [
+       "C",
+       "Capacidad de carga dinámica básica",
+       "7,28",
+       "kN"
+      ],
+      [
+       "C₀",
+       "Capacidad de carga estática básica",
+       "3,1",
+       "kN"
+      ],
+      [
+       "n",
+       "Velocidad límite (lubricación con grasa)",
+       "32.000",
+       "r/min"
+      ]
+     ]
+    },
+    {
+     "s": "Variantes disponibles",
+     "f": [
+      [
+       "",
+       "Abierto",
+       "Sin protección",
+       ""
+      ],
+      [
+       "ZZ / 2Z",
+       "Blindado",
+       "Tapas metálicas a ambos lados",
+       ""
+      ],
+      [
+       "2RS / 2RSH",
+       "Sellado",
+       "Sellos de caucho a ambos lados",
+       ""
+      ],
+      [
+       "C3",
+       "Juego interno",
+       "Mayor que el normal, para motores y altas temperaturas",
+       ""
+      ]
+     ]
+    },
+    {
+     "s": "Nota",
+     "f": [
+      [
+       "",
+       "Valores de referencia",
+       "Datos típicos de la serie ISO; la capacidad y la velocidad varían ligeramente según el fabricante (SKF, NSK, FAG, NTN, Timken).",
+       ""
+      ]
+     ]
+    }
+   ],
+   "equivalencias": [
+    "SKF 6201",
+    "NSK 6201",
+    "FAG 6201",
+    "NTN 6201",
+    "Timken 6201"
+   ],
+   "aplicaciones": [
+    "Motores eléctricos, bombas, ventiladores y transmisiones"
+   ]
+  },
+  {
+   "id": "ee117ac8-8dd9-52bf-9ac7-6e4300025598",
+   "categoria_id": "rodamientos",
+   "nombre": "Rodamiento rígido de bolas",
+   "referencia": "6202",
+   "aplicacion": "Motores",
+   "especificacion": "15 × 35 × 11 mm",
+   "marca": null,
+   "imagen_url": null,
+   "precio": null,
+   "mostrar_precio": false,
+   "destacado": false,
+   "orden": 114,
+   "activo": true,
+   "especificaciones": [
+    {
+     "s": "Dimensiones",
+     "f": [
+      [
+       "d",
+       "Diámetro interior",
+       "15",
+       "mm"
+      ],
+      [
+       "D",
+       "Diámetro exterior",
+       "35",
+       "mm"
+      ],
+      [
+       "B",
+       "Ancho",
+       "11",
+       "mm"
+      ]
+     ]
+    },
+    {
+     "s": "Datos de cálculo",
+     "f": [
+      [
+       "C",
+       "Capacidad de carga dinámica básica",
+       "8,06",
+       "kN"
+      ],
+      [
+       "C₀",
+       "Capacidad de carga estática básica",
+       "3,75",
+       "kN"
+      ],
+      [
+       "n",
+       "Velocidad límite (lubricación con grasa)",
+       "28.000",
+       "r/min"
+      ]
+     ]
+    },
+    {
+     "s": "Variantes disponibles",
+     "f": [
+      [
+       "",
+       "Abierto",
+       "Sin protección",
+       ""
+      ],
+      [
+       "ZZ / 2Z",
+       "Blindado",
+       "Tapas metálicas a ambos lados",
+       ""
+      ],
+      [
+       "2RS / 2RSH",
+       "Sellado",
+       "Sellos de caucho a ambos lados",
+       ""
+      ],
+      [
+       "C3",
+       "Juego interno",
+       "Mayor que el normal, para motores y altas temperaturas",
+       ""
+      ]
+     ]
+    },
+    {
+     "s": "Nota",
+     "f": [
+      [
+       "",
+       "Valores de referencia",
+       "Datos típicos de la serie ISO; la capacidad y la velocidad varían ligeramente según el fabricante (SKF, NSK, FAG, NTN, Timken).",
+       ""
+      ]
+     ]
+    }
+   ],
+   "equivalencias": [
+    "SKF 6202",
+    "NSK 6202",
+    "FAG 6202",
+    "NTN 6202",
+    "Timken 6202"
+   ],
+   "aplicaciones": [
+    "Motores eléctricos, bombas, ventiladores y transmisiones"
+   ]
+  },
+  {
+   "id": "76ed9d3a-6a42-58e2-8ba1-05cbcc5c5878",
+   "categoria_id": "rodamientos",
+   "nombre": "Rodamiento rígido de bolas",
+   "referencia": "6203",
+   "aplicacion": "Motores",
+   "especificacion": "17 × 40 × 12 mm",
+   "marca": null,
+   "imagen_url": null,
+   "precio": null,
+   "mostrar_precio": false,
+   "destacado": false,
+   "orden": 115,
+   "activo": true,
+   "especificaciones": [
+    {
+     "s": "Dimensiones",
+     "f": [
+      [
+       "d",
+       "Diámetro interior",
+       "17",
+       "mm"
+      ],
+      [
+       "D",
+       "Diámetro exterior",
+       "40",
+       "mm"
+      ],
+      [
+       "B",
+       "Ancho",
+       "12",
+       "mm"
+      ]
+     ]
+    },
+    {
+     "s": "Datos de cálculo",
+     "f": [
+      [
+       "C",
+       "Capacidad de carga dinámica básica",
+       "9,95",
+       "kN"
+      ],
+      [
+       "C₀",
+       "Capacidad de carga estática básica",
+       "4,75",
+       "kN"
+      ],
+      [
+       "n",
+       "Velocidad límite (lubricación con grasa)",
+       "24.000",
+       "r/min"
+      ]
+     ]
+    },
+    {
+     "s": "Variantes disponibles",
+     "f": [
+      [
+       "",
+       "Abierto",
+       "Sin protección",
+       ""
+      ],
+      [
+       "ZZ / 2Z",
+       "Blindado",
+       "Tapas metálicas a ambos lados",
+       ""
+      ],
+      [
+       "2RS / 2RSH",
+       "Sellado",
+       "Sellos de caucho a ambos lados",
+       ""
+      ],
+      [
+       "C3",
+       "Juego interno",
+       "Mayor que el normal, para motores y altas temperaturas",
+       ""
+      ]
+     ]
+    },
+    {
+     "s": "Nota",
+     "f": [
+      [
+       "",
+       "Valores de referencia",
+       "Datos típicos de la serie ISO; la capacidad y la velocidad varían ligeramente según el fabricante (SKF, NSK, FAG, NTN, Timken).",
+       ""
+      ]
+     ]
+    }
+   ],
+   "equivalencias": [
+    "SKF 6203",
+    "NSK 6203",
+    "FAG 6203",
+    "NTN 6203",
+    "Timken 6203"
+   ],
+   "aplicaciones": [
+    "Motores eléctricos, bombas, ventiladores y transmisiones"
+   ]
+  },
+  {
+   "id": "aeb20515-16a4-5f95-90ce-cda8bb024b9a",
+   "categoria_id": "rodamientos",
+   "nombre": "Rodamiento rígido de bolas",
+   "referencia": "6204",
+   "aplicacion": "Motores",
+   "especificacion": "20 × 47 × 14 mm",
+   "marca": null,
+   "imagen_url": null,
+   "precio": null,
+   "mostrar_precio": false,
+   "destacado": false,
+   "orden": 116,
+   "activo": true,
+   "especificaciones": [
+    {
+     "s": "Dimensiones",
+     "f": [
+      [
+       "d",
+       "Diámetro interior",
+       "20",
+       "mm"
+      ],
+      [
+       "D",
+       "Diámetro exterior",
+       "47",
+       "mm"
+      ],
+      [
+       "B",
+       "Ancho",
+       "14",
+       "mm"
+      ]
+     ]
+    },
+    {
+     "s": "Datos de cálculo",
+     "f": [
+      [
+       "C",
+       "Capacidad de carga dinámica básica",
+       "13,5",
+       "kN"
+      ],
+      [
+       "C₀",
+       "Capacidad de carga estática básica",
+       "6,55",
+       "kN"
+      ],
+      [
+       "n",
+       "Velocidad límite (lubricación con grasa)",
+       "20.000",
+       "r/min"
+      ]
+     ]
+    },
+    {
+     "s": "Variantes disponibles",
+     "f": [
+      [
+       "",
+       "Abierto",
+       "Sin protección",
+       ""
+      ],
+      [
+       "ZZ / 2Z",
+       "Blindado",
+       "Tapas metálicas a ambos lados",
+       ""
+      ],
+      [
+       "2RS / 2RSH",
+       "Sellado",
+       "Sellos de caucho a ambos lados",
+       ""
+      ],
+      [
+       "C3",
+       "Juego interno",
+       "Mayor que el normal, para motores y altas temperaturas",
+       ""
+      ]
+     ]
+    },
+    {
+     "s": "Nota",
+     "f": [
+      [
+       "",
+       "Valores de referencia",
+       "Datos típicos de la serie ISO; la capacidad y la velocidad varían ligeramente según el fabricante (SKF, NSK, FAG, NTN, Timken).",
+       ""
+      ]
+     ]
+    }
+   ],
+   "equivalencias": [
+    "SKF 6204",
+    "NSK 6204",
+    "FAG 6204",
+    "NTN 6204",
+    "Timken 6204"
+   ],
+   "aplicaciones": [
+    "Motores eléctricos, bombas, ventiladores y transmisiones"
+   ]
+  },
+  {
+   "id": "10a9f92a-a305-51a6-954c-77874dba9ca5",
+   "categoria_id": "rodamientos",
+   "nombre": "Rodamiento rígido de bolas",
+   "referencia": "6206",
+   "aplicacion": "Motores",
+   "especificacion": "30 × 62 × 16 mm",
+   "marca": null,
+   "imagen_url": null,
+   "precio": null,
+   "mostrar_precio": false,
+   "destacado": false,
+   "orden": 118,
+   "activo": true,
+   "especificaciones": [
+    {
+     "s": "Dimensiones",
+     "f": [
+      [
+       "d",
+       "Diámetro interior",
+       "30",
+       "mm"
+      ],
+      [
+       "D",
+       "Diámetro exterior",
+       "62",
+       "mm"
+      ],
+      [
+       "B",
+       "Ancho",
+       "16",
+       "mm"
+      ]
+     ]
+    },
+    {
+     "s": "Datos de cálculo",
+     "f": [
+      [
+       "C",
+       "Capacidad de carga dinámica básica",
+       "20,3",
+       "kN"
+      ],
+      [
+       "C₀",
+       "Capacidad de carga estática básica",
+       "11,2",
+       "kN"
+      ],
+      [
+       "n",
+       "Velocidad límite (lubricación con grasa)",
+       "15.000",
+       "r/min"
+      ]
+     ]
+    },
+    {
+     "s": "Variantes disponibles",
+     "f": [
+      [
+       "",
+       "Abierto",
+       "Sin protección",
+       ""
+      ],
+      [
+       "ZZ / 2Z",
+       "Blindado",
+       "Tapas metálicas a ambos lados",
+       ""
+      ],
+      [
+       "2RS / 2RSH",
+       "Sellado",
+       "Sellos de caucho a ambos lados",
+       ""
+      ],
+      [
+       "C3",
+       "Juego interno",
+       "Mayor que el normal, para motores y altas temperaturas",
+       ""
+      ]
+     ]
+    },
+    {
+     "s": "Nota",
+     "f": [
+      [
+       "",
+       "Valores de referencia",
+       "Datos típicos de la serie ISO; la capacidad y la velocidad varían ligeramente según el fabricante (SKF, NSK, FAG, NTN, Timken).",
+       ""
+      ]
+     ]
+    }
+   ],
+   "equivalencias": [
+    "SKF 6206",
+    "NSK 6206",
+    "FAG 6206",
+    "NTN 6206",
+    "Timken 6206"
+   ],
+   "aplicaciones": [
+    "Motores eléctricos, bombas, ventiladores y transmisiones"
+   ]
+  },
+  {
+   "id": "921a320b-aea8-5be7-a129-3ebea553b77d",
+   "categoria_id": "rodamientos",
+   "nombre": "Rodamiento rígido de bolas",
+   "referencia": "6207",
+   "aplicacion": "Motores",
+   "especificacion": "35 × 72 × 17 mm",
+   "marca": null,
+   "imagen_url": null,
+   "precio": null,
+   "mostrar_precio": false,
+   "destacado": false,
+   "orden": 119,
+   "activo": true,
+   "especificaciones": [
+    {
+     "s": "Dimensiones",
+     "f": [
+      [
+       "d",
+       "Diámetro interior",
+       "35",
+       "mm"
+      ],
+      [
+       "D",
+       "Diámetro exterior",
+       "72",
+       "mm"
+      ],
+      [
+       "B",
+       "Ancho",
+       "17",
+       "mm"
+      ]
+     ]
+    },
+    {
+     "s": "Datos de cálculo",
+     "f": [
+      [
+       "C",
+       "Capacidad de carga dinámica básica",
+       "27",
+       "kN"
+      ],
+      [
+       "C₀",
+       "Capacidad de carga estática básica",
+       "15,3",
+       "kN"
+      ],
+      [
+       "n",
+       "Velocidad límite (lubricación con grasa)",
+       "13.000",
+       "r/min"
+      ]
+     ]
+    },
+    {
+     "s": "Variantes disponibles",
+     "f": [
+      [
+       "",
+       "Abierto",
+       "Sin protección",
+       ""
+      ],
+      [
+       "ZZ / 2Z",
+       "Blindado",
+       "Tapas metálicas a ambos lados",
+       ""
+      ],
+      [
+       "2RS / 2RSH",
+       "Sellado",
+       "Sellos de caucho a ambos lados",
+       ""
+      ],
+      [
+       "C3",
+       "Juego interno",
+       "Mayor que el normal, para motores y altas temperaturas",
+       ""
+      ]
+     ]
+    },
+    {
+     "s": "Nota",
+     "f": [
+      [
+       "",
+       "Valores de referencia",
+       "Datos típicos de la serie ISO; la capacidad y la velocidad varían ligeramente según el fabricante (SKF, NSK, FAG, NTN, Timken).",
+       ""
+      ]
+     ]
+    }
+   ],
+   "equivalencias": [
+    "SKF 6207",
+    "NSK 6207",
+    "FAG 6207",
+    "NTN 6207",
+    "Timken 6207"
+   ],
+   "aplicaciones": [
+    "Motores eléctricos, bombas, ventiladores y transmisiones"
+   ]
+  },
+  {
+   "id": "461b3dfe-eed7-55b9-b316-b3d17ce24c4d",
+   "categoria_id": "rodamientos",
+   "nombre": "Rodamiento rígido de bolas",
+   "referencia": "6208",
+   "aplicacion": "Motores",
+   "especificacion": "40 × 80 × 18 mm",
+   "marca": null,
+   "imagen_url": null,
+   "precio": null,
+   "mostrar_precio": false,
+   "destacado": false,
+   "orden": 120,
+   "activo": true,
+   "especificaciones": [
+    {
+     "s": "Dimensiones",
+     "f": [
+      [
+       "d",
+       "Diámetro interior",
+       "40",
+       "mm"
+      ],
+      [
+       "D",
+       "Diámetro exterior",
+       "80",
+       "mm"
+      ],
+      [
+       "B",
+       "Ancho",
+       "18",
+       "mm"
+      ]
+     ]
+    },
+    {
+     "s": "Datos de cálculo",
+     "f": [
+      [
+       "C",
+       "Capacidad de carga dinámica básica",
+       "32,5",
+       "kN"
+      ],
+      [
+       "C₀",
+       "Capacidad de carga estática básica",
+       "19",
+       "kN"
+      ],
+      [
+       "n",
+       "Velocidad límite (lubricación con grasa)",
+       "11.000",
+       "r/min"
+      ]
+     ]
+    },
+    {
+     "s": "Variantes disponibles",
+     "f": [
+      [
+       "",
+       "Abierto",
+       "Sin protección",
+       ""
+      ],
+      [
+       "ZZ / 2Z",
+       "Blindado",
+       "Tapas metálicas a ambos lados",
+       ""
+      ],
+      [
+       "2RS / 2RSH",
+       "Sellado",
+       "Sellos de caucho a ambos lados",
+       ""
+      ],
+      [
+       "C3",
+       "Juego interno",
+       "Mayor que el normal, para motores y altas temperaturas",
+       ""
+      ]
+     ]
+    },
+    {
+     "s": "Nota",
+     "f": [
+      [
+       "",
+       "Valores de referencia",
+       "Datos típicos de la serie ISO; la capacidad y la velocidad varían ligeramente según el fabricante (SKF, NSK, FAG, NTN, Timken).",
+       ""
+      ]
+     ]
+    }
+   ],
+   "equivalencias": [
+    "SKF 6208",
+    "NSK 6208",
+    "FAG 6208",
+    "NTN 6208",
+    "Timken 6208"
+   ],
+   "aplicaciones": [
+    "Motores eléctricos, bombas, ventiladores y transmisiones"
+   ]
+  },
+  {
+   "id": "8ec1b2cf-8468-5e08-a9ab-ad718c83e749",
+   "categoria_id": "rodamientos",
+   "nombre": "Rodamiento rígido de bolas",
+   "referencia": "6209",
+   "aplicacion": "Motores",
+   "especificacion": "45 × 85 × 19 mm",
+   "marca": null,
+   "imagen_url": null,
+   "precio": null,
+   "mostrar_precio": false,
+   "destacado": false,
+   "orden": 121,
+   "activo": true,
+   "especificaciones": [
+    {
+     "s": "Dimensiones",
+     "f": [
+      [
+       "d",
+       "Diámetro interior",
+       "45",
+       "mm"
+      ],
+      [
+       "D",
+       "Diámetro exterior",
+       "85",
+       "mm"
+      ],
+      [
+       "B",
+       "Ancho",
+       "19",
+       "mm"
+      ]
+     ]
+    },
+    {
+     "s": "Datos de cálculo",
+     "f": [
+      [
+       "C",
+       "Capacidad de carga dinámica básica",
+       "35,1",
+       "kN"
+      ],
+      [
+       "C₀",
+       "Capacidad de carga estática básica",
+       "21,6",
+       "kN"
+      ],
+      [
+       "n",
+       "Velocidad límite (lubricación con grasa)",
+       "11.000",
+       "r/min"
+      ]
+     ]
+    },
+    {
+     "s": "Variantes disponibles",
+     "f": [
+      [
+       "",
+       "Abierto",
+       "Sin protección",
+       ""
+      ],
+      [
+       "ZZ / 2Z",
+       "Blindado",
+       "Tapas metálicas a ambos lados",
+       ""
+      ],
+      [
+       "2RS / 2RSH",
+       "Sellado",
+       "Sellos de caucho a ambos lados",
+       ""
+      ],
+      [
+       "C3",
+       "Juego interno",
+       "Mayor que el normal, para motores y altas temperaturas",
+       ""
+      ]
+     ]
+    },
+    {
+     "s": "Nota",
+     "f": [
+      [
+       "",
+       "Valores de referencia",
+       "Datos típicos de la serie ISO; la capacidad y la velocidad varían ligeramente según el fabricante (SKF, NSK, FAG, NTN, Timken).",
+       ""
+      ]
+     ]
+    }
+   ],
+   "equivalencias": [
+    "SKF 6209",
+    "NSK 6209",
+    "FAG 6209",
+    "NTN 6209",
+    "Timken 6209"
+   ],
+   "aplicaciones": [
+    "Motores eléctricos, bombas, ventiladores y transmisiones"
+   ]
+  },
+  {
+   "id": "17fa8136-bc4b-5d1f-8fe3-67d70a9a6dd1",
+   "categoria_id": "rodamientos",
+   "nombre": "Rodamiento rígido de bolas",
+   "referencia": "6210",
+   "aplicacion": "Motores",
+   "especificacion": "50 × 90 × 20 mm",
+   "marca": null,
+   "imagen_url": null,
+   "precio": null,
+   "mostrar_precio": false,
+   "destacado": false,
+   "orden": 122,
+   "activo": true,
+   "especificaciones": [
+    {
+     "s": "Dimensiones",
+     "f": [
+      [
+       "d",
+       "Diámetro interior",
+       "50",
+       "mm"
+      ],
+      [
+       "D",
+       "Diámetro exterior",
+       "90",
+       "mm"
+      ],
+      [
+       "B",
+       "Ancho",
+       "20",
+       "mm"
+      ]
+     ]
+    },
+    {
+     "s": "Datos de cálculo",
+     "f": [
+      [
+       "C",
+       "Capacidad de carga dinámica básica",
+       "37,1",
+       "kN"
+      ],
+      [
+       "C₀",
+       "Capacidad de carga estática básica",
+       "23,2",
+       "kN"
+      ],
+      [
+       "n",
+       "Velocidad límite (lubricación con grasa)",
+       "10.000",
+       "r/min"
+      ]
+     ]
+    },
+    {
+     "s": "Variantes disponibles",
+     "f": [
+      [
+       "",
+       "Abierto",
+       "Sin protección",
+       ""
+      ],
+      [
+       "ZZ / 2Z",
+       "Blindado",
+       "Tapas metálicas a ambos lados",
+       ""
+      ],
+      [
+       "2RS / 2RSH",
+       "Sellado",
+       "Sellos de caucho a ambos lados",
+       ""
+      ],
+      [
+       "C3",
+       "Juego interno",
+       "Mayor que el normal, para motores y altas temperaturas",
+       ""
+      ]
+     ]
+    },
+    {
+     "s": "Nota",
+     "f": [
+      [
+       "",
+       "Valores de referencia",
+       "Datos típicos de la serie ISO; la capacidad y la velocidad varían ligeramente según el fabricante (SKF, NSK, FAG, NTN, Timken).",
+       ""
+      ]
+     ]
+    }
+   ],
+   "equivalencias": [
+    "SKF 6210",
+    "NSK 6210",
+    "FAG 6210",
+    "NTN 6210",
+    "Timken 6210"
+   ],
+   "aplicaciones": [
+    "Motores eléctricos, bombas, ventiladores y transmisiones"
+   ]
+  },
+  {
+   "id": "c7895b11-fca6-5f02-936b-af14ce1b1013",
+   "categoria_id": "rodamientos",
+   "nombre": "Rodamiento rígido de bolas",
+   "referencia": "6211",
+   "aplicacion": "Motores",
+   "especificacion": "55 × 100 × 21 mm",
+   "marca": null,
+   "imagen_url": null,
+   "precio": null,
+   "mostrar_precio": false,
+   "destacado": false,
+   "orden": 123,
+   "activo": true,
+   "especificaciones": [
+    {
+     "s": "Dimensiones",
+     "f": [
+      [
+       "d",
+       "Diámetro interior",
+       "55",
+       "mm"
+      ],
+      [
+       "D",
+       "Diámetro exterior",
+       "100",
+       "mm"
+      ],
+      [
+       "B",
+       "Ancho",
+       "21",
+       "mm"
+      ]
+     ]
+    },
+    {
+     "s": "Datos de cálculo",
+     "f": [
+      [
+       "C",
+       "Capacidad de carga dinámica básica",
+       "46,2",
+       "kN"
+      ],
+      [
+       "C₀",
+       "Capacidad de carga estática básica",
+       "29",
+       "kN"
+      ],
+      [
+       "n",
+       "Velocidad límite (lubricación con grasa)",
+       "9.000",
+       "r/min"
+      ]
+     ]
+    },
+    {
+     "s": "Variantes disponibles",
+     "f": [
+      [
+       "",
+       "Abierto",
+       "Sin protección",
+       ""
+      ],
+      [
+       "ZZ / 2Z",
+       "Blindado",
+       "Tapas metálicas a ambos lados",
+       ""
+      ],
+      [
+       "2RS / 2RSH",
+       "Sellado",
+       "Sellos de caucho a ambos lados",
+       ""
+      ],
+      [
+       "C3",
+       "Juego interno",
+       "Mayor que el normal, para motores y altas temperaturas",
+       ""
+      ]
+     ]
+    },
+    {
+     "s": "Nota",
+     "f": [
+      [
+       "",
+       "Valores de referencia",
+       "Datos típicos de la serie ISO; la capacidad y la velocidad varían ligeramente según el fabricante (SKF, NSK, FAG, NTN, Timken).",
+       ""
+      ]
+     ]
+    }
+   ],
+   "equivalencias": [
+    "SKF 6211",
+    "NSK 6211",
+    "FAG 6211",
+    "NTN 6211",
+    "Timken 6211"
+   ],
+   "aplicaciones": [
+    "Motores eléctricos, bombas, ventiladores y transmisiones"
+   ]
+  },
+  {
+   "id": "8fc53082-f601-54a4-9227-2513c99449f0",
+   "categoria_id": "rodamientos",
+   "nombre": "Rodamiento rígido de bolas",
+   "referencia": "6212",
+   "aplicacion": "Motores",
+   "especificacion": "60 × 110 × 22 mm",
+   "marca": null,
+   "imagen_url": null,
+   "precio": null,
+   "mostrar_precio": false,
+   "destacado": false,
+   "orden": 124,
+   "activo": true,
+   "especificaciones": [
+    {
+     "s": "Dimensiones",
+     "f": [
+      [
+       "d",
+       "Diámetro interior",
+       "60",
+       "mm"
+      ],
+      [
+       "D",
+       "Diámetro exterior",
+       "110",
+       "mm"
+      ],
+      [
+       "B",
+       "Ancho",
+       "22",
+       "mm"
+      ]
+     ]
+    },
+    {
+     "s": "Datos de cálculo",
+     "f": [
+      [
+       "C",
+       "Capacidad de carga dinámica básica",
+       "55,3",
+       "kN"
+      ],
+      [
+       "C₀",
+       "Capacidad de carga estática básica",
+       "36",
+       "kN"
+      ],
+      [
+       "n",
+       "Velocidad límite (lubricación con grasa)",
+       "8.000",
+       "r/min"
+      ]
+     ]
+    },
+    {
+     "s": "Variantes disponibles",
+     "f": [
+      [
+       "",
+       "Abierto",
+       "Sin protección",
+       ""
+      ],
+      [
+       "ZZ / 2Z",
+       "Blindado",
+       "Tapas metálicas a ambos lados",
+       ""
+      ],
+      [
+       "2RS / 2RSH",
+       "Sellado",
+       "Sellos de caucho a ambos lados",
+       ""
+      ],
+      [
+       "C3",
+       "Juego interno",
+       "Mayor que el normal, para motores y altas temperaturas",
+       ""
+      ]
+     ]
+    },
+    {
+     "s": "Nota",
+     "f": [
+      [
+       "",
+       "Valores de referencia",
+       "Datos típicos de la serie ISO; la capacidad y la velocidad varían ligeramente según el fabricante (SKF, NSK, FAG, NTN, Timken).",
+       ""
+      ]
+     ]
+    }
+   ],
+   "equivalencias": [
+    "SKF 6212",
+    "NSK 6212",
+    "FAG 6212",
+    "NTN 6212",
+    "Timken 6212"
+   ],
+   "aplicaciones": [
+    "Motores eléctricos, bombas, ventiladores y transmisiones"
+   ]
+  },
+  {
+   "id": "8110506d-ec0f-5b70-8d7f-414515f0266e",
+   "categoria_id": "rodamientos",
+   "nombre": "Rodamiento rígido de bolas, serie media",
+   "referencia": "6300",
+   "aplicacion": "Bombas",
+   "especificacion": "10 × 35 × 11 mm",
+   "marca": null,
+   "imagen_url": null,
+   "precio": null,
+   "mostrar_precio": false,
+   "destacado": false,
+   "orden": 125,
+   "activo": true,
+   "especificaciones": [
+    {
+     "s": "Dimensiones",
+     "f": [
+      [
+       "d",
+       "Diámetro interior",
+       "10",
+       "mm"
+      ],
+      [
+       "D",
+       "Diámetro exterior",
+       "35",
+       "mm"
+      ],
+      [
+       "B",
+       "Ancho",
+       "11",
+       "mm"
+      ]
+     ]
+    },
+    {
+     "s": "Datos de cálculo",
+     "f": [
+      [
+       "C",
+       "Capacidad de carga dinámica básica",
+       "8,52",
+       "kN"
+      ],
+      [
+       "C₀",
+       "Capacidad de carga estática básica",
+       "3,4",
+       "kN"
+      ],
+      [
+       "n",
+       "Velocidad límite (lubricación con grasa)",
+       "32.000",
+       "r/min"
+      ]
+     ]
+    },
+    {
+     "s": "Variantes disponibles",
+     "f": [
+      [
+       "",
+       "Abierto",
+       "Sin protección",
+       ""
+      ],
+      [
+       "ZZ / 2Z",
+       "Blindado",
+       "Tapas metálicas a ambos lados",
+       ""
+      ],
+      [
+       "2RS / 2RSH",
+       "Sellado",
+       "Sellos de caucho a ambos lados",
+       ""
+      ],
+      [
+       "C3",
+       "Juego interno",
+       "Mayor que el normal, para motores y altas temperaturas",
+       ""
+      ]
+     ]
+    },
+    {
+     "s": "Nota",
+     "f": [
+      [
+       "",
+       "Valores de referencia",
+       "Datos típicos de la serie ISO; la capacidad y la velocidad varían ligeramente según el fabricante (SKF, NSK, FAG, NTN, Timken).",
+       ""
+      ]
+     ]
+    }
+   ],
+   "equivalencias": [
+    "SKF 6300",
+    "NSK 6300",
+    "FAG 6300",
+    "NTN 6300",
+    "Timken 6300"
+   ],
+   "aplicaciones": [
+    "Motores, bombas y reductores con cargas altas"
+   ]
+  },
+  {
+   "id": "693bf3ee-f816-55bf-9e5e-381cc83a7088",
+   "categoria_id": "rodamientos",
+   "nombre": "Rodamiento rígido de bolas, serie media",
+   "referencia": "6301",
+   "aplicacion": "Bombas",
+   "especificacion": "12 × 37 × 12 mm",
+   "marca": null,
+   "imagen_url": null,
+   "precio": null,
+   "mostrar_precio": false,
+   "destacado": false,
+   "orden": 126,
+   "activo": true,
+   "especificaciones": [
+    {
+     "s": "Dimensiones",
+     "f": [
+      [
+       "d",
+       "Diámetro interior",
+       "12",
+       "mm"
+      ],
+      [
+       "D",
+       "Diámetro exterior",
+       "37",
+       "mm"
+      ],
+      [
+       "B",
+       "Ancho",
+       "12",
+       "mm"
+      ]
+     ]
+    },
+    {
+     "s": "Datos de cálculo",
+     "f": [
+      [
+       "C",
+       "Capacidad de carga dinámica básica",
+       "10,1",
+       "kN"
+      ],
+      [
+       "C₀",
+       "Capacidad de carga estática básica",
+       "4,15",
+       "kN"
+      ],
+      [
+       "n",
+       "Velocidad límite (lubricación con grasa)",
+       "28.000",
+       "r/min"
+      ]
+     ]
+    },
+    {
+     "s": "Variantes disponibles",
+     "f": [
+      [
+       "",
+       "Abierto",
+       "Sin protección",
+       ""
+      ],
+      [
+       "ZZ / 2Z",
+       "Blindado",
+       "Tapas metálicas a ambos lados",
+       ""
+      ],
+      [
+       "2RS / 2RSH",
+       "Sellado",
+       "Sellos de caucho a ambos lados",
+       ""
+      ],
+      [
+       "C3",
+       "Juego interno",
+       "Mayor que el normal, para motores y altas temperaturas",
+       ""
+      ]
+     ]
+    },
+    {
+     "s": "Nota",
+     "f": [
+      [
+       "",
+       "Valores de referencia",
+       "Datos típicos de la serie ISO; la capacidad y la velocidad varían ligeramente según el fabricante (SKF, NSK, FAG, NTN, Timken).",
+       ""
+      ]
+     ]
+    }
+   ],
+   "equivalencias": [
+    "SKF 6301",
+    "NSK 6301",
+    "FAG 6301",
+    "NTN 6301",
+    "Timken 6301"
+   ],
+   "aplicaciones": [
+    "Motores, bombas y reductores con cargas altas"
+   ]
+  },
+  {
+   "id": "55b4e32e-254d-5c8e-a82c-efcb3e2ac21c",
+   "categoria_id": "rodamientos",
+   "nombre": "Rodamiento rígido de bolas, serie media",
+   "referencia": "6302",
+   "aplicacion": "Bombas",
+   "especificacion": "15 × 42 × 13 mm",
+   "marca": null,
+   "imagen_url": null,
+   "precio": null,
+   "mostrar_precio": false,
+   "destacado": false,
+   "orden": 127,
+   "activo": true,
+   "especificaciones": [
+    {
+     "s": "Dimensiones",
+     "f": [
+      [
+       "d",
+       "Diámetro interior",
+       "15",
+       "mm"
+      ],
+      [
+       "D",
+       "Diámetro exterior",
+       "42",
+       "mm"
+      ],
+      [
+       "B",
+       "Ancho",
+       "13",
+       "mm"
+      ]
+     ]
+    },
+    {
+     "s": "Datos de cálculo",
+     "f": [
+      [
+       "C",
+       "Capacidad de carga dinámica básica",
+       "11,9",
+       "kN"
+      ],
+      [
+       "C₀",
+       "Capacidad de carga estática básica",
+       "5,4",
+       "kN"
+      ],
+      [
+       "n",
+       "Velocidad límite (lubricación con grasa)",
+       "24.000",
+       "r/min"
+      ]
+     ]
+    },
+    {
+     "s": "Variantes disponibles",
+     "f": [
+      [
+       "",
+       "Abierto",
+       "Sin protección",
+       ""
+      ],
+      [
+       "ZZ / 2Z",
+       "Blindado",
+       "Tapas metálicas a ambos lados",
+       ""
+      ],
+      [
+       "2RS / 2RSH",
+       "Sellado",
+       "Sellos de caucho a ambos lados",
+       ""
+      ],
+      [
+       "C3",
+       "Juego interno",
+       "Mayor que el normal, para motores y altas temperaturas",
+       ""
+      ]
+     ]
+    },
+    {
+     "s": "Nota",
+     "f": [
+      [
+       "",
+       "Valores de referencia",
+       "Datos típicos de la serie ISO; la capacidad y la velocidad varían ligeramente según el fabricante (SKF, NSK, FAG, NTN, Timken).",
+       ""
+      ]
+     ]
+    }
+   ],
+   "equivalencias": [
+    "SKF 6302",
+    "NSK 6302",
+    "FAG 6302",
+    "NTN 6302",
+    "Timken 6302"
+   ],
+   "aplicaciones": [
+    "Motores, bombas y reductores con cargas altas"
+   ]
+  },
+  {
+   "id": "cea16a5e-e87a-5974-adc6-77381e321596",
+   "categoria_id": "rodamientos",
+   "nombre": "Rodamiento rígido de bolas, serie media",
+   "referencia": "6303",
+   "aplicacion": "Bombas",
+   "especificacion": "17 × 47 × 14 mm",
+   "marca": null,
+   "imagen_url": null,
+   "precio": null,
+   "mostrar_precio": false,
+   "destacado": false,
+   "orden": 128,
+   "activo": true,
+   "especificaciones": [
+    {
+     "s": "Dimensiones",
+     "f": [
+      [
+       "d",
+       "Diámetro interior",
+       "17",
+       "mm"
+      ],
+      [
+       "D",
+       "Diámetro exterior",
+       "47",
+       "mm"
+      ],
+      [
+       "B",
+       "Ancho",
+       "14",
+       "mm"
+      ]
+     ]
+    },
+    {
+     "s": "Datos de cálculo",
+     "f": [
+      [
+       "C",
+       "Capacidad de carga dinámica básica",
+       "14,3",
+       "kN"
+      ],
+      [
+       "C₀",
+       "Capacidad de carga estática básica",
+       "6,55",
+       "kN"
+      ],
+      [
+       "n",
+       "Velocidad límite (lubricación con grasa)",
+       "22.000",
+       "r/min"
+      ]
+     ]
+    },
+    {
+     "s": "Variantes disponibles",
+     "f": [
+      [
+       "",
+       "Abierto",
+       "Sin protección",
+       ""
+      ],
+      [
+       "ZZ / 2Z",
+       "Blindado",
+       "Tapas metálicas a ambos lados",
+       ""
+      ],
+      [
+       "2RS / 2RSH",
+       "Sellado",
+       "Sellos de caucho a ambos lados",
+       ""
+      ],
+      [
+       "C3",
+       "Juego interno",
+       "Mayor que el normal, para motores y altas temperaturas",
+       ""
+      ]
+     ]
+    },
+    {
+     "s": "Nota",
+     "f": [
+      [
+       "",
+       "Valores de referencia",
+       "Datos típicos de la serie ISO; la capacidad y la velocidad varían ligeramente según el fabricante (SKF, NSK, FAG, NTN, Timken).",
+       ""
+      ]
+     ]
+    }
+   ],
+   "equivalencias": [
+    "SKF 6303",
+    "NSK 6303",
+    "FAG 6303",
+    "NTN 6303",
+    "Timken 6303"
+   ],
+   "aplicaciones": [
+    "Motores, bombas y reductores con cargas altas"
+   ]
+  },
+  {
+   "id": "ce713715-ae1d-5815-8db9-4a45a1dd7aed",
+   "categoria_id": "rodamientos",
+   "nombre": "Rodamiento rígido de bolas, serie media",
+   "referencia": "6304",
+   "aplicacion": "Bombas",
+   "especificacion": "20 × 52 × 15 mm",
+   "marca": null,
+   "imagen_url": null,
+   "precio": null,
+   "mostrar_precio": false,
+   "destacado": false,
+   "orden": 129,
+   "activo": true,
+   "especificaciones": [
+    {
+     "s": "Dimensiones",
+     "f": [
+      [
+       "d",
+       "Diámetro interior",
+       "20",
+       "mm"
+      ],
+      [
+       "D",
+       "Diámetro exterior",
+       "52",
+       "mm"
+      ],
+      [
+       "B",
+       "Ancho",
+       "15",
+       "mm"
+      ]
+     ]
+    },
+    {
+     "s": "Datos de cálculo",
+     "f": [
+      [
+       "C",
+       "Capacidad de carga dinámica básica",
+       "16,8",
+       "kN"
+      ],
+      [
+       "C₀",
+       "Capacidad de carga estática básica",
+       "7,8",
+       "kN"
+      ],
+      [
+       "n",
+       "Velocidad límite (lubricación con grasa)",
+       "19.000",
+       "r/min"
+      ]
+     ]
+    },
+    {
+     "s": "Variantes disponibles",
+     "f": [
+      [
+       "",
+       "Abierto",
+       "Sin protección",
+       ""
+      ],
+      [
+       "ZZ / 2Z",
+       "Blindado",
+       "Tapas metálicas a ambos lados",
+       ""
+      ],
+      [
+       "2RS / 2RSH",
+       "Sellado",
+       "Sellos de caucho a ambos lados",
+       ""
+      ],
+      [
+       "C3",
+       "Juego interno",
+       "Mayor que el normal, para motores y altas temperaturas",
+       ""
+      ]
+     ]
+    },
+    {
+     "s": "Nota",
+     "f": [
+      [
+       "",
+       "Valores de referencia",
+       "Datos típicos de la serie ISO; la capacidad y la velocidad varían ligeramente según el fabricante (SKF, NSK, FAG, NTN, Timken).",
+       ""
+      ]
+     ]
+    }
+   ],
+   "equivalencias": [
+    "SKF 6304",
+    "NSK 6304",
+    "FAG 6304",
+    "NTN 6304",
+    "Timken 6304"
+   ],
+   "aplicaciones": [
+    "Motores, bombas y reductores con cargas altas"
+   ]
+  },
+  {
+   "id": "b2e711d6-ba80-5e57-b0ac-316f6916eab7",
+   "categoria_id": "rodamientos",
+   "nombre": "Rodamiento rígido de bolas, serie media",
+   "referencia": "6305",
+   "aplicacion": "Bombas",
+   "especificacion": "25 × 62 × 17 mm",
+   "marca": null,
+   "imagen_url": null,
+   "precio": null,
+   "mostrar_precio": false,
+   "destacado": false,
+   "orden": 130,
+   "activo": true,
+   "especificaciones": [
+    {
+     "s": "Dimensiones",
+     "f": [
+      [
+       "d",
+       "Diámetro interior",
+       "25",
+       "mm"
+      ],
+      [
+       "D",
+       "Diámetro exterior",
+       "62",
+       "mm"
+      ],
+      [
+       "B",
+       "Ancho",
+       "17",
+       "mm"
+      ]
+     ]
+    },
+    {
+     "s": "Datos de cálculo",
+     "f": [
+      [
+       "C",
+       "Capacidad de carga dinámica básica",
+       "23,4",
+       "kN"
+      ],
+      [
+       "C₀",
+       "Capacidad de carga estática básica",
+       "11,6",
+       "kN"
+      ],
+      [
+       "n",
+       "Velocidad límite (lubricación con grasa)",
+       "16.000",
+       "r/min"
+      ]
+     ]
+    },
+    {
+     "s": "Variantes disponibles",
+     "f": [
+      [
+       "",
+       "Abierto",
+       "Sin protección",
+       ""
+      ],
+      [
+       "ZZ / 2Z",
+       "Blindado",
+       "Tapas metálicas a ambos lados",
+       ""
+      ],
+      [
+       "2RS / 2RSH",
+       "Sellado",
+       "Sellos de caucho a ambos lados",
+       ""
+      ],
+      [
+       "C3",
+       "Juego interno",
+       "Mayor que el normal, para motores y altas temperaturas",
+       ""
+      ]
+     ]
+    },
+    {
+     "s": "Nota",
+     "f": [
+      [
+       "",
+       "Valores de referencia",
+       "Datos típicos de la serie ISO; la capacidad y la velocidad varían ligeramente según el fabricante (SKF, NSK, FAG, NTN, Timken).",
+       ""
+      ]
+     ]
+    }
+   ],
+   "equivalencias": [
+    "SKF 6305",
+    "NSK 6305",
+    "FAG 6305",
+    "NTN 6305",
+    "Timken 6305"
+   ],
+   "aplicaciones": [
+    "Motores, bombas y reductores con cargas altas"
+   ]
+  },
+  {
+   "id": "ccb49755-a9d5-547d-bca3-7790d52bfa2a",
+   "categoria_id": "rodamientos",
+   "nombre": "Rodamiento rígido de bolas, serie media",
+   "referencia": "6306",
+   "aplicacion": "Bombas",
+   "especificacion": "30 × 72 × 19 mm",
+   "marca": null,
+   "imagen_url": null,
+   "precio": null,
+   "mostrar_precio": false,
+   "destacado": false,
+   "orden": 131,
+   "activo": true,
+   "especificaciones": [
+    {
+     "s": "Dimensiones",
+     "f": [
+      [
+       "d",
+       "Diámetro interior",
+       "30",
+       "mm"
+      ],
+      [
+       "D",
+       "Diámetro exterior",
+       "72",
+       "mm"
+      ],
+      [
+       "B",
+       "Ancho",
+       "19",
+       "mm"
+      ]
+     ]
+    },
+    {
+     "s": "Datos de cálculo",
+     "f": [
+      [
+       "C",
+       "Capacidad de carga dinámica básica",
+       "29,6",
+       "kN"
+      ],
+      [
+       "C₀",
+       "Capacidad de carga estática básica",
+       "16",
+       "kN"
+      ],
+      [
+       "n",
+       "Velocidad límite (lubricación con grasa)",
+       "13.000",
+       "r/min"
+      ]
+     ]
+    },
+    {
+     "s": "Variantes disponibles",
+     "f": [
+      [
+       "",
+       "Abierto",
+       "Sin protección",
+       ""
+      ],
+      [
+       "ZZ / 2Z",
+       "Blindado",
+       "Tapas metálicas a ambos lados",
+       ""
+      ],
+      [
+       "2RS / 2RSH",
+       "Sellado",
+       "Sellos de caucho a ambos lados",
+       ""
+      ],
+      [
+       "C3",
+       "Juego interno",
+       "Mayor que el normal, para motores y altas temperaturas",
+       ""
+      ]
+     ]
+    },
+    {
+     "s": "Nota",
+     "f": [
+      [
+       "",
+       "Valores de referencia",
+       "Datos típicos de la serie ISO; la capacidad y la velocidad varían ligeramente según el fabricante (SKF, NSK, FAG, NTN, Timken).",
+       ""
+      ]
+     ]
+    }
+   ],
+   "equivalencias": [
+    "SKF 6306",
+    "NSK 6306",
+    "FAG 6306",
+    "NTN 6306",
+    "Timken 6306"
+   ],
+   "aplicaciones": [
+    "Motores, bombas y reductores con cargas altas"
+   ]
+  },
+  {
+   "id": "a5ef86ea-27ce-594a-a7a0-d87bf241f383",
+   "categoria_id": "rodamientos",
+   "nombre": "Rodamiento rígido de bolas, serie media",
+   "referencia": "6307",
+   "aplicacion": "Bombas",
+   "especificacion": "35 × 80 × 21 mm",
+   "marca": null,
+   "imagen_url": null,
+   "precio": null,
+   "mostrar_precio": false,
+   "destacado": false,
+   "orden": 132,
+   "activo": true,
+   "especificaciones": [
+    {
+     "s": "Dimensiones",
+     "f": [
+      [
+       "d",
+       "Diámetro interior",
+       "35",
+       "mm"
+      ],
+      [
+       "D",
+       "Diámetro exterior",
+       "80",
+       "mm"
+      ],
+      [
+       "B",
+       "Ancho",
+       "21",
+       "mm"
+      ]
+     ]
+    },
+    {
+     "s": "Datos de cálculo",
+     "f": [
+      [
+       "C",
+       "Capacidad de carga dinámica básica",
+       "35,1",
+       "kN"
+      ],
+      [
+       "C₀",
+       "Capacidad de carga estática básica",
+       "19",
+       "kN"
+      ],
+      [
+       "n",
+       "Velocidad límite (lubricación con grasa)",
+       "12.000",
+       "r/min"
+      ]
+     ]
+    },
+    {
+     "s": "Variantes disponibles",
+     "f": [
+      [
+       "",
+       "Abierto",
+       "Sin protección",
+       ""
+      ],
+      [
+       "ZZ / 2Z",
+       "Blindado",
+       "Tapas metálicas a ambos lados",
+       ""
+      ],
+      [
+       "2RS / 2RSH",
+       "Sellado",
+       "Sellos de caucho a ambos lados",
+       ""
+      ],
+      [
+       "C3",
+       "Juego interno",
+       "Mayor que el normal, para motores y altas temperaturas",
+       ""
+      ]
+     ]
+    },
+    {
+     "s": "Nota",
+     "f": [
+      [
+       "",
+       "Valores de referencia",
+       "Datos típicos de la serie ISO; la capacidad y la velocidad varían ligeramente según el fabricante (SKF, NSK, FAG, NTN, Timken).",
+       ""
+      ]
+     ]
+    }
+   ],
+   "equivalencias": [
+    "SKF 6307",
+    "NSK 6307",
+    "FAG 6307",
+    "NTN 6307",
+    "Timken 6307"
+   ],
+   "aplicaciones": [
+    "Motores, bombas y reductores con cargas altas"
+   ]
+  },
+  {
+   "id": "13633288-a978-50b6-b081-1323a5b98d59",
+   "categoria_id": "rodamientos",
+   "nombre": "Rodamiento rígido de bolas, serie media",
+   "referencia": "6309",
+   "aplicacion": "Bombas",
+   "especificacion": "45 × 100 × 25 mm",
+   "marca": null,
+   "imagen_url": null,
+   "precio": null,
+   "mostrar_precio": false,
+   "destacado": false,
+   "orden": 134,
+   "activo": true,
+   "especificaciones": [
+    {
+     "s": "Dimensiones",
+     "f": [
+      [
+       "d",
+       "Diámetro interior",
+       "45",
+       "mm"
+      ],
+      [
+       "D",
+       "Diámetro exterior",
+       "100",
+       "mm"
+      ],
+      [
+       "B",
+       "Ancho",
+       "25",
+       "mm"
+      ]
+     ]
+    },
+    {
+     "s": "Datos de cálculo",
+     "f": [
+      [
+       "C",
+       "Capacidad de carga dinámica básica",
+       "55,3",
+       "kN"
+      ],
+      [
+       "C₀",
+       "Capacidad de carga estática básica",
+       "31,5",
+       "kN"
+      ],
+      [
+       "n",
+       "Velocidad límite (lubricación con grasa)",
+       "9.500",
+       "r/min"
+      ]
+     ]
+    },
+    {
+     "s": "Variantes disponibles",
+     "f": [
+      [
+       "",
+       "Abierto",
+       "Sin protección",
+       ""
+      ],
+      [
+       "ZZ / 2Z",
+       "Blindado",
+       "Tapas metálicas a ambos lados",
+       ""
+      ],
+      [
+       "2RS / 2RSH",
+       "Sellado",
+       "Sellos de caucho a ambos lados",
+       ""
+      ],
+      [
+       "C3",
+       "Juego interno",
+       "Mayor que el normal, para motores y altas temperaturas",
+       ""
+      ]
+     ]
+    },
+    {
+     "s": "Nota",
+     "f": [
+      [
+       "",
+       "Valores de referencia",
+       "Datos típicos de la serie ISO; la capacidad y la velocidad varían ligeramente según el fabricante (SKF, NSK, FAG, NTN, Timken).",
+       ""
+      ]
+     ]
+    }
+   ],
+   "equivalencias": [
+    "SKF 6309",
+    "NSK 6309",
+    "FAG 6309",
+    "NTN 6309",
+    "Timken 6309"
+   ],
+   "aplicaciones": [
+    "Motores, bombas y reductores con cargas altas"
+   ]
+  },
+  {
+   "id": "cf8ef71a-3b32-5702-83f3-cde082757a7d",
+   "categoria_id": "rodamientos",
+   "nombre": "Rodamiento rígido de bolas, serie media",
+   "referencia": "6310",
+   "aplicacion": "Bombas",
+   "especificacion": "50 × 110 × 27 mm",
+   "marca": null,
+   "imagen_url": null,
+   "precio": null,
+   "mostrar_precio": false,
+   "destacado": false,
+   "orden": 135,
+   "activo": true,
+   "especificaciones": [
+    {
+     "s": "Dimensiones",
+     "f": [
+      [
+       "d",
+       "Diámetro interior",
+       "50",
+       "mm"
+      ],
+      [
+       "D",
+       "Diámetro exterior",
+       "110",
+       "mm"
+      ],
+      [
+       "B",
+       "Ancho",
+       "27",
+       "mm"
+      ]
+     ]
+    },
+    {
+     "s": "Datos de cálculo",
+     "f": [
+      [
+       "C",
+       "Capacidad de carga dinámica básica",
+       "65",
+       "kN"
+      ],
+      [
+       "C₀",
+       "Capacidad de carga estática básica",
+       "38",
+       "kN"
+      ],
+      [
+       "n",
+       "Velocidad límite (lubricación con grasa)",
+       "8.500",
+       "r/min"
+      ]
+     ]
+    },
+    {
+     "s": "Variantes disponibles",
+     "f": [
+      [
+       "",
+       "Abierto",
+       "Sin protección",
+       ""
+      ],
+      [
+       "ZZ / 2Z",
+       "Blindado",
+       "Tapas metálicas a ambos lados",
+       ""
+      ],
+      [
+       "2RS / 2RSH",
+       "Sellado",
+       "Sellos de caucho a ambos lados",
+       ""
+      ],
+      [
+       "C3",
+       "Juego interno",
+       "Mayor que el normal, para motores y altas temperaturas",
+       ""
+      ]
+     ]
+    },
+    {
+     "s": "Nota",
+     "f": [
+      [
+       "",
+       "Valores de referencia",
+       "Datos típicos de la serie ISO; la capacidad y la velocidad varían ligeramente según el fabricante (SKF, NSK, FAG, NTN, Timken).",
+       ""
+      ]
+     ]
+    }
+   ],
+   "equivalencias": [
+    "SKF 6310",
+    "NSK 6310",
+    "FAG 6310",
+    "NTN 6310",
+    "Timken 6310"
+   ],
+   "aplicaciones": [
+    "Motores, bombas y reductores con cargas altas"
+   ]
+  },
+  {
+   "id": "5dc9f2af-2230-5823-a8de-1c2f23bcb81c",
+   "categoria_id": "rodamientos",
+   "nombre": "Rodamiento rígido de bolas, serie media",
+   "referencia": "6311",
+   "aplicacion": "Bombas",
+   "especificacion": "55 × 120 × 29 mm",
+   "marca": null,
+   "imagen_url": null,
+   "precio": null,
+   "mostrar_precio": false,
+   "destacado": false,
+   "orden": 136,
+   "activo": true,
+   "especificaciones": [
+    {
+     "s": "Dimensiones",
+     "f": [
+      [
+       "d",
+       "Diámetro interior",
+       "55",
+       "mm"
+      ],
+      [
+       "D",
+       "Diámetro exterior",
+       "120",
+       "mm"
+      ],
+      [
+       "B",
+       "Ancho",
+       "29",
+       "mm"
+      ]
+     ]
+    },
+    {
+     "s": "Datos de cálculo",
+     "f": [
+      [
+       "C",
+       "Capacidad de carga dinámica básica",
+       "74,1",
+       "kN"
+      ],
+      [
+       "C₀",
+       "Capacidad de carga estática básica",
+       "45",
+       "kN"
+      ],
+      [
+       "n",
+       "Velocidad límite (lubricación con grasa)",
+       "8.000",
+       "r/min"
+      ]
+     ]
+    },
+    {
+     "s": "Variantes disponibles",
+     "f": [
+      [
+       "",
+       "Abierto",
+       "Sin protección",
+       ""
+      ],
+      [
+       "ZZ / 2Z",
+       "Blindado",
+       "Tapas metálicas a ambos lados",
+       ""
+      ],
+      [
+       "2RS / 2RSH",
+       "Sellado",
+       "Sellos de caucho a ambos lados",
+       ""
+      ],
+      [
+       "C3",
+       "Juego interno",
+       "Mayor que el normal, para motores y altas temperaturas",
+       ""
+      ]
+     ]
+    },
+    {
+     "s": "Nota",
+     "f": [
+      [
+       "",
+       "Valores de referencia",
+       "Datos típicos de la serie ISO; la capacidad y la velocidad varían ligeramente según el fabricante (SKF, NSK, FAG, NTN, Timken).",
+       ""
+      ]
+     ]
+    }
+   ],
+   "equivalencias": [
+    "SKF 6311",
+    "NSK 6311",
+    "FAG 6311",
+    "NTN 6311",
+    "Timken 6311"
+   ],
+   "aplicaciones": [
+    "Motores, bombas y reductores con cargas altas"
+   ]
+  },
+  {
+   "id": "af0f747e-60e1-519d-ad82-e258a62118e0",
+   "categoria_id": "rodamientos",
+   "nombre": "Rodamiento rígido de bolas, serie media",
+   "referencia": "6312",
+   "aplicacion": "Bombas",
+   "especificacion": "60 × 130 × 31 mm",
+   "marca": null,
+   "imagen_url": null,
+   "precio": null,
+   "mostrar_precio": false,
+   "destacado": false,
+   "orden": 137,
+   "activo": true,
+   "especificaciones": [
+    {
+     "s": "Dimensiones",
+     "f": [
+      [
+       "d",
+       "Diámetro interior",
+       "60",
+       "mm"
+      ],
+      [
+       "D",
+       "Diámetro exterior",
+       "130",
+       "mm"
+      ],
+      [
+       "B",
+       "Ancho",
+       "31",
+       "mm"
+      ]
+     ]
+    },
+    {
+     "s": "Datos de cálculo",
+     "f": [
+      [
+       "C",
+       "Capacidad de carga dinámica básica",
+       "85,2",
+       "kN"
+      ],
+      [
+       "C₀",
+       "Capacidad de carga estática básica",
+       "52",
+       "kN"
+      ],
+      [
+       "n",
+       "Velocidad límite (lubricación con grasa)",
+       "7.000",
+       "r/min"
+      ]
+     ]
+    },
+    {
+     "s": "Variantes disponibles",
+     "f": [
+      [
+       "",
+       "Abierto",
+       "Sin protección",
+       ""
+      ],
+      [
+       "ZZ / 2Z",
+       "Blindado",
+       "Tapas metálicas a ambos lados",
+       ""
+      ],
+      [
+       "2RS / 2RSH",
+       "Sellado",
+       "Sellos de caucho a ambos lados",
+       ""
+      ],
+      [
+       "C3",
+       "Juego interno",
+       "Mayor que el normal, para motores y altas temperaturas",
+       ""
+      ]
+     ]
+    },
+    {
+     "s": "Nota",
+     "f": [
+      [
+       "",
+       "Valores de referencia",
+       "Datos típicos de la serie ISO; la capacidad y la velocidad varían ligeramente según el fabricante (SKF, NSK, FAG, NTN, Timken).",
+       ""
+      ]
+     ]
+    }
+   ],
+   "equivalencias": [
+    "SKF 6312",
+    "NSK 6312",
+    "FAG 6312",
+    "NTN 6312",
+    "Timken 6312"
+   ],
+   "aplicaciones": [
+    "Motores, bombas y reductores con cargas altas"
+   ]
   }
  ],
  "zonas": [

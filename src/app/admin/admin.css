@@ -188,3 +188,19 @@
 .adm-aliado { display: inline-flex; align-items: center; gap: 12px; }
 .adm-aliado img { width: 72px; height: 32px; object-fit: contain; }
 .adm-aliado__vacio { width: 72px; height: 32px; display: inline-grid; place-items: center; font-size: 11px; color: #8a8f9c; border: 1px dashed #c5c9d3; border-radius: 6px; }
+/* Editor de ficha técnica */
+.adm-ficha { gap: 12px; }
+.adm-ficha__vacia { border: 1px dashed #c9cdd6; border-radius: 14px; padding: 18px; display: grid; gap: 12px; }
+.adm-ficha__plantillas { display: flex; flex-wrap: wrap; gap: 8px; }
+.adm-ficha__sec { border: 1px solid #e3e5ea; border-radius: 14px; padding: 14px 16px; margin: 0; display: grid; gap: 10px; background: #fff; }
+.adm-ficha__cab { display: flex; gap: 6px; align-items: center; }
+.adm-ficha__titulo { flex: 1; font-weight: 600; font-size: 16px; border: 0 !important; border-bottom: 1px solid #e3e5ea !important; border-radius: 0 !important; padding: 6px 2px !important; background: none; }
+.adm-ficha__fila { display: grid; grid-template-columns: 90px minmax(140px, 2fr) minmax(90px, 1.2fr) 80px 32px; gap: 6px; align-items: center; }
+.adm-ficha__fila input { width: 100%; padding: 8px 10px; border: 1px solid #e3e5ea; border-radius: 8px; font: inherit; font-size: 14px; background: #fafbfc; }
+.adm-ficha__fila input:focus { outline: 2px solid var(--accent, #2340FF); outline-offset: -1px; background: #fff; }
+.adm-ficha__fila--cab span { font-size: 12px; color: #6b6e7a; padding: 0 2px; }
+.adm-ficha__mini { border: 0; background: #f1f2f5; border-radius: 8px; min-width: 32px; height: 32px; font-size: 13px; cursor: pointer; color: #393C47; }
+.adm-ficha__mini:disabled { opacity: .35; cursor: default; }
+.adm-ficha__quitar { padding: 0 10px; color: #b42318; }
+.adm-ficha__agregar { justify-self: start; border: 0; background: none; color: var(--accent, #2340FF); font: inherit; font-size: 14px; cursor: pointer; padding: 4px 0; }
+@media (max-width: 720px) { .adm-ficha__fila { grid-template-columns: 1fr 1fr; } .adm-ficha__fila--cab { display: none; } }

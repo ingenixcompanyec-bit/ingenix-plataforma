@@ -3,7 +3,8 @@ alter table public.productos
   add column especificaciones jsonb not null default '[]'::jsonb,
   add column equivalencias text[] not null default '{}',
   add column aplicaciones text[] not null default '{}',
-  add column ficha_url text;
+  add column ficha_url text,
+  add column esquema_url text;
 comment on column public.productos.especificaciones is '[{"s":"Sección","f":[["símbolo","Propiedad","valor","unidad"]]}]';
 
 -- Rodamientos rígidos de bolas más vendidos (series 60, 62 y 63). Datos típicos ISO; varían ligeramente por fabricante.
@@ -19,7 +20,7 @@ create or replace function pg_temp.ficha(r _rod) returns jsonb language sql as $
     jsonb_build_object('s','Datos de cálculo','f',jsonb_build_array(
       jsonb_build_array('C','Capacidad de carga dinámica básica',pg_temp.fmt(r.c),'kN'),
       jsonb_build_array('C₀','Capacidad de carga estática básica',pg_temp.fmt(r.c0),'kN'),
-      jsonb_build_array('','Velocidad límite (lubricación con grasa)',replace(to_char(r.v,'FM999,999'),',','.'),'r/min'))),
+      jsonb_build_array('n','Velocidad límite (lubricación con grasa)',replace(to_char(r.v,'FM999,999'),',','.'),'r/min'))),
     jsonb_build_object('s','Variantes disponibles','f',jsonb_build_array(
       jsonb_build_array('','Abierto','Sin protección',''),
       jsonb_build_array('ZZ / 2Z','Blindado','Tapas metálicas a ambos lados',''),

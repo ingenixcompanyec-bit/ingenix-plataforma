@@ -2,6 +2,7 @@
 import { useActionState, useRef, useState } from "react";
 import { useFormStatus } from "react-dom";
 import type { DefCampo } from "@/lib/admin";
+import { EditorFicha } from "./EditorFicha";
 import { supabaseNavegador } from "@/lib/supabase/navegador";
 
 type Resultado = { ok: boolean; mensaje: string } | null;
@@ -61,6 +62,8 @@ export function CampoAdmin({ c, valor, opciones }: { c: DefCampo; valor: unknown
       input = <textarea {...comun} rows={c.tipo === "json" ? 5 : 4} defaultValue={v} />; break;
     case "seleccion":
       input = <select {...comun} defaultValue={v}>{!c.requerido && <option value="">—</option>}{(opciones ?? []).map((o) => <option key={o.valor} value={o.valor}>{o.texto}</option>)}</select>; break;
+    case "ficha":
+      return <EditorFicha nombre={c.nombre} inicial={valor} etiqueta={c.etiqueta} ayuda={c.ayuda} />;
     case "imagen":
       return <div className={`adm-field ${c.ancho === "completo" ? "adm-field--full" : ""}`}><span className="t-label">{c.etiqueta}</span><ImagenCampo nombre={c.nombre} inicial={v} requerido={c.requerido} /></div>;
     case "numero": input = <input {...comun} type="number" step="any" defaultValue={v} />; break;

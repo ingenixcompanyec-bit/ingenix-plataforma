@@ -50,7 +50,7 @@ export default async function Inicio() {
           <article className="story"><Foto src={img("almacen")} /><div className="body"><h3>Del hallazgo al repuesto en 24 a 48 horas</h3><p>Si la medición indica cambiar una pieza, la cotizamos y la suministramos. Mantenemos stock de repuestos de alta rotación.</p><Flecha href="/productos">Ver repuestos disponibles</Flecha></div></article>
         </div>
       </div></section>
-      <Rail titulo="Explore más" items={[...sv.map((x) => ({ foto: x.imagen_url, t: x.nombre, href: `/servicios/${x.id}` })), ...cs.map((c) => ({ foto: c.imagen_url, t: c.nombre, href: `/productos?cat=${c.id}` }))]} />
+      <Rail titulo="Explore más" items={[...sv.map((x) => ({ foto: x.imagen_url, t: x.nombre, href: `/servicios/${x.id}` })), ...cs.map((c) => ({ foto: c.imagen_url, t: c.nombre, href: `/productos/${c.id}` }))]} />
       <section id="s-por"><div className="wrap">
         <h2 style={{ maxWidth: 760, marginBottom: "clamp(36px,5vw,64px)" }}>Confiabilidad, control y respuesta local</h2>
         <div className="grid2">{s.ventajas.map((v) => <article className="feat" key={v.t}><Foto src={v.img} /><h3>{v.t}</h3><p>{v.d}</p></article>)}</div>

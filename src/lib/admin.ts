@@ -17,7 +17,7 @@ export async function requerirPersonal(rolMinimo: Rol = "ventas"): Promise<{ yo:
 }
 
 /* ---------- Lectura de formularios ---------- */
-export type TipoCampo = "texto" | "area" | "numero" | "booleano" | "lista" | "seleccion" | "imagen" | "hora" | "fecha" | "fechahora" | "color" | "json";
+export type TipoCampo = "texto" | "area" | "numero" | "booleano" | "lista" | "seleccion" | "imagen" | "hora" | "fecha" | "fechahora" | "color" | "json" | "ficha";
 export type DefCampo = { nombre: string; etiqueta: string; tipo: TipoCampo; opciones?: { valor: string; texto: string }[]; requerido?: boolean; ayuda?: string; ancho?: "completo" };
 
 export function leerCampos(fd: FormData, campos: DefCampo[]) {
@@ -29,7 +29,7 @@ export function leerCampos(fd: FormData, campos: DefCampo[]) {
       case "booleano": out[c.nombre] = v === "on" || v === "true"; break;
       case "numero": out[c.nombre] = s === "" ? null : Number(s); break;
       case "lista": out[c.nombre] = s.split("\n").map((x) => x.trim()).filter(Boolean); break;
-      case "json": try { out[c.nombre] = s ? JSON.parse(s) : []; } catch { throw new Error(`"${c.etiqueta}" no tiene un formato válido`); } break;
+      case "ficha": case "json": try { out[c.nombre] = s ? JSON.parse(s) : []; } catch { throw new Error(`"${c.etiqueta}" no tiene un formato válido`); } break;
       case "fechahora": out[c.nombre] = s ? `${s}:00-05:00` : null; break;
       default: out[c.nombre] = s === "" ? null : s;
     }
