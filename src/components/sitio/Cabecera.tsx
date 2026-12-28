@@ -2,7 +2,7 @@
 import Link from "next/link";
 import { usePathname, useRouter } from "next/navigation";
 import { useEffect, useRef, useState } from "react";
-import { useCarrito } from "./carrito";
+import { useBolsa, useCarrito } from "./carrito";
 
 export type GrupoMenu = [string, [string, string][]];
 
@@ -11,6 +11,7 @@ export function Cabecera({ grupos }: { grupos: GrupoMenu[] }) {
   const ruta = usePathname(), router = useRouter();
   const items = useCarrito();
   const n = items.reduce((a, i) => a + i.cantidad, 0);
+  const nb = useBolsa().reduce((a, i) => a + i.cantidad, 0);
   const [abierto, setAbierto] = useState(false), [scroll, setScroll] = useState(false);
   const panel = useRef<HTMLDivElement>(null), boton = useRef<HTMLButtonElement>(null);
 
@@ -67,6 +68,10 @@ export function Cabecera({ grupos }: { grupos: GrupoMenu[] }) {
             <Link className="icon-btn cart-btn" href="/cotizacion" aria-label={`Ver cotización (${n} ítems)`}>
               <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M7 3h7l4 4v14H7z" stroke="currentColor" strokeWidth="1.7" fill="none" strokeLinejoin="round" /><path d="M10 11h6M10 15h6" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" /></svg>
               <span className="badge" hidden={!n}>{n}</span>
+            </Link>
+            <Link className="icon-btn cart-btn" href="/bolsa" aria-label={`Ver bolsa de compra (${nb} artículos)`}>
+              <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M5 8h14l-1 12H6z" stroke="currentColor" strokeWidth="1.7" fill="none" strokeLinejoin="round" /><path d="M9 8V6.5a3 3 0 0 1 6 0V8" stroke="currentColor" strokeWidth="1.7" fill="none" strokeLinecap="round" /></svg>
+              <span className="badge" hidden={!nb}>{nb}</span>
             </Link>
           </div>
         </div>

@@ -31,7 +31,7 @@ export function Cotizacion({ provincias, contacto }: { provincias: string[]; con
   async function enviar(e: React.FormEvent) {
     e.preventDefault();
     if (enviando) return;
-    if (!items.length) { avisar("Agregue al menos un producto o servicio"); return; }
+    if (!items.length) { avisar("Agregue al menos un producto o servicio", "", ""); return; }
     if (!d.nombre.trim() || !d.telefono.trim()) { setError("Complete su nombre y teléfono."); return; }
     setEnviando(true); setError("");
     try {

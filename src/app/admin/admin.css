@@ -204,3 +204,15 @@
 .adm-ficha__quitar { padding: 0 10px; color: #b42318; }
 .adm-ficha__agregar { justify-self: start; border: 0; background: none; color: var(--accent, #2340FF); font: inherit; font-size: 14px; cursor: pointer; padding: 4px 0; }
 @media (max-width: 720px) { .adm-ficha__fila { grid-template-columns: 1fr 1fr; } .adm-ficha__fila--cab { display: none; } }
+.adm-estado--pendiente_pago { background: #fff4d6; color: #8a5a00; }
+.adm-estado--pagado, .adm-estado--preparando { background: color-mix(in srgb, var(--color-accent) 12%, #fff); color: var(--color-accent); }
+.adm-estado--enviado, .adm-estado--entregado { background: #e8f5ec; color: #1e7a3c; }
+.adm-estado--cancelado { background: var(--color-paper); color: var(--color-ink-soft); }
+.adm-precios input { width: 100%; min-width: 80px; }
+.adm-precios td { vertical-align: middle; }
+.adm-sumas { display: grid; gap: 6px; max-width: 320px; margin-left: auto; }
+.adm-sumas div { display: flex; justify-content: space-between; }
+.adm-sumas .tot { font-weight: 700; border-top: 1px solid var(--color-line, #ddd); padding-top: 6px; }
+.adm-dl { display: grid; grid-template-columns: 160px 1fr; gap: 8px 20px; margin: 0; }
+.adm-dl dt { color: var(--color-ink-soft); }
+.adm-dl dd { margin: 0; }

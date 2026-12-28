@@ -38,7 +38,7 @@ export const ENTIDADES = {
     ],
   },
   productos: {
-    tabla: "productos", rol: "admin", revalidar: ["/productos", "/productos/[id]"], orden: "orden",
+    tabla: "productos", rol: "admin", revalidar: ["/productos", "/productos/[cat]", "/productos/[cat]/[item]"], orden: "orden",
     campos: [
       { nombre: "nombre", etiqueta: "Nombre", tipo: "texto", requerido: true },
       { nombre: "categoria_id", etiqueta: "Categoría", tipo: "seleccion", requerido: true },
@@ -53,10 +53,21 @@ export const ENTIDADES = {
       { nombre: "esquema_url", etiqueta: "Esquema de dimensiones (opcional: reemplaza al dibujo automático)", tipo: "imagen", ancho: "completo" },
       { nombre: "ficha_url", etiqueta: "Ficha técnica del fabricante (enlace PDF, opcional)", tipo: "texto", ancho: "completo" },
       { nombre: "precio", etiqueta: "Precio sin IVA (USD)", tipo: "numero" },
-      SI_NO("mostrar_precio", "Mostrar el precio en el sitio"),
+      SI_NO("mostrar_precio", "Mostrar el precio y permitir la compra en línea"),
+      { nombre: "peso_kg", etiqueta: "Peso con empaque (kg)", tipo: "numero", ayuda: "Se usa para calcular el envío. Si se deja vacío se asume 0,5 kg." },
       { nombre: "orden", etiqueta: "Orden", tipo: "numero" },
       SI_NO("destacado", "Destacado"),
       SI_NO("activo", "Visible en el sitio"),
+    ],
+  },
+  tienda: {
+    tabla: "configuracion_sitio", rol: "admin", unico: true, revalidar: ["/bolsa", "/pago/listo"],
+    campos: [
+      SI_NO("tienda_activa", "Compra en línea activa"),
+      { nombre: "iva_porcentaje", etiqueta: "IVA (%)", tipo: "numero", requerido: true, ayuda: "Ecuador: 15 %" },
+      { nombre: "envio_gratis_desde", etiqueta: "Envío gratis desde (USD sin IVA, opcional)", tipo: "numero" },
+      { nombre: "retiro_en_local", etiqueta: "Texto de retiro en bodega", tipo: "texto", ancho: "completo" },
+      { nombre: "datos_transferencia", etiqueta: "Datos para transferencia bancaria", tipo: "area", ancho: "completo", ayuda: "Banco, tipo y número de cuenta, titular y RUC. Se muestran al cliente que elige transferencia." },
     ],
   },
   zonas: {

@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
+import { ComprarProducto } from "@/components/sitio/Tienda";
 import { AgregarProducto } from "@/components/sitio/AgregarProducto";
 import { EsquemaRodamiento } from "@/components/sitio/EsquemaRodamiento";
 import { Flecha, Migas } from "@/components/sitio/Piezas";
@@ -59,7 +60,12 @@ export default async function FichaProducto({ params }: PageProps<"/productos/[c
           {p.mostrar_precio && p.precio != null
             ? <p className="ficha-precio">{dinero(p.precio)} <small>+ IVA</small></p>
             : <p className="ficha-nota">Precio a confirmar: agréguelo a su pedido y le respondemos con el valor y el plazo.</p>}
-          <AgregarProducto id={p.id} nombre={nombre} detalle={`${cat?.nombre ?? ""}${p.especificacion ? " · " + p.especificacion : ""}`} foto={foto} />
+          {p.mostrar_precio && p.precio != null ? (
+            <>
+              <ComprarProducto item={{ clave: p.id, ref: p.referencia ?? p.nombre, nombre: p.nombre, foto, url: urlProducto(p), precio: Number(p.precio), peso: Number(p.peso_kg ?? 0) }} />
+              <p className="ficha-nota">¿Necesita volumen o crédito? <a href="/cotizacion">Pida una cotización</a>.</p>
+            </>
+          ) : <AgregarProducto id={p.id} nombre={nombre} detalle={`${cat?.nombre ?? ""}${p.especificacion ? " · " + p.especificacion : ""}`} foto={foto} />}
           <ul className="ficha-pros">
             <li>Originales o de calidad equivalente certificada</li>
             <li>Envío a todo el Ecuador desde Ambato</li>

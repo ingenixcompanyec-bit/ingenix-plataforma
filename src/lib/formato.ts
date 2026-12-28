@@ -18,5 +18,13 @@ export const ESTADOS_COT = [
   { valor: "vendida", texto: "Vendida" },
   { valor: "perdida", texto: "Perdida" },
 ] as const;
+export const ESTADOS_PED = [
+  { valor: "pendiente_pago", texto: "Pendiente de pago" },
+  { valor: "pagado", texto: "Pagado" },
+  { valor: "preparando", texto: "Preparando" },
+  { valor: "enviado", texto: "Enviado" },
+  { valor: "entregado", texto: "Entregado" },
+  { valor: "cancelado", texto: "Cancelado" },
+] as const;
 export const etiquetaEstado = (e: string) =>
-  ESTADOS_COT.find((x) => x.valor === e)?.texto ?? ({ pendiente: "Pendiente", atendido: "Atendido" } as Record<string, string>)[e] ?? e;
+  ESTADOS_COT.find((x) => x.valor === e)?.texto ?? ESTADOS_PED.find((x) => x.valor === e)?.texto ?? ({ pendiente: "Pendiente", atendido: "Atendido" } as Record<string, string>)[e] ?? e;

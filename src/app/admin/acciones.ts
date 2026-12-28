@@ -4,7 +4,7 @@ import { redirect } from "next/navigation";
 import { leerCampos, mensajeBD, requerirPersonal } from "@/lib/admin";
 import { supabaseServicio, supabaseServidor } from "@/lib/supabase/server";
 import { env } from "@/lib/env";
-import { ESTADOS_COT } from "@/lib/formato";
+import { ESTADOS_COT, ESTADOS_PED } from "@/lib/formato";
 import { ENTIDADES, type NombreEntidad } from "./entidades";
 
 export type Resultado = { ok: boolean; mensaje: string } | null;
@@ -153,4 +153,37 @@ export async function cerrarSesion() {
   const sb = await supabaseServidor();
   await sb.auth.signOut();
   redirect("/admin/login");
+}
+
+/* ---------- Tienda: pedidos y precios ---------- */
+export async function cambiarEstadoPedido(id: string, fd: FormData) {
+  const estado = String(fd.get("estado") ?? "");
+  const notas = String(fd.get("notas_internas") ?? "").slice(0, 2000);
+  if (!ESTADOS_PED.some((e) => e.valor === estado)) return;
+  const { sb } = await requerirPersonal();
+  const cambios: Record<string, unknown> = { estado, notas_internas: notas || null };
+  if (estado === "pagado") cambios.pagado_en = new Date().toISOString();
+  const { error } = await sb.from("pedidos").update(cambios).eq("id", id);
+  if (error) redirect(`/admin/pedidos/${id}?error=${encodeURIComponent(mensajeBD(error.message))}`);
+  revalidatePath("/admin", "layout");
+  redirect(`/admin/pedidos/${id}?ok=${encodeURIComponent("Pedido actualizado.")}`);
+}
+
+/** Guarda en bloque precio, peso y «mostrar precio» desde la tabla de precios. */
+export async function guardarPrecios(fd: FormData) {
+  const volver = String(fd.get("volver") ?? "/admin/precios");
+  const { sb } = await requerirPersonal("admin");
+  const ids = fd.getAll("id").map(String);
+  try {
+    for (const id of ids) {
+      const precio = num(fd.get(`precio_${id}`)), peso = num(fd.get(`peso_${id}`));
+      const mostrar = fd.get(`mostrar_${id}`) === "on" && precio != null;
+      const { error } = await sb.from("productos").update({ precio, peso_kg: peso, mostrar_precio: mostrar }).eq("id", id);
+      if (error) throw new Error(error.message);
+    }
+  } catch (e) {
+    redirect(`${volver}${volver.includes("?") ? "&" : "?"}error=${encodeURIComponent(mensajeBD((e as Error).message))}`);
+  }
+  regenerar();
+  redirect(`${volver}${volver.includes("?") ? "&" : "?"}ok=${encodeURIComponent(`${ids.length} productos actualizados.`)}`);
 }

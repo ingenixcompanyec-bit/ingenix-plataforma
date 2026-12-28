@@ -8,17 +8,17 @@ const reducir = () => typeof window !== "undefined" && matchMedia("(prefers-redu
 
 /* ---------- Aviso (toast) con pausa al pasar el cursor ---------- */
 export function Aviso() {
-  const [txt, setTxt] = useState(""), [ver, setVer] = useState(false);
+  const [txt, setTxt] = useState<{ texto: string; href: string; enlace: string }>({ texto: "", href: "/cotizacion", enlace: "" }), [ver, setVer] = useState(false);
   const t = useRef<ReturnType<typeof setTimeout>>(undefined);
   const programar = useCallback(() => { clearTimeout(t.current); t.current = setTimeout(() => setVer(false), 3200); }, []);
   useEffect(() => {
-    const f = (e: Event) => { setTxt((e as CustomEvent<string>).detail); setVer(true); programar(); };
+    const f = (e: Event) => { setTxt((e as CustomEvent<{ texto: string; href: string; enlace: string }>).detail); setVer(true); programar(); };
     window.addEventListener("ingenix:aviso", f);
     return () => window.removeEventListener("ingenix:aviso", f);
   }, [programar]);
   return (
     <div className={`toast ${ver ? "show" : ""}`} role="status" aria-live="polite" onMouseEnter={() => clearTimeout(t.current)} onMouseLeave={programar} onFocus={() => clearTimeout(t.current)}>
-      <span>{txt}</span>{ver && <Link href="/cotizacion" onClick={() => setVer(false)} style={{ color: "#BDEBFA" }}>Ver cotización</Link>}
+      <span>{txt.texto}</span>{ver && txt.enlace && <Link href={txt.href} onClick={() => setVer(false)} style={{ color: "#BDEBFA" }}>{txt.enlace}</Link>}
     </div>
   );
 }
@@ -160,7 +160,7 @@ export function Segmentado({ opciones, valor, cambiar, etiqueta }: { opciones: [
 /* ---------- Ocultar el botón flotante donde estorba ---------- */
 export function BotonFlotante() {
   const ruta = usePathname();
-  if (ruta.startsWith("/cotizacion") || ruta.startsWith("/contacto")) return null;
+  if (["/cotizacion", "/contacto", "/bolsa", "/pago"].some((r) => ruta.startsWith(r))) return null;
   return (
     <Link className="float-cta" href="/cotizacion">Cotizar ahora
       <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6" stroke="currentColor" strokeWidth="1.8" fill="none" strokeLinecap="round" strokeLinejoin="round" /></svg>

@@ -7,6 +7,7 @@ import type { Categoria, Producto } from "@/lib/datos";
 import { dinero } from "@/lib/formato";
 import { urlCategoria, urlProducto } from "@/lib/urls";
 import { BotonAgregar, Cantidad, Segmentado } from "./Interactivos";
+import { BotonComprar } from "./Tienda";
 
 type Col = { sim: string; nombre: string; uni: string };
 const num = (v: string) => Number(v.replace(/\./g, "").replace(",", "."));
@@ -101,7 +102,9 @@ export function Catalogo({ categorias, productos, inicial, fija = false }: { cat
                       <th scope="row"><Link href={urlProducto(p)}>{p.referencia ?? p.nombre}</Link></th>
                       {cols.map((c) => <td key={c.sim}>{valor(p, c.sim) || "—"}</td>)}
                       {conPrecio && <td>{p.mostrar_precio && p.precio != null ? dinero(p.precio) : "Consultar"}</td>}
-                      <td><BotonAgregar clase="btn sm ghost" texto="Cotizar" cantidad={1} item={item(p, catDe[p.categoria_id]?.nombre ?? "", p.imagen_url || catDe[p.categoria_id]?.imagen_url || null)} /></td>
+                      <td>{p.mostrar_precio && p.precio != null
+                        ? <BotonComprar clase="btn sm" texto="Comprar" item={itemBolsa(p, p.imagen_url || catDe[p.categoria_id]?.imagen_url || null)} />
+                        : <BotonAgregar clase="btn sm ghost" texto="Cotizar" cantidad={1} item={item(p, catDe[p.categoria_id]?.nombre ?? "", p.imagen_url || catDe[p.categoria_id]?.imagen_url || null)} />}</td>
                     </tr>
                   ))}
                 </tbody>
@@ -124,6 +127,10 @@ const item = (p: Producto, cat: string, foto: string | null) => ({
   detalle: `${cat}${p.especificacion ? " · " + p.especificacion : ""}`, foto,
 });
 
+const itemBolsa = (p: Producto, foto: string | null) => ({
+  clave: p.id, ref: p.referencia ?? p.nombre, nombre: p.nombre, foto, url: urlProducto(p), precio: Number(p.precio), peso: Number(p.peso_kg ?? 0),
+});
+
 function Tarjeta({ p, foto, cat }: { p: Producto; foto: string | null; cat: string }) {
   const [n, setN] = useState(1);
   const url = urlProducto(p);
@@ -139,7 +146,9 @@ function Tarjeta({ p, foto, cat }: { p: Producto; foto: string | null; cat: stri
       </div>
       <div className="act">
         <Cantidad valor={n} cambiar={setN} etiqueta={`Cantidad de ${p.nombre}`} />
-        <BotonAgregar clase="btn sm" texto="Cotizar" cantidad={n} item={item(p, cat, foto)} />
+        {p.mostrar_precio && p.precio != null
+          ? <BotonComprar clase="btn sm" texto="Agregar" cantidad={n} item={itemBolsa(p, foto)} />
+          : <BotonAgregar clase="btn sm ghost" texto="Cotizar" cantidad={n} item={item(p, cat, foto)} />}
       </div>
     </article>
   );

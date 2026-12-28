@@ -4,9 +4,11 @@ import { usePathname } from "next/navigation";
 
 const ITEMS: { href: string; texto: string; solo?: "admin" }[] = [
   { href: "/admin", texto: "Resumen" },
+  { href: "/admin/pedidos", texto: "Pedidos de la tienda" },
   { href: "/admin/cotizaciones", texto: "Cotizaciones y ventas" },
   { href: "/admin/mensajes", texto: "Mensajes" },
   { href: "/admin/productos", texto: "Productos", solo: "admin" },
+  { href: "/admin/precios", texto: "Precios y pesos", solo: "admin" },
   { href: "/admin/servicios", texto: "Servicios", solo: "admin" },
   { href: "/admin/envios", texto: "Envíos", solo: "admin" },
   { href: "/admin/marcas", texto: "Marcas y clientes", solo: "admin" },

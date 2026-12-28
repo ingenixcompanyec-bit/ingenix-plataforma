@@ -13,6 +13,7 @@ export type Sitio = {
   hero_titulo: string | null; hero_texto: string | null; hero_imagen_url: string | null;
   mision: string | null; vision: string | null; cobertura: { n: string; d: string }[];
   ventajas: Item[]; valores: Item[]; envios_fuente: string | null;
+  tienda_activa?: boolean; iva_porcentaje?: number; envio_gratis_desde?: number | null; retiro_en_local?: string | null; datos_transferencia?: string | null;
 };
 export type Servicio = {
   id: string; nombre: string; corto: string | null; titulo: string | null; intro: string | null; imagen_url: string | null;
@@ -22,6 +23,7 @@ export type Categoria = { id: string; nombre: string; imagen_url: string | null;
 export type Producto = {
   id: string; categoria_id: string; nombre: string; referencia: string | null; aplicacion: string | null;
   especificacion: string | null; marca: string | null; imagen_url: string | null; precio: number | null; mostrar_precio: boolean; destacado: boolean;
+  peso_kg?: number | null;
   /** Ficha técnica: [{ s: sección, f: [[símbolo, propiedad, valor, unidad]] }] */
   especificaciones?: { s: string; f: [string, string, string, string][] }[]; equivalencias?: string[]; aplicaciones?: string[]; ficha_url?: string | null; esquema_url?: string | null; slug?: string;
 };

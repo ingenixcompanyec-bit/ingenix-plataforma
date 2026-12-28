@@ -18,6 +18,9 @@ export default async function Configuracion({ searchParams }: PageProps<"/admin/
       <Seccion titulo="Datos de contacto, portada y textos de la empresa">
         <Formulario accion={guardar.bind(null, "sitio", null)} campos={ENTIDADES.sitio.campos} valores={sitio ?? {}} />
       </Seccion>
+      <Seccion titulo="Tienda y pagos" descripcion="El pago con tarjeta usa Payphone: se activa cuando las variables PAYPHONE_TOKEN y PAYPHONE_STORE_ID están configuradas en Vercel.">
+        <Formulario accion={guardar.bind(null, "tienda", null)} campos={ENTIDADES.tienda.campos} valores={sitio ?? {}} />
+      </Seccion>
     </>
   );
 }
