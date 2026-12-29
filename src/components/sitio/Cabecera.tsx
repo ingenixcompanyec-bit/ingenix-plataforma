@@ -165,13 +165,6 @@ export function Cabecera({ grupos, mega }: { grupos: GrupoMenu[]; mega: Mega }) 
               </div>
             </details>
             <details name="menu">
-              <summary><span className="ico-b sm"><Icono n="tag" tam={18} /></span>Marcas</summary>
-              <div className="acc-body">
-                <Link href="/marcas-y-clientes" className="acc-all">Todas las marcas</Link>
-                {mega.marcas.map((m) => <Link key={m.t} href={m.href}>{m.t}</Link>)}
-              </div>
-            </details>
-            <details name="menu">
               <summary><span className="ico-b sm"><Icono n="truck" tam={18} /></span>Envíos</summary>
               <div className="acc-body">
                 {mega.envios.map((x) => <Link key={x.href} href={x.href} className="acc-leaf"><Icono n={x.ico!} tam={18} />{x.t}</Link>)}
