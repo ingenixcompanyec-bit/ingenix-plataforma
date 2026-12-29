@@ -97,7 +97,7 @@ export function Catalogo({ categorias, productos, inicial, fija = false }: { cat
                 <tbody>
                   {lista.map((p) => (
                     <tr key={p.id}>
-                      <th scope="row"><Link href={urlProducto(p)}>{p.referencia ?? p.nombre}</Link></th>
+                      <th scope="row"><Link href={urlProducto(p)} className="td-ref">{p.imagen_url && <img src={p.imagen_url} alt="" loading="lazy" width={44} height={44} />}{p.referencia ?? p.nombre}</Link></th>
                       <td className="td-marca">{p.marca ?? "—"}</td>
                       {cols.map((c) => <td key={c.sim}>{valor(p, c.sim) || "—"}</td>)}
                       {conPrecio && <td>{p.mostrar_precio && p.precio != null ? dinero(p.precio) : "Por confirmar"}</td>}
@@ -124,6 +124,7 @@ function Tarjeta({ p }: { p: Producto }) {
   const conPrecio = p.mostrar_precio && p.precio != null;
   return (
     <article className="prod spot">
+      {p.imagen_url && <div className="prod-foto"><img src={p.imagen_url} alt={p.nombre} loading="lazy" /></div>}
       <div className="body">
         <div className="ref">{p.referencia && <span>{p.referencia}</span>}{p.marca && <span className="prod-marca">{p.marca}</span>}</div>
         <h3><Link href={url} className="prod-link">{p.nombre}</Link></h3>

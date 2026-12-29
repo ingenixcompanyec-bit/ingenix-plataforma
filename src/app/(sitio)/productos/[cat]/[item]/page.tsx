@@ -34,7 +34,7 @@ export default async function FichaProducto({ params }: PageProps<"/productos/[c
   const [p, cat] = await Promise.all([producto(catId, item), categoria(catId)]);
   if (!p) notFound();
   const [marcas, s] = await Promise.all([marcasDeProducto(p.marca, p.categoria_id), sitio()]);
-  const foto = p.imagen_url || null; // solo fotos reales del producto: sin fotos de stock
+  const foto = p.imagen_url || null; // foto del fabricante o referencial con fondo blanco
   const nombre = [p.nombre, p.referencia].filter(Boolean).join(" ");
   const esp = (p.especificaciones ?? []).filter((s) => s.s !== "Nota");
   const nota = (p.especificaciones ?? []).find((s) => s.s === "Nota")?.f[0]?.[2];
@@ -53,7 +53,7 @@ export default async function FichaProducto({ params }: PageProps<"/productos/[c
         <Migas ruta={[["/", "Inicio"], ["/productos", "Productos"], [urlCategoria(p.categoria_id), cat?.nombre ?? "Catálogo"], [urlProducto(p), p.referencia ?? p.nombre]]} />
       </div>
       <section className="ficha"><div className={`wrap ficha-grid${foto ? "" : " sin-foto"}`}>
-        {foto && <div className="ficha-foto"><Image src={foto} alt={nombre} fill sizes="(max-width: 900px) 100vw, 560px" style={{ objectFit: "cover" }} priority /></div>}
+        {foto && <div className="ficha-foto"><Image src={foto} alt={nombre} fill sizes="(max-width: 900px) 100vw, 560px" style={{ objectFit: "contain", padding: "8%" }} priority /></div>}
         <div className="ficha-info">
           <MarcaFicha marca={p.marca} {...marcas} />
           <h1>{p.referencia ?? p.nombre}</h1>

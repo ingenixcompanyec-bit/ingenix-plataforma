@@ -899,3 +899,11 @@ body:has(.mega.on) .top,body:has(.mega.on) .top:not(.scrolled){background:rgba(2
 .tipo-c.vacio small{color:#9aa0ad}
 .tipos-ayuda{margin:14px 0 0;color:#555a66;font-size:15px}
 .tipos-sec{padding-top:clamp(24px,3vw,36px)!important}
+
+/* Fotos de producto (fondo blanco, minimalista) */
+.ficha-foto{background:#fff;border:1px solid var(--line,#e8e8ed)}
+.td-ref{display:inline-flex;align-items:center;gap:14px}
+.td-ref img{width:44px;height:44px;object-fit:contain;border-radius:10px;background:#fff;flex:none}
+.prod-foto{aspect-ratio:4/3;background:#fff;display:grid;place-items:center;border-bottom:1px solid var(--line,#e8e8ed);overflow:hidden}
+.prod-foto img{width:70%;height:84%;object-fit:contain;transition:transform .5s cubic-bezier(.2,.7,.2,1)}
+.prod:hover .prod-foto img{transform:scale(1.05)}
