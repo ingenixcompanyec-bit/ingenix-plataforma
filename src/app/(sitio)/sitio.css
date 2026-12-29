@@ -819,3 +819,68 @@ a:hover .ico-b,.spot:hover .ico-b{transform:rotate(-8deg) scale(1.08);background
 .sv-portada__top{z-index:2;pointer-events:none}
 .sv-portada h2,.sv-portada h2.rv{clip-path:none!important;opacity:1!important;transform:none!important}
 .sv-portada::before{background:linear-gradient(180deg,rgba(0,0,0,.25) 0%,rgba(0,0,0,.08) 30%,rgba(0,0,0,.82) 100%),linear-gradient(90deg,rgba(0,0,0,.5),transparent 70%)}
+
+/* ---------- Submenús desplegables (mega menú) ---------- */
+.main-nav a{display:inline-flex;align-items:center;gap:5px}
+.main-nav .chev{opacity:.5;transition:transform .3s cubic-bezier(.2,.8,.2,1),opacity .2s}
+.main-nav a.abre .chev{transform:rotate(180deg);opacity:1}
+.main-nav a.abre{color:var(--blue)}
+.main-nav a.on::after{left:calc(50% - 8px)}
+body:has(.mega.on) .top,body:has(.mega.on) .top:not(.scrolled){background:rgba(255,255,255,.94)!important;backdrop-filter:saturate(1.8) blur(24px)!important;-webkit-backdrop-filter:saturate(1.8) blur(24px)!important;border-bottom-color:rgba(17,20,40,.06)!important}
+.mega{position:absolute;left:0;right:0;top:100%;background:rgba(255,255,255,.96);backdrop-filter:saturate(1.8) blur(24px);-webkit-backdrop-filter:saturate(1.8) blur(24px);border-bottom:1px solid rgba(17,20,40,.06);box-shadow:0 30px 60px -30px rgba(17,20,40,.3);border-radius:0 0 28px 28px}
+.mega[hidden]{display:none}
+.mega-in{max-width:var(--wrap);margin:0 auto;padding:28px clamp(16px,4vw,48px) 30px;display:grid;gap:22px;animation:megaIn .35s cubic-bezier(.2,.8,.2,1) both}
+@keyframes megaIn{from{opacity:0;transform:translateY(-10px)}to{opacity:1;transform:none}}
+.mega-prod{grid-template-columns:repeat(5,minmax(0,1fr));column-gap:24px}
+.mega-prod .mega-todo{grid-column:1/-1}
+.mega-col{display:grid;align-content:start;gap:2px}
+.mega-h{display:flex;align-items:center;gap:10px;font-weight:600;color:#15161b;text-decoration:none;margin-bottom:8px;font-size:15px}
+.mega-l{color:#555a66;text-decoration:none;font-size:14px;padding:6px 0 6px 48px;border-radius:8px;transition:color .2s,transform .2s}
+.mega-l:hover{color:var(--blue);transform:translateX(3px)}
+.mega-dim{color:#9aa0ad}
+.mega-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:8px}
+.mega-card{display:flex;gap:14px;align-items:flex-start;padding:14px;border-radius:16px;text-decoration:none;color:#15161b;transition:background .2s}
+.mega-card:hover{background:rgba(35,64,255,.06)}
+.mega-card strong{display:block;font-weight:600;font-size:15px;line-height:1.3}
+.mega-card small{display:block;color:#6b7080;font-size:13px;line-height:1.4;margin-top:3px}
+.mega-logos{display:grid;grid-template-columns:repeat(5,1fr);gap:10px}
+.mega-logos a{display:grid;place-items:center;height:76px;border-radius:16px;transition:background .2s}
+.mega-logos a:hover{background:rgba(35,64,255,.05)}
+.mega-logos img{max-height:30px;max-width:110px;width:auto;filter:grayscale(1);opacity:.75;transition:filter .3s,opacity .3s}
+.mega-logos a:hover img{filter:none;opacity:1}
+.mega-todo{justify-self:start;color:var(--blue);text-decoration:none;font-weight:500;font-size:14px;padding-top:14px;border-top:1px solid rgba(17,20,40,.07);width:100%}
+.mega-velo{position:fixed;inset:0;z-index:39;background:rgba(10,12,30,.18);backdrop-filter:blur(2px);opacity:0;pointer-events:none;transition:opacity .3s}
+.mega-velo.on{opacity:1;pointer-events:auto}
+@media (max-width:900px){.mega,.mega-velo{display:none}}
+@media (prefers-reduced-motion:reduce){.mega-in{animation:none}}
+
+/* ---------- Menú lateral plegable ---------- */
+.acc{display:grid;gap:2px;margin-top:8px}
+.acc a.acc-top{font-size:22px;font-weight:500;padding:12px 0 16px}
+.acc>details{border-bottom:1px solid rgba(17,20,40,.07)}
+.acc summary{list-style:none;display:flex;align-items:center;gap:14px;cursor:pointer;padding:14px 0;font-size:20px;font-weight:500;color:var(--strong)}
+.acc summary::-webkit-details-marker{display:none}
+.acc summary::after{content:"";margin-left:auto;width:9px;height:9px;border-right:1.8px solid currentColor;border-bottom:1.8px solid currentColor;transform:rotate(45deg) translateY(-3px);transition:transform .3s cubic-bezier(.2,.8,.2,1);opacity:.55}
+.acc details[open]>summary::after{transform:rotate(225deg) translateX(-3px)}
+.acc details[open]>summary{color:var(--blue)}
+.acc-body{display:grid;padding:0 0 14px 52px;animation:megaIn .3s cubic-bezier(.2,.8,.2,1) both}
+.acc .acc-body a{font-size:16px;font-weight:400;padding:8px 0;color:#454a56;display:flex;align-items:center;gap:10px}
+.acc .acc-body a:hover{color:var(--blue)}
+.acc .acc-body a .ico,.acc-sub summary .ico{color:var(--blue);opacity:.8}
+.acc .acc-body a.acc-all{color:var(--blue);font-weight:500}
+.acc-sub summary{font-size:16px;font-weight:400;padding:8px 0;gap:10px;color:#454a56}
+.acc-sub summary::after{width:7px;height:7px}
+.acc-sub .acc-body{padding:0 0 6px 28px}
+.mega-card .ico-b{flex:none}
+.mega-logos img{width:120px;height:36px;max-width:none;max-height:none;object-fit:contain;filter:none;opacity:.9}
+
+/* ---------- Inicio más sobrio (2026-12-29) ---------- */
+.hx-eyebrow{margin:0;font:500 13px/1.4 "IBM Plex Mono",ui-monospace,monospace;letter-spacing:.08em;text-transform:uppercase;color:#6b7080}
+.hx::before,.hx::after{opacity:.22;animation-duration:40s}
+.b3,.b4{background:#f5f5f7}
+.b3 .bento-ico,.b4 .bento-ico{background:#fff;color:#15161b}
+.b1 .bento-ico,.b2 .bento-ico{background:rgba(255,255,255,.12)}
+.bento-c:hover{transform:translateY(-3px)}
+.bento-c:hover .bento-ico{transform:none}
+.bento-ico{width:48px;height:48px;border-radius:14px}
+.bento-c h2,.bento-c h2.rv{clip-path:none!important;transform:none!important;opacity:1!important}

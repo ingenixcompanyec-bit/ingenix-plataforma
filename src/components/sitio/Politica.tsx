@@ -48,7 +48,7 @@ export function Politica() {
       <h2>Política de envíos y devoluciones</h2>
       <div className="pol-list">
         {SECCIONES.map((s, i) => (
-          <details key={s.t} open={i < 1}>
+          <details key={s.t} id={`pol-${i + 1}`} open={i < 1}>
             <summary><span className="ico-b sm"><Icono n={ICONOS[i]} tam={20} /></span>{s.t}</summary>
             <ul>{s.items.map((x) => <li key={x}>{x}</li>)}</ul>
           </details>

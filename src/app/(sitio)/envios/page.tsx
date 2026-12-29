@@ -16,7 +16,7 @@ export default async function Envios() {
       <Lead texto="Despachamos desde Ambato con Servientrega a las 24 provincias. Devoluciones en 15 días.">
         <Flecha href="#politica">Leer la política de envíos y devoluciones</Flecha>
       </Lead>
-      <section style={{ paddingTop: "clamp(24px,4vw,48px)" }}><div className="wrap">
+      <section id="zonas" style={{ paddingTop: "clamp(24px,4vw,48px)" }}><div className="wrap">
         <h2 style={{ marginBottom: 12 }}>Tiempos de entrega por zona</h2>
         <p className="lead" style={{ marginBottom: 36 }}>Costo de un paquete de 5 kg desde Ambato, IVA incluido.</p>
         <div className="zones">{z5.map(({ z, v }) => (
