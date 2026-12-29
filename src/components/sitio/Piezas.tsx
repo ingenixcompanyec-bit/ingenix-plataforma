@@ -48,7 +48,10 @@ export function Migas({ ruta }: { ruta: [string, string][] }) {
   );
 }
 
-export function Hero({ ruta, titulo, foto }: { ruta: [string, string][]; titulo: string; foto: string }) {
+export function Hero({ ruta, titulo, foto }: { ruta: [string, string][]; titulo: string; foto?: string | null }) {
+  if (!foto) {
+    return <div className="hero-min"><div className="wrap"><Migas ruta={ruta} /><h1 className="wsplit"><Palabras texto={titulo} /></h1></div></div>;
+  }
   return (
     <div className="hero-full">
       <Foto src={foto} className="hero-bg" sizes="100vw" prioridad />
@@ -57,6 +60,10 @@ export function Hero({ ruta, titulo, foto }: { ruta: [string, string][]; titulo:
     </div>
   );
 }
+
+/** Párrafo de entrada sin cajas, para páginas minimalistas. */
+export const Lead = ({ texto, children }: { texto: string; children?: ReactNode }) =>
+  <div className="wrap lead-min"><p className="lead">{texto}</p>{children}</div>;
 
 export function Intro({ lead, titulo, children }: { lead: string; titulo: string; children: ReactNode }) {
   return (

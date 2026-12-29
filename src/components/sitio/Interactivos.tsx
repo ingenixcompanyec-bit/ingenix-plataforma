@@ -24,7 +24,7 @@ export function Aviso() {
 }
 
 /* ---------- Aparición al hacer scroll (el contenido ya está en el HTML) ---------- */
-const REVEAL = ".intro > *, .split > *, .card, .feat, .story, .rail-head, .rail, .prov > div, .cover-top > *, .lists li, .values > div, .mv > div, .report-row, .cinfo > div, .form, .zone, .chips span, .cta-in > *, .stories > h2, .grid2, .results-head, main h2:not(.slide h2)";
+const REVEAL = ".intro > *, .lead-min > *, .prod, .cat-tiles li, .lin-tiles li, .pol-list details, .marquee, .split > *, .card, .feat, .story, .rail-head, .rail, .prov > div, .cover-top > *, .lists li, .values > div, .mv > div, .report-row, .cinfo > div, .form, .zone, .chips span, .cta-in > *, .stories > h2, .grid2, .results-head, main h2:not(.slide h2)";
 export function Revelar() {
   const ruta = usePathname();
   useEffect(() => {
@@ -32,7 +32,7 @@ export function Revelar() {
     const main = document.getElementById("main"); if (!main) return;
     const els = [...main.querySelectorAll<HTMLElement>(REVEAL)];
     els.forEach((el) => { const i = el.parentNode ? [...el.parentNode.children].indexOf(el) : 0; el.classList.add("rv"); el.style.setProperty("--d", `${Math.min(i % 6, 5) * 0.08}s`); });
-    requestAnimationFrame(() => main.querySelectorAll(".hero-full").forEach((h) => h.classList.add("in")));
+    requestAnimationFrame(() => main.querySelectorAll(".hero-full,.hero-min").forEach((h) => h.classList.add("in")));
     if (reducir() || !("IntersectionObserver" in window)) { els.forEach((e) => e.classList.add("in")); return; }
     const io = new IntersectionObserver((es) => es.forEach((e) => { if (e.isIntersecting) { e.target.classList.add("in"); io.unobserve(e.target); } }), { rootMargin: "0px 0px -6% 0px", threshold: 0.05 });
     els.forEach((e) => { if (e.getBoundingClientRect().top < innerHeight) e.classList.add("in"); else io.observe(e); });

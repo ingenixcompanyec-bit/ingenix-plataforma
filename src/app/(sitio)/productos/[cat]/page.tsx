@@ -2,8 +2,8 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { Catalogo } from "@/components/sitio/Catalogo";
-import { CtaBand, Flecha, Hero, Intro, img } from "@/components/sitio/Piezas";
-import { categoria, categorias, lineas, productos, sitio } from "@/lib/datos";
+import { Flecha, Hero, Lead } from "@/components/sitio/Piezas";
+import { categoria, categorias, lineas, productos } from "@/lib/datos";
 import { urlCategoria, urlLinea } from "@/lib/urls";
 
 export const revalidate = 60;
@@ -29,7 +29,7 @@ export async function generateMetadata({ params }: PageProps<"/productos/[cat]">
 
 export default async function CategoriaPage({ params, searchParams }: PageProps<"/productos/[cat]">) {
   const [{ cat }, sp] = await Promise.all([params, searchParams]);
-  const [c, todas, ps, s, ls] = await Promise.all([categoria(cat), categorias(), productos(), sitio(), lineas()]);
+  const [c, todas, ps, ls] = await Promise.all([categoria(cat), categorias(), productos(), lineas()]);
   if (!c) notFound();
   const l = ls.find((x) => x.id === c.linea_id) ?? null;
   const cs = l ? todas.filter((x) => x.linea_id === l.id) : todas;
@@ -37,20 +37,15 @@ export default async function CategoriaPage({ params, searchParams }: PageProps<
   const t = TEXTOS[c.id] ?? { lead: `${c.nombre} de diferentes marcas, originales o de calidad equivalente certificada. Agregue lo que necesita a su cotización y le respondemos con precio, marca y plazo de entrega.`, ayuda: "Envíenos la referencia, una foto o la pieza de muestra." };
   return (
     <>
-      <Hero ruta={[["/", "Inicio"], ["/productos", "Productos"], ...(l ? [[urlLinea(l.id), l.nombre] as [string, string]] : []), [urlCategoria(c.id), c.nombre]]} titulo={c.nombre} foto={c.imagen_url || img("banner-repuestos")} />
-      <Intro lead={t.lead} titulo="¿No encuentra su referencia?">
-        <p style={{ marginBottom: 18 }}>{t.ayuda}</p>
-        <Flecha href="/cotizacion">Pídalo como repuesto especial</Flecha>
-      </Intro>
+      <Hero ruta={[["/", "Inicio"], ["/productos", "Productos"], ...(l ? [[urlLinea(l.id), l.nombre] as [string, string]] : []), [urlCategoria(c.id), c.nombre]]} titulo={c.nombre} />
+      <Lead texto={t.lead} />
       <nav className="wrap cat-nav" aria-label={l ? `Categorías de la línea ${l.nombre}` : "Otras categorías"}>
         {cs.map((x) => <Link key={x.id} href={urlCategoria(x.id)} aria-current={x.id === c.id ? "page" : undefined}>{x.nombre}</Link>)}
       </nav>
       <section style={{ paddingTop: "clamp(8px,2vw,20px)" }} id="catalogo"><div className="wrap">
-        <h2>{c.nombre}</h2>
         {hay ? <Catalogo fija categorias={cs} productos={ps} inicial={{ cat: c.id, q: typeof sp.q === "string" ? sp.q.slice(0, 80) : "" }} />
           : <div className="bajo-pedido"><h3>Esta categoría se atiende bajo pedido</h3><p>{t.ayuda} Le respondemos con marca, precio y plazo de entrega.</p><Flecha href="/cotizacion">Pedir cotización</Flecha></div>}
       </div></section>
-      <CtaBand sitio={s} titulo="Compras para empresas y entidades públicas" texto="Emitimos proformas para procesos de ínfima cuantía y compras institucionales, con fichas técnicas y garantía." />
     </>
   );
 }

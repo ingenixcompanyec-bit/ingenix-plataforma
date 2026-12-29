@@ -1,10 +1,10 @@
 import type { Metadata } from "next";
-import { Flecha, Hero, Intro, img } from "@/components/sitio/Piezas";
+import { Flecha, Hero } from "@/components/sitio/Piezas";
 import { aliados, type Aliado } from "@/lib/datos";
 import { MuroMarcas } from "@/components/sitio/MuroMarcas";
 
 export const metadata: Metadata = {
-  title: "Marcas y clientes",
+  title: "Marcas que comercializamos",
   description: "Marcas de rodamientos, filtros, lubricantes, bandas, retenedores, frenos, bombas, material eléctrico y herramientas que INGENIX comercializa, y empresas del Ecuador que confían en nuestro mantenimiento predictivo.",
   alternates: { canonical: "/marcas-y-clientes" },
 };
@@ -42,27 +42,18 @@ export default async function MarcasYClientes() {
   const { marcas, clientes } = await aliados();
   return (
     <>
-      <Hero ruta={[["/", "Inicio"], ["/marcas-y-clientes", "Marcas y clientes"]]} titulo="Las marcas que la industria ya conoce, con el criterio de un ingeniero" foto={img("almacen")} />
-      <Intro lead="Comercializamos repuestos y equipos de fabricantes reconocidos y le ayudamos a elegir la referencia correcta a partir de la medición, no solo del catálogo. Toque una marca para ver los productos de esa línea." titulo="¿Busca una marca en particular?">
-        <Flecha href="/contacto">Consúltenos su referencia</Flecha>
-      </Intro>
-      <section id="marcas"><div className="wrap">
-        <small className="kicker">{marcas.length} marcas · 9 líneas de producto</small>
-        <h2>Marcas que comercializamos</h2>
-        <p className="lead">Rodamientos, filtros, lubricantes, transmisión, frenos, bombas, material eléctrico y herramientas. Si su marca no aparece, la conseguimos bajo pedido.</p>
+      <Hero ruta={[["/", "Inicio"], ["/marcas-y-clientes", "Marcas"]]} titulo="Marcas que comercializamos" />
+      <section id="marcas" style={{ paddingTop: 0 }}><div className="wrap">
         {marcas.length ? <MuroMarcas marcas={marcas} /> : <Muro items={marcas} vacios={12} etiqueta="Marcas que comercializamos" />}
-        <p className="mm-legal">Los logotipos y marcas pertenecen a sus respectivos dueños y se muestran solo para identificar los productos que comercializamos. INGENIX no declara ser distribuidor oficial salvo que se indique.</p>
+        <p className="mm-legal">¿No ve su marca? <Flecha href="/contacto">La conseguimos bajo pedido</Flecha></p>
+        <p className="mm-legal">Las marcas y logotipos pertenecen a sus dueños y se muestran solo para identificar los productos que comercializamos.</p>
       </div></section>
-      <section id="clientes" className="panel-band"><div className="wrap">
-        <small className="kicker">Nuestros clientes</small>
-        <h2>Empresas que confían en nosotros</h2>
-        <p className="lead">Industrias, comercios e instituciones que cuidan la continuidad de su operación con INGENIX.</p>
-        <Muro items={clientes} vacios={12} etiqueta="Empresas que confían en nosotros" />
-      </div></section>
-      <section><div className="wrap intro">
-        <p className="lead">¿Quiere que su empresa sea la próxima? Coordinemos una visita de diagnóstico sin compromiso.</p>
-        <div><Flecha href="/contacto">Solicitar una visita</Flecha></div>
-      </div></section>
+      {clientes.length > 0 && (
+        <section id="clientes"><div className="wrap">
+          <h2>Empresas que confían en nosotros</h2>
+          <Muro items={clientes} vacios={0} etiqueta="Empresas que confían en nosotros" />
+        </div></section>
+      )}
     </>
   );
 }

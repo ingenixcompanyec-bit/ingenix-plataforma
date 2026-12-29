@@ -88,7 +88,8 @@ export const categoria = async (id: string) => (await categorias()).find((c) => 
 export const servicio = async (id: string) => (await servicios()).find((s) => s.id === id) ?? null;
 /** Marcas y clientes visibles. Sin base de datos, la página muestra los espacios vacíos. */
 export const aliados = cache(async () => {
-  const d = await leer<Aliado>("aliados", "orden", "activo");
+  const d = conBaseDeDatos() ? await leer<Aliado>("aliados", "orden", "activo")
+    : ((semilla as { aliados?: (Aliado & { activo?: boolean })[] }).aliados ?? []).filter((a) => a.activo !== false).sort((x, y) => x.orden - y.orden);
   return { marcas: d.filter((a) => a.tipo === "marca"), clientes: d.filter((a) => a.tipo === "cliente") };
 });
 const norm = (t: string) => t.toLowerCase().normalize("NFD").replace(/[^a-z0-9]/g, "");

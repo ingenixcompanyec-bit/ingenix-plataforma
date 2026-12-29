@@ -1,5 +1,4 @@
 "use client";
-import Image from "next/image";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { useMemo, useState } from "react";
@@ -137,7 +136,6 @@ function Tarjeta({ p, foto, cat }: { p: Producto; foto: string | null; cat: stri
   const url = urlProducto(p);
   return (
     <article className="prod">
-      <Link href={url} className="art" tabIndex={-1} aria-hidden="true">{foto && <Image src={foto} alt="" fill sizes="(max-width: 600px) 100vw, 260px" style={{ objectFit: "cover" }} />}</Link>
       <div className="body">
         <div className="ref">{p.referencia && <span>{p.referencia}</span>}<span className="prod-marca">{p.marca ?? "Multimarca"}</span></div>
         <h3><Link href={url} className="prod-link">{p.nombre}</Link></h3>

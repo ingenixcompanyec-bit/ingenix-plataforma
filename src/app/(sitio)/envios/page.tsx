@@ -1,9 +1,10 @@
 import type { Metadata } from "next";
-import { CtaBand, Flecha, Hero, Intro, img } from "@/components/sitio/Piezas";
+import { Flecha, Hero, Lead } from "@/components/sitio/Piezas";
+import { Politica } from "@/components/sitio/Politica";
 import { envios, sitio } from "@/lib/datos";
 import { dinero } from "@/lib/formato";
 
-export const metadata: Metadata = { title: "Envíos desde Ambato a todo el Ecuador", description: "Tiempos y costos de envío con Servientrega desde Ambato a las 24 provincias del Ecuador para paquetes de 2, 5 y 10 kg.", alternates: { canonical: "/envios" } };
+export const metadata: Metadata = { title: "Envíos y devoluciones", description: "Política de envíos y devoluciones de INGENIX. Tiempos y costos de envío con Servientrega desde Ambato a las 24 provincias del Ecuador para paquetes de 2, 5 y 10 kg.", alternates: { canonical: "/envios" } };
 
 export default async function Envios() {
   const [s, { zonas, tarifas }] = await Promise.all([sitio(), envios()]);
@@ -13,11 +14,10 @@ export default async function Envios() {
   const C = ["Provincia", "Ciudad de destino", "2 kg", "5 kg", "10 kg", "Tiempo estimado"];
   return (
     <>
-      <Hero ruta={[["/", "Inicio"], ["/envios", "Envíos"]]} titulo="Envíos desde Ambato a todo el Ecuador" foto={img("almacen")} />
-      <Intro lead="Despachamos repuestos y equipos con Servientrega desde nuestra base en Ambato hacia las 24 provincias. El costo del envío se suma a su cotización según el peso y el destino; le confirmamos el valor exacto antes de despachar." titulo="¿Su pedido es grande o pesado?">
-        <p style={{ marginBottom: 18 }}>Para motores, bombas o pedidos de más de 10 kg cotizamos transporte de carga.</p>
-        <Flecha href="/cotizacion">Incluya el envío en su cotización</Flecha>
-      </Intro>
+      <Hero ruta={[["/", "Inicio"], ["/envios", "Envíos"]]} titulo="Envíos a todo el Ecuador" />
+      <Lead texto="Despachamos desde Ambato con Servientrega a las 24 provincias. Devoluciones en 15 días.">
+        <Flecha href="#politica">Leer la política de envíos y devoluciones</Flecha>
+      </Lead>
       <section style={{ paddingTop: "clamp(24px,4vw,48px)" }}><div className="wrap">
         <h2 style={{ marginBottom: 12 }}>Tiempos de entrega por zona</h2>
         <p className="lead" style={{ marginBottom: 36 }}>Costo de un paquete de 5 kg desde Ambato, IVA incluido.</p>
@@ -39,7 +39,7 @@ export default async function Envios() {
         </table></div>
         <p className="note" style={{ marginTop: 18 }}>{s.envios_fuente} Los tiempos son estimados a partir del rango de 24 a 72 horas laborables que indica Servientrega según el trayecto. Valores referenciales sujetos a cambios de la transportadora.</p>
       </div></section>
-      <CtaBand sitio={s} titulo="¿Listo para pedir?" texto="Arme su cotización con los repuestos que necesita y le respondemos con el precio del producto y del envío a su ciudad." />
+      <Politica />
     </>
   );
 }
