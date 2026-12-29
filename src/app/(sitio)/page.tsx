@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { Cobertura, Flecha, InformeEjemplo } from "@/components/sitio/Piezas";
 import { Magnetico, PalabraRotativa } from "@/components/sitio/Dinamico";
+import { Icono } from "@/components/sitio/Iconos";
 import { aliados, sitio } from "@/lib/datos";
 
 export default async function Inicio() {
@@ -30,10 +31,10 @@ export default async function Inicio() {
         {[0, 1].map((k) => <span key={k}>Termografía ✦ Vibraciones ✦ Ultrasonido ✦ Aislamiento ✦ Gases de combustión ✦ Escaneo 3D ✦ Planes de mantenimiento ✦ Rodamientos ✦ Filtros ✦ Bandas ✦ </span>)}
       </div></div>
       <section id="s-serv"><div className="wrap bento">
-        <Link href="/servicios" className="bento-c spot b1"><small>01 · Servicios</small><h2>Detecte la falla antes de que detenga su línea</h2><p>Termografía, vibraciones, ultrasonido, aislamiento y gases, con informe en 48 horas.</p><span className="bento-go">Cotizar servicios →</span></Link>
-        <Link href="/productos" className="bento-c spot b2"><small>02 · Tienda</small><h2>Repuestos con precio y envío a todo el país</h2><p>Rodamientos, filtros, bandas, retenedores y más, de las marcas que conoce.</p><span className="bento-go">Ver productos →</span></Link>
-        <Link href="/servicios/planes" className="bento-c spot b3"><small>03 · Ingeniería</small><h2>Un plan que su equipo pueda cumplir</h2><span className="bento-go">Planes de mantenimiento →</span></Link>
-        <Link href="/servicios/gases-calderas" className="bento-c spot b4"><small>Nuevo</small><h2>Análisis de gases en calderas</h2><span className="bento-go">Conocer →</span></Link>
+        <Link href="/servicios" className="bento-c spot b1"><span className="bento-ico"><Icono n="activity" tam={28} /></span><small>01 · Servicios</small><h2>Detecte la falla antes de que detenga su línea</h2><p>Termografía, vibraciones, ultrasonido, aislamiento y gases, con informe en 48 horas.</p><span className="bento-go">Cotizar servicios →</span></Link>
+        <Link href="/productos" className="bento-c spot b2"><span className="bento-ico"><Icono n="package" tam={28} /></span><small>02 · Tienda</small><h2>Repuestos con precio y envío a todo el país</h2><p>Rodamientos, filtros, bandas, retenedores y más, de las marcas que conoce.</p><span className="bento-go">Ver productos →</span></Link>
+        <Link href="/servicios/planes" className="bento-c spot b3"><span className="bento-ico"><Icono n="clipboard-list" tam={28} /></span><small>03 · Ingeniería</small><h2>Un plan que su equipo pueda cumplir</h2><span className="bento-go">Planes de mantenimiento →</span></Link>
+        <Link href="/servicios/gases-calderas" className="bento-c spot b4"><span className="bento-ico"><Icono n="flame" tam={28} /></span><small>Nuevo</small><h2>Análisis de gases en calderas</h2><span className="bento-go">Conocer →</span></Link>
       </div></section>
       {logos.length > 0 && (
         <section id="s-marcas" style={{ paddingTop: 0 }}><div className="wrap">

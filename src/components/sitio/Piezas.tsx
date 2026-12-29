@@ -1,5 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
+import { Icono } from "./Iconos";
 import type { ReactNode } from "react";
 import type { Sitio } from "@/lib/datos";
 import { enlaceWhatsapp } from "@/lib/formato";
@@ -74,12 +75,12 @@ export function Intro({ lead, titulo, children }: { lead: string; titulo: string
   );
 }
 
-export function Tarjeta({ foto, kicker, titulo, texto, href, enlace, extra }:
-  { foto: string | null; kicker?: string; titulo: string; texto: string | null; href: string; enlace: string; extra?: ReactNode }) {
+export function Tarjeta({ foto, kicker, titulo, texto, href, enlace, extra, icono }:
+  { foto: string | null; kicker?: string; titulo: string; texto: string | null; href: string; enlace: string; extra?: ReactNode; icono?: string }) {
   return (
     <article className="card">
       <Foto src={foto} sizes="(max-width: 600px) 100vw, (max-width: 900px) 50vw, 33vw" />
-      <div className="body">{kicker && <div className="kicker">{kicker}</div>}<h3>{titulo}</h3><p>{texto}</p></div>
+      <div className="body">{icono && <span className="ico-b card-ico"><Icono n={icono} /></span>}{kicker && <div className="kicker">{kicker}</div>}<h3>{titulo}</h3><p>{texto}</p></div>
       <div className="foot-link"><Flecha href={href}>{enlace}</Flecha>{extra}</div>
     </article>
   );

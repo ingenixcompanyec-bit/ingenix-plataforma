@@ -7,6 +7,7 @@ import { EsquemaRodamiento } from "@/components/sitio/EsquemaRodamiento";
 import { Flecha, Migas } from "@/components/sitio/Piezas";
 import { categoria, marcasDeProducto, producto, productos, sitio, type Producto } from "@/lib/datos";
 import { MarcaFicha } from "@/components/sitio/Marcas";
+import { Icono } from "@/components/sitio/Iconos";
 import { dinero, enlaceWhatsapp } from "@/lib/formato";
 import { urlCategoria, urlProducto } from "@/lib/urls";
 
@@ -71,10 +72,10 @@ export default async function FichaProducto({ params }: PageProps<"/productos/[c
               <p className="ficha-nota">En cuanto tenga precio publicado podrá comprarlo aquí y agregarlo a su carrito.</p>
             </div>
           )}
-          <ul className="ficha-pros">
-            <li>Originales o de calidad equivalente certificada</li>
-            <li>Envío a todo el Ecuador desde Ambato</li>
-            <li>Asesoría de un ingeniero para elegir la referencia correcta</li>
+          <ul className="ficha-pros ficha-pros--ico">
+            <li><Icono n="shield-check" tam={20} />Originales o de calidad equivalente certificada</li>
+            <li><Icono n="truck" tam={20} />Envío a todo el Ecuador desde Ambato · devolución en 15 días</li>
+            <li><Icono n="headset" tam={20} />Asesoría de un ingeniero para elegir la referencia correcta</li>
           </ul>
           {p.ficha_url && <Flecha href={p.ficha_url}>Ficha del fabricante (PDF)</Flecha>}
         </div>

@@ -4,6 +4,7 @@ import Link from "next/link";
 import { Catalogo } from "@/components/sitio/Catalogo";
 import { TilesCategorias } from "@/components/sitio/TilesCategorias";
 import { Flecha, Hero, Lead } from "@/components/sitio/Piezas";
+import { ICONO_LINEA, Icono } from "@/components/sitio/Iconos";
 import { categorias, lineas, productos } from "@/lib/datos";
 import { urlCategoria, urlLinea } from "@/lib/urls";
 
@@ -30,7 +31,8 @@ export default async function Productos({ searchParams }: PageProps<"/productos"
           {ls.map((l) => {
             const n = ps.filter((p) => cs.some((c) => c.id === p.categoria_id && c.linea_id === l.id)).length;
             return (
-              <li key={l.id}><Link href={urlLinea(l.id)}>
+              <li key={l.id}><Link href={urlLinea(l.id)} className="spot">
+                <span className="ico-b"><Icono n={ICONO_LINEA[l.id] ?? "package"} /></span>
                 <strong>{l.nombre}</strong>
                 <span>{n ? `${n} ${n === 1 ? "producto" : "productos"}` : "Bajo pedido"} <Flechita /></span>
               </Link></li>
@@ -41,7 +43,7 @@ export default async function Productos({ searchParams }: PageProps<"/productos"
       {grupos.map((g) => (
         <section key={g.l.id} id={g.l.id} className="lin-sec"><div className="wrap">
           <div className="lin-head">
-            <h2>{g.l.nombre}</h2>
+            <h2 className="h-ico"><span className="ico-b"><Icono n={ICONO_LINEA[g.l.id] ?? "package"} /></span>{g.l.nombre}</h2>
             {g.l.id !== "otras" && <Flecha href={urlLinea(g.l.id)}>Ver la línea</Flecha>}
           </div>
           <TilesCategorias cats={g.cats} ps={ps} />

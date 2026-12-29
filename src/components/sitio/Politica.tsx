@@ -3,6 +3,9 @@
  * del Consumidor (art. 45, derecho de devolución) y la Ley de Comercio Electrónico del Ecuador.
  * Ofrecemos 15 días: cubre el plazo legal y da margen al cliente industrial.
  */
+import { Icono } from "./Iconos";
+
+const ICONOS = ["truck", "package", "box", "undo-2", "credit-card", "shield-check", "headset"];
 const SECCIONES: { t: string; items: string[] }[] = [
   { t: "Despacho", items: [
     "Pedidos pagados o confirmados de lunes a viernes antes de las 12:00 salen el mismo día. Los demás, el siguiente día hábil.",
@@ -46,7 +49,7 @@ export function Politica() {
       <div className="pol-list">
         {SECCIONES.map((s, i) => (
           <details key={s.t} open={i < 1}>
-            <summary><span>{String(i + 1).padStart(2, "0")}</span>{s.t}</summary>
+            <summary><span className="ico-b sm"><Icono n={ICONOS[i]} tam={20} /></span>{s.t}</summary>
             <ul>{s.items.map((x) => <li key={x}>{x}</li>)}</ul>
           </details>
         ))}
