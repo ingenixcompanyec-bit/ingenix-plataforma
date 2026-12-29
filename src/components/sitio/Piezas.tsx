@@ -9,7 +9,7 @@ import { Rail as RailCliente } from "./Interactivos";
 export const ALT: Record<string, string> = {
   termografia: "Cámara termográfica mostrando una imagen térmica", vibraciones: "Técnico revisando un equipo industrial",
   aislamiento: "Medición con multímetro en los cables de un motor", mecanico: "Técnico dando mantenimiento a un motor",
-  planes: "Ingenieros revisando un plan en una tableta dentro de una planta", escaneo: "Medición dimensional de una pieza con calibrador digital",
+  gases: "Sala de máquinas con calderas y tuberías", planes: "Ingenieros revisando un plan en una tableta dentro de una planta", escaneo: "Medición dimensional de una pieza con calibrador digital",
   rodamientos: "Rodamientos de bolas", bandas: "Transmisión con banda dentada y poleas", retenedores: "Retenedores y sellos de caucho",
   filtros: "Filtro plisado", repuestos: "Engranes y repuestos mecánicos", equipos: "Motor eléctrico industrial", chimborazo: "Volcán Chimborazo",
   hero: "Ingeniero con tableta en una planta industrial", tablero: "Medición eléctrica en un tablero con multímetro",

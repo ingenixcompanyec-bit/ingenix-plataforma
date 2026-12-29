@@ -14,7 +14,7 @@ export default async function Inicio() {
   return (
     <>
       <Hero ruta={[["/", "Mantenimiento predictivo y repuestos"]]} titulo={s.hero_titulo || "Que ninguna máquina se detenga por sorpresa"} foto={s.hero_imagen_url || img("hero")} />
-      <Intro lead={s.hero_texto || "Medimos la condición real de sus equipos con termografía, vibraciones, aislamiento, ultrasonido y escaneo 3D, convertimos esos datos en decisiones de mantenimiento claras y le suministramos los repuestos y equipos correctos de varias marcas. Todo con un solo aliado, cerca de su planta."} titulo="¿Necesita asesoría técnica?">
+      <Intro lead={s.hero_texto || "Medimos la condición real de sus equipos con termografía, vibraciones, aislamiento, ultrasonido, análisis de gases de combustión y escaneo 3D, convertimos esos datos en decisiones de mantenimiento claras y le suministramos los repuestos y equipos correctos de varias marcas. Todo con un solo aliado, cerca de su planta."} titulo="¿Necesita asesoría técnica?">
         <Flecha href="/contacto">Hable con un ingeniero de INGENIX</Flecha>
       </Intro>
       <BarraSeccion secciones={[["s-sol", "Soluciones"], ["s-serv", "Servicios y productos"], ["s-ban", "Destacados"], ["s-trab", "Cómo trabajamos"], ["s-mas", "Explore más"], ["s-por", "Por qué INGENIX"], ["s-env", "Envíos"], ["s-cob", "Cobertura"]]} />

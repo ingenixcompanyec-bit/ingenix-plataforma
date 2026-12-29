@@ -3,7 +3,7 @@ import { BotonAgregar } from "@/components/sitio/Interactivos";
 import { Cobertura, CtaBand, Flecha, Hero, Intro, Tarjeta, img } from "@/components/sitio/Piezas";
 import { servicios, sitio } from "@/lib/datos";
 
-export const metadata: Metadata = { title: "Servicios de mantenimiento predictivo", description: "Termografía, análisis de vibraciones, aislamiento eléctrico, ultrasonido, planes de mantenimiento y escaneo 3D en Tungurahua, Cotopaxi, Chimborazo y Pastaza.", alternates: { canonical: "/servicios" } };
+export const metadata: Metadata = { title: "Servicios de mantenimiento predictivo", description: "Termografía, análisis de vibraciones, aislamiento eléctrico, ultrasonido, planes de mantenimiento, escaneo 3D y análisis de gases en calderas en Tungurahua, Cotopaxi, Chimborazo y Pastaza.", alternates: { canonical: "/servicios" } };
 
 export default async function Servicios() {
   const [s, sv] = await Promise.all([sitio(), servicios()]);

@@ -11,7 +11,7 @@ const mono = IBM_Plex_Mono({ subsets: ["latin"], weight: ["400", "500"], variabl
 export const metadata: Metadata = {
   metadataBase: new URL(env.sitioUrl),
   title: { default: "INGENIX · Mantenimiento predictivo y repuestos industriales", template: "%s · INGENIX" },
-  description: "Mantenimiento predictivo (termografía, vibraciones, aislamiento, ultrasonido, planes de mantenimiento y escaneo 3D) y venta de repuestos industriales en Tungurahua, Cotopaxi, Chimborazo y Pastaza.",
+  description: "Mantenimiento predictivo (termografía, vibraciones, aislamiento, ultrasonido, planes de mantenimiento, escaneo 3D y análisis de gases de combustión) y venta de repuestos industriales en Tungurahua, Cotopaxi, Chimborazo y Pastaza.",
   openGraph: { type: "website", locale: "es_EC", siteName: "INGENIX", images: ["/img/hero.webp"] },
   icons: { icon: "/favicon.svg" },
   robots: { index: true, follow: true },
