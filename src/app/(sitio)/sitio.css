@@ -575,3 +575,48 @@ section .kicker{display:block;font-size:14px;font-weight:600;color:var(--blue);m
 .lin-head h2{margin-bottom:6px}.lin-head p{color:var(--ink);max-width:640px;margin:0}
 .bajo-pedido{background:var(--panel);border-radius:var(--r-l);padding:clamp(28px,4vw,48px);display:grid;gap:12px;max-width:760px}
 .lin-tiles{margin-top:18px}
+
+/* ---------- Muro de marcas (open-ui: superficies blancas, radios suaves, foco visible) ---------- */
+.mm{margin-top:36px}
+.mm-bar{display:flex;flex-wrap:wrap;gap:14px;align-items:center;justify-content:space-between;position:sticky;top:76px;z-index:5;padding:12px 0;background:rgba(255,255,255,.86);backdrop-filter:saturate(1.6) blur(14px);-webkit-backdrop-filter:saturate(1.6) blur(14px)}
+.mm-pills{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;padding:2px}
+.mm-pills::-webkit-scrollbar{display:none}
+.mm-pills button{flex:none;display:inline-flex;align-items:center;gap:8px;height:40px;padding:0 16px;border-radius:999px;border:1px solid var(--line);background:#fff;color:inherit;font:inherit;font-size:14px;cursor:pointer;transition:background .2s,border-color .2s,color .2s}
+.mm-pills button span{font-size:12px;min-width:22px;height:22px;padding:0 6px;border-radius:999px;background:#f2f3f6;display:inline-grid;place-items:center;color:#5b5f6b}
+.mm-pills button:hover{border-color:#b9bdc8}
+.mm-pills button.on{background:#1d1d1f;border-color:#1d1d1f;color:#fff}
+.mm-pills button.on span{background:rgba(255,255,255,.18);color:#fff}
+.mm-pills button:focus-visible,.mm-grid a:focus-visible,.mm-buscar input:focus-visible{outline:2px solid #2340FF;outline-offset:2px}
+.mm-buscar input{height:40px;width:220px;max-width:100%;padding:0 16px;border-radius:999px;border:1px solid var(--line);background:#f5f5f7;font:inherit;font-size:14px}
+.mm-grupo{margin-top:40px}
+.mm-grupo h3{display:flex;align-items:baseline;gap:12px;font-size:22px;font-weight:600;letter-spacing:-.01em;margin:0 0 16px}
+.mm-grupo h3 small{font-size:13px;font-weight:400;color:#6b6f7a}
+.mm-grid{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(176px,1fr));gap:14px}
+.mm-grid li>a,.mm-grid li>div{display:flex;flex-direction:column;height:100%;background:#fff;border:1px solid #e6e7eb;border-radius:var(--r-l);color:inherit;text-decoration:none;overflow:hidden;transition:transform .25s cubic-bezier(.2,.8,.2,1),box-shadow .25s,border-color .25s}
+.mm-grid li>a:hover{transform:translateY(-3px);border-color:#d5d7de;box-shadow:0 14px 34px -18px rgba(16,24,64,.28)}
+.mm-logo{display:grid;place-items:center;height:116px;padding:22px 24px}
+.mm-logo img{max-width:100%;max-height:52px;width:auto;height:auto;object-fit:contain}
+.marca-txt{font-weight:800;font-size:22px;letter-spacing:-.02em;line-height:1.05;text-align:center;color:#1d1d1f;text-transform:uppercase}
+.mm-pie{display:flex;flex-direction:column;gap:2px;padding:12px 16px 14px;border-top:1px solid #f0f1f4;background:#fafafb}
+.mm-pie strong{font-size:14px;font-weight:600}
+.mm-pie small{font-size:12px;color:#6b6f7a;line-height:1.35}
+.mm-vacio{margin-top:32px;color:#5b5f6b}
+.mm-legal{margin-top:36px;font-size:12px;color:#8a8e99;max-width:760px}
+@media (prefers-reduced-motion:reduce){.mm-grid li>a,.mm-pills button{transition:none}.mm-grid li>a:hover{transform:none}}
+@media (max-width:640px){.mm-bar{top:64px}.mm-buscar,.mm-buscar input{width:100%}.mm-grid{grid-template-columns:repeat(2,1fr);gap:10px}.mm-logo{height:96px;padding:16px}}
+
+/* Marca en la ficha y en las tarjetas */
+.marca-ficha{display:flex;align-items:center;gap:14px;margin-bottom:14px;flex-wrap:wrap}
+.marca-ficha__logo{display:grid;place-items:center;width:132px;height:64px;padding:10px 14px;background:#fff;border:1px solid #e6e7eb;border-radius:var(--r-m)}
+.marca-ficha__logo img{max-width:100%;max-height:40px;object-fit:contain}
+.marca-ficha__logo .marca-txt{font-size:16px}
+.marca-ficha>span{display:flex;flex-direction:column;line-height:1.2}
+.marca-ficha>span small{font-size:12px;color:#6b6f7a;text-transform:uppercase;letter-spacing:.06em}
+.marca-ficha>span strong{font-size:15px}
+.marca-ficha--multi ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:8px}
+.marca-ficha--multi li{display:grid;place-items:center;width:86px;height:42px;padding:6px 10px;background:#fff;border:1px solid #e6e7eb;border-radius:var(--r-s)}
+.marca-ficha--multi li img{max-width:100%;max-height:26px;object-fit:contain}
+.marca-ficha--multi li .marca-txt{font-size:11px}
+.prod .ref{display:flex;align-items:center;justify-content:space-between;gap:8px}
+.prod-marca{font-family:inherit;font-size:11px;font-weight:600;letter-spacing:.04em;text-transform:uppercase;color:#3a3d46;background:#f2f3f6;border-radius:999px;padding:3px 9px;white-space:nowrap}
+.td-marca{font-size:13px;color:#5b5f6b;white-space:nowrap}

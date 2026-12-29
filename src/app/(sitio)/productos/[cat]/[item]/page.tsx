@@ -6,7 +6,8 @@ import { ComprarProducto } from "@/components/sitio/Tienda";
 import { AgregarProducto } from "@/components/sitio/AgregarProducto";
 import { EsquemaRodamiento } from "@/components/sitio/EsquemaRodamiento";
 import { Flecha, Migas } from "@/components/sitio/Piezas";
-import { categoria, producto, productos, type Producto } from "@/lib/datos";
+import { categoria, marcasDeProducto, producto, productos, type Producto } from "@/lib/datos";
+import { MarcaFicha } from "@/components/sitio/Marcas";
 import { dinero } from "@/lib/formato";
 import { urlCategoria, urlProducto } from "@/lib/urls";
 
@@ -32,6 +33,7 @@ export default async function FichaProducto({ params }: PageProps<"/productos/[c
   const { cat: catId, item } = await params;
   const [p, cat] = await Promise.all([producto(catId, item), categoria(catId)]);
   if (!p) notFound();
+  const marcas = await marcasDeProducto(p.marca, p.categoria_id);
   const foto = p.imagen_url || cat?.imagen_url || null;
   const nombre = [p.nombre, p.referencia].filter(Boolean).join(" ");
   const esp = (p.especificaciones ?? []).filter((s) => s.s !== "Nota");
@@ -53,7 +55,7 @@ export default async function FichaProducto({ params }: PageProps<"/productos/[c
       <section className="ficha"><div className="wrap ficha-grid">
         <div className="ficha-foto">{foto && <Image src={foto} alt={nombre} fill sizes="(max-width: 900px) 100vw, 560px" style={{ objectFit: "cover" }} priority />}</div>
         <div className="ficha-info">
-          {p.marca && <small className="kicker">{p.marca}</small>}
+          <MarcaFicha marca={p.marca} {...marcas} />
           <h1>{p.referencia ?? p.nombre}</h1>
           {p.referencia && <p className="ficha-sub">{p.nombre}</p>}
           {p.especificacion && <p className="ficha-dim">{p.especificacion}</p>}

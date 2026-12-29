@@ -95,11 +95,12 @@ export function Catalogo({ categorias, productos, inicial, fija = false }: { cat
           ) : vista === "tabla" && cols.length ? (
             <div className="tabla-tec" role="region" aria-label="Tabla técnica" tabIndex={0}>
               <table>
-                <thead><tr><th scope="col">Designación</th>{cols.map((c) => <th scope="col" key={c.sim} title={c.nombre}>{c.sim}{c.uni && <small> {c.uni}</small>}</th>)}{conPrecio && <th scope="col">Precio <small>+ IVA</small></th>}<th scope="col"><span className="sr">Agregar</span></th></tr></thead>
+                <thead><tr><th scope="col">Designación</th><th scope="col">Marca</th>{cols.map((c) => <th scope="col" key={c.sim} title={c.nombre}>{c.sim}{c.uni && <small> {c.uni}</small>}</th>)}{conPrecio && <th scope="col">Precio <small>+ IVA</small></th>}<th scope="col"><span className="sr">Agregar</span></th></tr></thead>
                 <tbody>
                   {lista.map((p) => (
                     <tr key={p.id}>
                       <th scope="row"><Link href={urlProducto(p)}>{p.referencia ?? p.nombre}</Link></th>
+                      <td className="td-marca">{p.marca ?? "Multimarca"}</td>
                       {cols.map((c) => <td key={c.sim}>{valor(p, c.sim) || "—"}</td>)}
                       {conPrecio && <td>{p.mostrar_precio && p.precio != null ? dinero(p.precio) : "Consultar"}</td>}
                       <td>{p.mostrar_precio && p.precio != null
@@ -138,9 +139,9 @@ function Tarjeta({ p, foto, cat }: { p: Producto; foto: string | null; cat: stri
     <article className="prod">
       <Link href={url} className="art" tabIndex={-1} aria-hidden="true">{foto && <Image src={foto} alt="" fill sizes="(max-width: 600px) 100vw, 260px" style={{ objectFit: "cover" }} />}</Link>
       <div className="body">
-        {p.referencia && <div className="ref">{p.referencia}</div>}
+        <div className="ref">{p.referencia && <span>{p.referencia}</span>}<span className="prod-marca">{p.marca ?? "Multimarca"}</span></div>
         <h3><Link href={url} className="prod-link">{p.nombre}</Link></h3>
-        <p>{[p.marca, p.especificacion, p.aplicacion].filter(Boolean).join(" · ")}</p>
+        <p>{[p.especificacion, p.aplicacion].filter(Boolean).join(" · ")}</p>
         <Link href={url} className="ficha-link">{p.especificaciones?.length ? "Ver ficha técnica" : "Ver detalle"}</Link>
         {p.mostrar_precio && p.precio != null && <p className="precio">{dinero(p.precio)} <small className="note">+ IVA</small></p>}
       </div>

@@ -29,7 +29,7 @@ export type Producto = {
   especificaciones?: { s: string; f: [string, string, string, string][] }[]; equivalencias?: string[]; aplicaciones?: string[]; ficha_url?: string | null; esquema_url?: string | null; slug?: string;
 };
 export type Zona = { id: string; tiempo: string; descripcion: string | null; orden: number };
-export type Aliado = { id: string; tipo: "marca" | "cliente"; nombre: string; logo_url: string | null; enlace: string | null; descripcion: string | null; orden: number };
+export type Aliado = { id: string; tipo: "marca" | "cliente"; nombre: string; logo_url: string | null; enlace: string | null; descripcion: string | null; orden: number; grupo?: string | null; categorias?: string[] | null };
 export type Tarifa = { id: string; provincia: string; ciudad: string; kg2: number; kg5: number; kg10: number; zona_id: string };
 
 /**
@@ -91,3 +91,11 @@ export const aliados = cache(async () => {
   const d = await leer<Aliado>("aliados", "orden", "activo");
   return { marcas: d.filter((a) => a.tipo === "marca"), clientes: d.filter((a) => a.tipo === "cliente") };
 });
+const norm = (t: string) => t.toLowerCase().normalize("NFD").replace(/[^a-z0-9]/g, "");
+/** Marca de un producto (por nombre, sin importar mayúsculas ni signos) y marcas que se ofrecen en su categoría. */
+export const marcasDeProducto = async (marca: string | null, categoriaId: string) => {
+  const { marcas } = await aliados();
+  const propia = marca ? marcas.find((a) => norm(a.nombre) === norm(marca) || norm(a.nombre).startsWith(norm(marca))) ?? null : null;
+  const otras = marcas.filter((a) => (a.categorias ?? []).includes(categoriaId) && a.id !== propia?.id);
+  return { propia, otras };
+};

@@ -1,10 +1,11 @@
 import type { Metadata } from "next";
 import { Flecha, Hero, Intro, img } from "@/components/sitio/Piezas";
 import { aliados, type Aliado } from "@/lib/datos";
+import { MuroMarcas } from "@/components/sitio/MuroMarcas";
 
 export const metadata: Metadata = {
   title: "Marcas y clientes",
-  description: "Marcas de equipos y repuestos industriales que INGENIX representa y empresas del Ecuador que confían en nuestro mantenimiento predictivo.",
+  description: "Marcas de rodamientos, filtros, lubricantes, bandas, retenedores, frenos, bombas, material eléctrico y herramientas que INGENIX comercializa, y empresas del Ecuador que confían en nuestro mantenimiento predictivo.",
   alternates: { canonical: "/marcas-y-clientes" },
 };
 
@@ -41,15 +42,16 @@ export default async function MarcasYClientes() {
   const { marcas, clientes } = await aliados();
   return (
     <>
-      <Hero ruta={[["/", "Inicio"], ["/marcas-y-clientes", "Marcas y clientes"]]} titulo="Marcas que respaldan nuestro trabajo, empresas que confían en él" foto={img("almacen")} />
-      <Intro lead="Trabajamos con fabricantes reconocidos para que cada repuesto y equipo que entregamos tenga garantía, trazabilidad y soporte técnico. Y lo hacemos para empresas e instituciones que no pueden permitirse una parada." titulo="¿Busca una marca en particular?">
+      <Hero ruta={[["/", "Inicio"], ["/marcas-y-clientes", "Marcas y clientes"]]} titulo="Las marcas que la industria ya conoce, con el criterio de un ingeniero" foto={img("almacen")} />
+      <Intro lead="Comercializamos repuestos y equipos de fabricantes reconocidos y le ayudamos a elegir la referencia correcta a partir de la medición, no solo del catálogo. Toque una marca para ver los productos de esa línea." titulo="¿Busca una marca en particular?">
         <Flecha href="/contacto">Consúltenos su referencia</Flecha>
       </Intro>
       <section id="marcas"><div className="wrap">
-        <small className="kicker">Respaldo de fábrica</small>
-        <h2>Marcas que representamos</h2>
-        <p className="lead">Equipos, repuestos y componentes originales, elegidos a partir de la medición y no solo por catálogo.</p>
-        <Muro items={marcas} vacios={12} etiqueta="Marcas que representamos" />
+        <small className="kicker">{marcas.length} marcas · 9 líneas de producto</small>
+        <h2>Marcas que comercializamos</h2>
+        <p className="lead">Rodamientos, filtros, lubricantes, transmisión, frenos, bombas, material eléctrico y herramientas. Si su marca no aparece, la conseguimos bajo pedido.</p>
+        {marcas.length ? <MuroMarcas marcas={marcas} /> : <Muro items={marcas} vacios={12} etiqueta="Marcas que comercializamos" />}
+        <p className="mm-legal">Los logotipos y marcas pertenecen a sus respectivos dueños y se muestran solo para identificar los productos que comercializamos. INGENIX no declara ser distribuidor oficial salvo que se indique.</p>
       </div></section>
       <section id="clientes" className="panel-band"><div className="wrap">
         <small className="kicker">Nuestros clientes</small>
