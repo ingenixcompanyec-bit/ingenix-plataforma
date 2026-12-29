@@ -17,7 +17,7 @@ export default async function PedidoListo({ searchParams }: PageProps<"/pago/lis
         <div className="pago-icono ok" aria-hidden="true">✓</div>
         <h1>Recibimos su pedido</h1>
         <p>{codigo ? <>Su número de pedido es <strong>{codigo}</strong>. </> : null}Para despacharlo, transfiera el total a esta cuenta y envíenos el comprobante:</p>
-        <div className="banco">{s.datos_transferencia ?? "Los datos bancarios se los enviamos por correo."}</div>
+        <div className="banco">{(!s.datos_de_ejemplo && s.datos_transferencia) || "Los datos bancarios se los enviamos por correo."}</div>
         <div className="row">
           {s.whatsapp_numero && <a className="btn" href={enlaceWhatsapp(s.whatsapp_numero, `Hola INGENIX, adjunto el comprobante del pedido ${codigo ?? ""}`)} target="_blank" rel="noopener">Enviar comprobante por WhatsApp</a>}
           <Link className="btn ghost" href="/productos">Seguir comprando</Link>
