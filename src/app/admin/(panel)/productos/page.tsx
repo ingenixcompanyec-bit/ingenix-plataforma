@@ -2,6 +2,7 @@ import { Avisos, Encabezado, Seccion } from "@/components/admin/Piezas";
 import { Coleccion } from "@/components/admin/Coleccion";
 import { requerirPersonal } from "@/lib/admin";
 import { dinero } from "@/lib/formato";
+import { TIPOS } from "@/lib/tipos";
 
 export const metadata = { title: "Productos" };
 
@@ -18,7 +19,8 @@ export default async function Productos({ searchParams }: PageProps<"/admin/prod
   const nomLinea = (id: unknown) => (lins ?? []).find((l) => l.id === id)?.nombre ?? "sin línea";
   // Marca: una sola por producto. Lista = marcas del muro + las que ya usa algún producto.
   const marcas = Array.from(new Set([...(alis ?? []).map((a) => String(a.nombre)), ...(prods ?? []).map((p) => p.marca).filter(Boolean).map(String)])).sort((a, b) => a.localeCompare(b, "es"));
-  const opciones = { categoria_id: (cats ?? []).map((c) => ({ valor: c.id, texto: c.nombre })), marca: marcas.map((m) => ({ valor: m, texto: m })) };
+  const opciones = { categoria_id: (cats ?? []).map((c) => ({ valor: c.id, texto: c.nombre })), marca: marcas.map((m) => ({ valor: m, texto: m })),
+    tipo: Object.entries(TIPOS).flatMap(([c, ts]) => ts.map((t) => ({ valor: t.id, texto: `${c === "bandas" ? "Banda" : "Rodamiento"}: ${t.nombre}` }))) };
   return (
     <>
       <Encabezado titulo="Productos" />

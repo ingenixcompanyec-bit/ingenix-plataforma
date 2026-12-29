@@ -5,6 +5,7 @@ import { Catalogo } from "@/components/sitio/Catalogo";
 import { Flecha, Hero, Lead } from "@/components/sitio/Piezas";
 import { categoria, categorias, lineas, productos } from "@/lib/datos";
 import { urlCategoria, urlLinea } from "@/lib/urls";
+import { tiposDe } from "@/lib/tipos";
 
 export const revalidate = 60;
 export async function generateStaticParams() {
@@ -33,7 +34,12 @@ export default async function CategoriaPage({ params, searchParams }: PageProps<
   if (!c) notFound();
   const l = ls.find((x) => x.id === c.linea_id) ?? null;
   const cs = l ? todas.filter((x) => x.linea_id === l.id) : todas;
-  const hay = ps.some((p) => p.categoria_id === c.id);
+  const tipos = tiposDe(c.id);
+  const deCat = ps.filter((p) => p.categoria_id === c.id);
+  const sel = typeof sp.tipo === "string" ? tipos.find((x) => x.id === sp.tipo) ?? null : null;
+  const lista = sel ? ps.filter((p) => p.categoria_id !== c.id || p.tipo === sel.id) : ps;
+  const hay = lista.some((p) => p.categoria_id === c.id);
+  const cuenta = (id: string) => deCat.filter((p) => p.tipo === id).length;
   const t = TEXTOS[c.id] ?? { lead: `${c.nombre} de diferentes marcas, originales o de calidad equivalente certificada. Agregue lo que necesita a su cotización y le respondemos con precio, marca y plazo de entrega.`, ayuda: "Envíenos la referencia, una foto o la pieza de muestra." };
   return (
     <>
@@ -42,9 +48,25 @@ export default async function CategoriaPage({ params, searchParams }: PageProps<
       <nav className="wrap cat-nav" aria-label={l ? `Categorías de la línea ${l.nombre}` : "Otras categorías"}>
         {cs.map((x) => <Link key={x.id} href={urlCategoria(x.id)} aria-current={x.id === c.id ? "page" : undefined}>{x.nombre}</Link>)}
       </nav>
+      {tipos.length > 0 && (
+        <section className="tipos-sec" aria-label={`Tipos de ${c.nombre.toLowerCase()}`}><div className="wrap">
+          <h2 className="tipos-h">Elija el tipo</h2>
+          <div className="tipos-grid">
+            <Link href={`${urlCategoria(c.id)}#catalogo`} scroll={false} className={`tipo-c ${sel ? "" : "on"}`} aria-current={sel ? undefined : "true"}>
+              <strong>Todos</strong><small>{deCat.length} productos</small>
+            </Link>
+            {tipos.map((x) => { const n = cuenta(x.id); return (
+              <Link key={x.id} href={`${urlCategoria(c.id)}?tipo=${x.id}#catalogo`} scroll={false} className={`tipo-c ${sel?.id === x.id ? "on" : ""} ${n ? "" : "vacio"}`} aria-current={sel?.id === x.id ? "true" : undefined} title={x.ayuda}>
+                <strong>{x.nombre}</strong><small>{n ? `${n} producto${n === 1 ? "" : "s"}` : "Bajo pedido"}</small>
+              </Link>
+            ); })}
+          </div>
+          {sel && <p className="tipos-ayuda">{sel.ayuda}</p>}
+        </div></section>
+      )}
       <section style={{ paddingTop: "clamp(8px,2vw,20px)" }} id="catalogo"><div className="wrap">
-        {hay ? <Catalogo fija categorias={cs} productos={ps} inicial={{ cat: c.id, q: typeof sp.q === "string" ? sp.q.slice(0, 80) : "" }} />
-          : <div className="bajo-pedido"><h3>Esta categoría se atiende bajo pedido</h3><p>{t.ayuda} Le respondemos con marca, precio y plazo de entrega.</p><Flecha href="/cotizacion">Pedir cotización</Flecha></div>}
+        {hay ? <Catalogo key={sel?.id ?? "todos"} fija categorias={cs} productos={lista} inicial={{ cat: c.id, q: typeof sp.q === "string" ? sp.q.slice(0, 80) : "" }} />
+          : <div className="bajo-pedido"><h3>{sel ? `${sel.nombre}: bajo pedido` : "Esta categoría se atiende bajo pedido"}</h3><p>{sel ? "Todavía no los tenemos publicados en la tienda, pero los conseguimos. Envíenos la referencia o las medidas." : t.ayuda} Le respondemos con marca, precio y plazo de entrega.</p><Flecha href="/contacto">Consultar disponibilidad</Flecha></div>}
       </div></section>
     </>
   );

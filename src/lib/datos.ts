@@ -24,7 +24,7 @@ export type Linea = { id: string; nombre: string; descripcion: string | null; im
 export type Producto = {
   id: string; categoria_id: string; nombre: string; referencia: string | null; aplicacion: string | null;
   especificacion: string | null; marca: string | null; imagen_url: string | null; precio: number | null; mostrar_precio: boolean; destacado: boolean;
-  peso_kg?: number | null;
+  peso_kg?: number | null; tipo?: string | null;
   /** Ficha técnica: [{ s: sección, f: [[símbolo, propiedad, valor, unidad]] }] */
   especificaciones?: { s: string; f: [string, string, string, string][] }[]; equivalencias?: string[]; aplicaciones?: string[]; ficha_url?: string | null; esquema_url?: string | null; slug?: string;
 };
