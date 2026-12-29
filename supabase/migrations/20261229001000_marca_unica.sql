@@ -12,3 +12,9 @@ update public.productos set marca = 'INGENIX' where marca is null and categoria_
 update public.productos set marca = 'National Oil Seals' where marca is null and nombre = 'Retenedor de doble labio';
 update public.productos set marca = 'NOK' where marca is null and nombre = 'Kit de o-rings métricos';
 update public.productos set marca = 'John Crane' where marca is null and nombre = 'Sello mecánico para bomba';
+
+-- Ajuste de Juan Carlos (2026-12-29): productos de prueba
+insert into public.aliados (id, tipo, nombre, logo_url, descripcion, orden, activo, grupo, categorias) values ('65df69ae-6167-593a-a010-49187f1ac2dc','marca','Mitsuboshi','/img/marcas/mitsuboshi.svg','Bandas en V y sincrónicas',112,true,'Bandas y transmisión',array['bandas']::text[]) on conflict (id) do nothing;
+update public.productos set marca = 'Mitsuboshi' where categoria_id = 'bandas';
+update public.productos set marca = 'Siemens' where nombre ilike '%bomba%' and categoria_id = 'equipos';
+update public.productos set marca = 'NOK' where categoria_id = 'retenedores';
