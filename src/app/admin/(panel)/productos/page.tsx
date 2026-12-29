@@ -20,7 +20,7 @@ export default async function Productos({ searchParams }: PageProps<"/admin/prod
   // Marca: una sola por producto. Lista = marcas del muro + las que ya usa algún producto.
   const marcas = Array.from(new Set([...(alis ?? []).map((a) => String(a.nombre)), ...(prods ?? []).map((p) => p.marca).filter(Boolean).map(String)])).sort((a, b) => a.localeCompare(b, "es"));
   const opciones = { categoria_id: (cats ?? []).map((c) => ({ valor: c.id, texto: c.nombre })), marca: marcas.map((m) => ({ valor: m, texto: m })),
-    tipo: Object.entries(TIPOS).flatMap(([c, ts]) => ts.map((t) => ({ valor: t.id, texto: `${c === "bandas" ? "Banda" : "Rodamiento"}: ${t.nombre}` }))) };
+    tipo: Object.entries(TIPOS).flatMap(([c, ts]) => ts.map((t) => ({ valor: t.id, texto: `${({ bandas: "Banda", rodamientos: "Rodamiento", filtros: "Filtro industrial", "filtros-automotrices": "Filtro automotriz" } as Record<string, string>)[c] ?? c}: ${t.nombre}` }))) };
   return (
     <>
       <Encabezado titulo="Productos" />

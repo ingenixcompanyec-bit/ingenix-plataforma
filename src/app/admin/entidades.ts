@@ -54,7 +54,7 @@ export const ENTIDADES = {
     campos: [
       { nombre: "nombre", etiqueta: "Nombre", tipo: "texto", requerido: true },
       { nombre: "categoria_id", etiqueta: "Categoría", tipo: "seleccion", requerido: true },
-      { nombre: "tipo", etiqueta: "Tipo (subclasificación)", tipo: "seleccion", ayuda: "Solo para rodamientos y bandas: elija el tipo para que aparezca en su filtro. En otras categorías déjelo vacío." },
+      { nombre: "tipo", etiqueta: "Tipo (subclasificación)", tipo: "seleccion", ayuda: "Para rodamientos, bandas y filtros: elija el tipo para que aparezca en su filtro. En otras categorías déjelo vacío." },
       { nombre: "referencia", etiqueta: "Referencia", tipo: "texto", ayuda: "Ej.: 6205-2RS" },
       { nombre: "marca", etiqueta: "Marca", tipo: "seleccion", requerido: true, ayuda: "Una sola marca por producto. Para una marca nueva, créela primero en Marcas." },
       { nombre: "especificacion", etiqueta: "Especificación", tipo: "texto", ancho: "completo" },

@@ -22,6 +22,18 @@ export const TIPOS: Record<string, Tipo[]> = {
     { id: "planas", nombre: "Planas", ayuda: "Transmisión y transporte con bandas planas." },
     { id: "poleas", nombre: "Poleas y bujes", ayuda: "Poleas en V, sincrónicas y bujes cónicos." },
   ],
+  filtros: [
+    { id: "aire", nombre: "De aire", ayuda: "Para motores diésel, compresores y generadores." },
+    { id: "aceite", nombre: "De aceite", ayuda: "Lubricante de motores diésel y equipos, enroscables o de cartucho." },
+    { id: "combustible", nombre: "De combustible", ayuda: "Primarios, secundarios y separadores de agua para diésel." },
+    { id: "hidraulicos", nombre: "Hidráulicos", ayuda: "Para aceite de sistemas hidráulicos, de succión, presión o retorno." },
+    { id: "separadores", nombre: "Separadores aire-aceite", ayuda: "Para compresores de tornillo." },
+  ],
+  "filtros-automotrices": [
+    { id: "aire", nombre: "De aire", ayuda: "De motor y de cabina (aire acondicionado)." },
+    { id: "aceite", nombre: "De aceite", ayuda: "Enroscables y de cartucho para gasolina y diésel." },
+    { id: "combustible", nombre: "De combustible", ayuda: "Para gasolina y diésel, en línea o en el tanque." },
+  ],
 };
 
 export const tiposDe = (categoriaId: string) => TIPOS[categoriaId] ?? [];

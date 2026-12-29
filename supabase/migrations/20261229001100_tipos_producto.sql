@@ -18,3 +18,12 @@ from (values
 ('6300','10','35','11'),('6301','12','37','12'),('6302','15','42','13'),('6303','17','47','14'),('6304','20','52','15'),('6305','25','62','17'),('6306','30','72','19'),('6307','35','80','21'),('6309','45','100','25'),('6310','50','110','27'),('6311','55','120','29'),('6312','60','130','31')
 ) as v(ref,d,dd,b)
 where p.categoria_id='rodamientos' and p.referencia=v.ref and p.especificaciones->0->>'s'='Dimensiones';
+-- Filtros (industriales y automotrices): aire, aceite, combustible, hidráulicos y separadores
+update public.productos set tipo = case
+ when nombre ilike '%separador aire-aceite%' then 'separadores'
+ when nombre ilike '%hidr%' then 'hidraulicos'
+ when nombre ilike '%combustible%' then 'combustible'
+ when nombre ilike '%aceite%' or nombre ilike '%lubricante%' then 'aceite'
+ when nombre ilike '%aire%' or nombre ilike '%cabina%' then 'aire'
+ else tipo end
+where categoria_id in ('filtros','filtros-automotrices');
