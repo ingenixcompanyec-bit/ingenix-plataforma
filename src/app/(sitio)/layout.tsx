@@ -2,16 +2,17 @@ import "./sitio.css";
 import { Cabecera, type GrupoMenu } from "@/components/sitio/Cabecera";
 import { Pie } from "@/components/sitio/Pie";
 import { Aviso, BotonFlotante, Revelar } from "@/components/sitio/Interactivos";
-import { categorias, servicios, sitio } from "@/lib/datos";
+import { lineas, servicios, sitio } from "@/lib/datos";
+import { urlLinea } from "@/lib/urls";
 import { env } from "@/lib/env";
 
 export const revalidate = 60;
 
 export default async function LayoutSitio({ children }: { children: React.ReactNode }) {
-  const [s, sv, cs] = await Promise.all([sitio(), servicios(), categorias()]);
+  const [s, sv, ls] = await Promise.all([sitio(), servicios(), lineas()]);
   const grupos: GrupoMenu[] = [
     ["Servicios", [["/servicios", "Todos los servicios"], ...sv.map((x) => [`/servicios/${x.id}`, x.nombre] as [string, string])]],
-    ["Productos", [["/productos", "Catálogo completo"], ...cs.map((c) => [`/productos/${c.id}`, c.nombre] as [string, string])]],
+    ["Productos", [["/productos", "Catálogo completo"], ...ls.map((l) => [urlLinea(l.id), `Línea ${l.nombre}`] as [string, string])]],
     ["Empresa", [["/nosotros", "Nosotros"], ["/marcas-y-clientes", "Marcas y clientes"], ["/envios", "Envíos y entregas"], ["/contacto", "Contacto"], ["/cotizacion", "Mi cotización"]]],
   ];
   const negocio = {

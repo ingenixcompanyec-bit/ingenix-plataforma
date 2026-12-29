@@ -2,7 +2,7 @@ import "server-only";
 import { cache } from "react";
 import { conBaseDeDatos } from "@/lib/env";
 import { supabasePublico } from "@/lib/supabase/server";
-export { urlProducto } from "./urls";
+export { urlProducto, urlLinea } from "./urls";
 import semilla from "./semilla.json";
 
 /* Tipos del contenido público */
@@ -19,7 +19,8 @@ export type Servicio = {
   id: string; nombre: string; corto: string | null; titulo: string | null; intro: string | null; imagen_url: string | null;
   aplica: string[]; entrega: string[]; normas: string[]; beneficios: Item[]; orden: number;
 };
-export type Categoria = { id: string; nombre: string; imagen_url: string | null; orden: number };
+export type Categoria = { id: string; nombre: string; imagen_url: string | null; orden: number; linea_id?: string | null; descripcion?: string | null };
+export type Linea = { id: string; nombre: string; descripcion: string | null; imagen_url: string | null; orden: number };
 export type Producto = {
   id: string; categoria_id: string; nombre: string; referencia: string | null; aplicacion: string | null;
   especificacion: string | null; marca: string | null; imagen_url: string | null; precio: number | null; mostrar_precio: boolean; destacado: boolean;
@@ -78,6 +79,11 @@ export const envios = cache(async () => {
   return { zonas: z.length ? z : (semilla.zonas as Zona[]), tarifas: t.length ? t : (semilla.tarifas as Tarifa[]) };
 });
 export const producto = async (cat: string, item: string) => (await productos()).find((p) => p.categoria_id === cat && (p.slug === item || p.id === item)) ?? null;
+export const lineas = cache(async () => {
+  const d = await leer<Linea>("lineas", "orden", "activa");
+  return d.length ? d : ((semilla as unknown as { lineas: Linea[] }).lineas ?? []);
+});
+export const linea = async (id: string) => (await lineas()).find((l) => l.id === id) ?? null;
 export const categoria = async (id: string) => (await categorias()).find((c) => c.id === id) ?? null;
 export const servicio = async (id: string) => (await servicios()).find((s) => s.id === id) ?? null;
 /** Marcas y clientes visibles. Sin base de datos, la página muestra los espacios vacíos. */

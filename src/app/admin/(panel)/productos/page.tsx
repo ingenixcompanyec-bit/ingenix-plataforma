@@ -9,10 +9,12 @@ export default async function Productos({ searchParams }: PageProps<"/admin/prod
   const sp = await searchParams;
   const cat = typeof sp.cat === "string" ? sp.cat : "";
   const { sb } = await requerirPersonal("admin");
-  const [{ data: cats }, { data: prods }] = await Promise.all([
+  const [{ data: cats }, { data: prods }, { data: lins }] = await Promise.all([
     sb.from("categorias").select("*").order("orden"),
     (() => { let q = sb.from("productos").select("*").order("orden"); if (cat) q = q.eq("categoria_id", cat); return q; })(),
+    sb.from("lineas").select("*").order("orden"),
   ]);
+  const nomLinea = (id: unknown) => (lins ?? []).find((l) => l.id === id)?.nombre ?? "sin línea";
   const opciones = { categoria_id: (cats ?? []).map((c) => ({ valor: c.id, texto: c.nombre })) };
   return (
     <>
@@ -27,9 +29,13 @@ export default async function Productos({ searchParams }: PageProps<"/admin/prod
         <Coleccion entidad="productos" filas={prods ?? []} opciones={opciones} volverA="/admin/productos" textoNuevo="Agregar producto" nuevo={{ activo: true, categoria_id: cat || undefined }}
           titulo={(p) => <span className="t-body">{String(p.nombre)} <span className="soft">{String(p.referencia ?? "")}{p.mostrar_precio && p.precio != null ? ` · ${dinero(Number(p.precio))}` : ""}{p.activo ? "" : " · oculto"}</span></span>} />
       </Seccion>
-      <Seccion titulo="Categorías">
-        <Coleccion entidad="categorias" filas={cats ?? []} volverA="/admin/productos" textoNuevo="Agregar categoría" nuevo={{ activa: true }}
-          titulo={(c) => <span className="t-body">{String(c.nombre)}{c.activa ? "" : <span className="soft"> · oculta</span>}</span>} />
+      <Seccion titulo="Categorías" descripcion="Cada categoría pertenece a una línea (Industrial, Automotriz, Eléctrica, Filtración o Lubricación).">
+        <Coleccion entidad="categorias" filas={cats ?? []} opciones={{ linea_id: (lins ?? []).map((l) => ({ valor: l.id, texto: l.nombre })) }} volverA="/admin/productos" textoNuevo="Agregar categoría" nuevo={{ activa: true }}
+          titulo={(c) => <span className="t-body">{String(c.nombre)} <span className="soft">· {nomLinea(c.linea_id)}{c.activa ? "" : " · oculta"}</span></span>} />
+      </Seccion>
+      <Seccion titulo="Líneas de producto" descripcion="Las grandes divisiones del catálogo. Cada una tiene su propia página.">
+        <Coleccion entidad="lineas" filas={lins ?? []} volverA="/admin/productos" textoNuevo="Agregar línea" nuevo={{ activa: true }}
+          titulo={(l) => <span className="t-body">{String(l.nombre)}{l.activa ? "" : <span className="soft"> · oculta</span>}</span>} />
       </Seccion>
     </>
   );

@@ -559,3 +559,19 @@ section .kicker{display:block;font-size:14px;font-weight:600;color:var(--blue);m
 .pago-icono.ok{background:#1e8e3e}.pago-icono.no{background:var(--graf)}
 .banco{background:var(--panel);border-radius:var(--r-l);padding:22px 26px;font-family:var(--f-mono),"IBM Plex Mono",monospace;white-space:pre-line;text-align:left;width:100%}
 .ficha-precio small,.precio small{font-weight:400}
+
+/* ===== Líneas de producto ===== */
+.lin-tiles{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:16px}
+@media (max-width:1000px){.lin-tiles{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media (max-width:620px){.lin-tiles{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.lin-tiles a{display:grid;gap:6px;text-decoration:none;color:var(--strong);border-radius:var(--r-l);background:var(--panel);padding:10px 10px 16px;transition:transform .35s cubic-bezier(.2,.8,.2,1),box-shadow .35s}
+.lin-tiles a:hover{transform:translateY(-2px);box-shadow:0 14px 36px rgba(17,20,40,.09)}
+.lin-tiles__foto{position:relative;aspect-ratio:4/3;border-radius:var(--r-m);overflow:hidden;display:block;background:#e6e8ee;margin-bottom:6px}
+.lin-tiles strong{font-size:19px;font-weight:600;padding:0 6px}
+.lin-tiles span:last-child{font-size:14px;color:var(--blue);padding:0 6px;display:inline-flex;gap:6px;align-items:center}
+.lin-sec{padding-top:clamp(28px,4vw,56px)}
+.lin-sec+.lin-sec{border-top:1px solid #eceef3}
+.lin-head{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap;margin-bottom:22px}
+.lin-head h2{margin-bottom:6px}.lin-head p{color:var(--ink);max-width:640px;margin:0}
+.bajo-pedido{background:var(--panel);border-radius:var(--r-l);padding:clamp(28px,4vw,48px);display:grid;gap:12px;max-width:760px}
+.lin-tiles{margin-top:18px}

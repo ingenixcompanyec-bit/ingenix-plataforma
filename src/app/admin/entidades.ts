@@ -27,11 +27,23 @@ export const ENTIDADES = {
       SI_NO("activo", "Visible en el sitio"),
     ],
   },
+  lineas: {
+    tabla: "lineas", rol: "admin", revalidar: ["/", "/productos"], orden: "orden",
+    campos: [
+      { nombre: "nombre", etiqueta: "Nombre", tipo: "texto", requerido: true },
+      ID("industrial"),
+      { nombre: "descripcion", etiqueta: "Descripción corta", tipo: "area", ancho: "completo" },
+      { nombre: "imagen_url", etiqueta: "Fotografía", tipo: "imagen", ancho: "completo" },
+      { nombre: "orden", etiqueta: "Orden", tipo: "numero" },
+      SI_NO("activa", "Visible en el sitio"),
+    ],
+  },
   categorias: {
     tabla: "categorias", rol: "admin", revalidar: ["/", "/productos"], orden: "orden",
     campos: [
       { nombre: "nombre", etiqueta: "Nombre", tipo: "texto", requerido: true },
       ID("rodamientos"),
+      { nombre: "linea_id", etiqueta: "Línea", tipo: "seleccion", requerido: true },
       { nombre: "imagen_url", etiqueta: "Fotografía", tipo: "imagen", ancho: "completo" },
       { nombre: "orden", etiqueta: "Orden", tipo: "numero" },
       SI_NO("activa", "Visible en el sitio"),
