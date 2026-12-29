@@ -50,7 +50,7 @@ export default async function RespuestaPago({ searchParams }: PageProps<"/pago/r
             <div className="pago-icono no" aria-hidden="true">!</div>
             <h1>El pago no se completó</h1>
             <p>{detalle || "La transacción fue cancelada o rechazada por el banco."} No se realizó ningún cobro. Su bolsa sigue guardada.</p>
-            <div className="row"><Link className="btn" href="/bolsa">Volver a la bolsa</Link></div>
+            <div className="row"><Link className="btn" href="/bolsa">Volver al carrito</Link></div>
           </>
         ) : (
           <>

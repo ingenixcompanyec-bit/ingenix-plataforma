@@ -2,6 +2,7 @@ import "./sitio.css";
 import { Cabecera, type GrupoMenu } from "@/components/sitio/Cabecera";
 import { Pie } from "@/components/sitio/Pie";
 import { Aviso, BotonFlotante, Revelar } from "@/components/sitio/Interactivos";
+import { EfectosGlobales } from "@/components/sitio/Dinamico";
 import { lineas, servicios, sitio } from "@/lib/datos";
 import { urlLinea } from "@/lib/urls";
 import { env } from "@/lib/env";
@@ -30,6 +31,7 @@ export default async function LayoutSitio({ children }: { children: React.ReactN
       <BotonFlotante />
       <Aviso />
       <Revelar />
+      <EfectosGlobales />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(negocio).replace(/</g, "\\u003c") }} />
     </>
   );

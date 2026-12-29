@@ -160,9 +160,9 @@ export function Segmentado({ opciones, valor, cambiar, etiqueta }: { opciones: [
 /* ---------- Ocultar el botón flotante donde estorba ---------- */
 export function BotonFlotante() {
   const ruta = usePathname();
-  if (["/cotizacion", "/contacto", "/bolsa", "/pago"].some((r) => ruta.startsWith(r))) return null;
+  if (["/cotizacion", "/contacto", "/bolsa", "/pago", "/productos"].some((r) => ruta.startsWith(r))) return null;
   return (
-    <Link className="float-cta" href="/cotizacion">Cotizar ahora
+    <Link className="float-cta" href="/servicios">Cotizar un servicio
       <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6" stroke="currentColor" strokeWidth="1.8" fill="none" strokeLinecap="round" strokeLinejoin="round" /></svg>
     </Link>
   );

@@ -31,7 +31,7 @@ export function Cotizacion({ provincias, contacto }: { provincias: string[]; con
   async function enviar(e: React.FormEvent) {
     e.preventDefault();
     if (enviando) return;
-    if (!items.length) { avisar("Agregue al menos un producto o servicio", "", ""); return; }
+    if (!items.length) { avisar("Agregue al menos un servicio", "", ""); return; }
     if (!d.nombre.trim() || !d.telefono.trim()) { setError("Complete su nombre y teléfono."); return; }
     setEnviando(true); setError("");
     try {
@@ -54,7 +54,7 @@ export function Cotizacion({ provincias, contacto }: { provincias: string[]; con
         <p>Un ingeniero de INGENIX le responderá con precio, marca y plazo de entrega. Si quiere agilizarlo, envíenos también el detalle por WhatsApp.</p>
         <div style={{ display: "flex", gap: 12, flexWrap: "wrap", marginTop: 8 }}>
           <a className="btn" href={enlaceWhatsapp(contacto.whatsapp_numero, listo.texto)} target="_blank" rel="noopener">Enviar también por WhatsApp</a>
-          <Link className="btn ghost" href="/productos">Seguir viendo productos</Link>
+          <Link className="btn ghost" href="/servicios">Seguir viendo servicios</Link>
         </div>
       </div>
     </div>
@@ -75,13 +75,13 @@ export function Cotizacion({ provincias, contacto }: { provincias: string[]; con
             </div>
           )) : (
             <div className="empty">
-              <p style={{ marginBottom: 16 }}>Su cotización está vacía. Agregue productos o servicios, o escriba abajo el repuesto que busca.</p>
-              <div style={{ display: "flex", gap: 12, justifyContent: "center", flexWrap: "wrap" }}><Link className="btn" href="/productos">Ver catálogo</Link><Link className="btn ghost" href="/servicios">Ver servicios</Link></div>
+              <p style={{ marginBottom: 16 }}>Su cotización está vacía. Agregue los servicios que necesita o describa abajo la pieza que quiere fabricar. Los productos se compran directamente en su ficha.</p>
+              <div style={{ display: "flex", gap: 12, justifyContent: "center", flexWrap: "wrap" }}><Link className="btn" href="/servicios">Ver servicios</Link></div>
             </div>
           )}
         </div>
         <form className="panel-band" style={{ padding: 22, marginTop: 24, display: "grid", gap: 12 }} onSubmit={(e) => { e.preventDefault(); const v = especial.trim(); if (!v) return; carrito.agregar({ clave: `x:${Date.now()}`, tipo: "especial", ref: "", nombre: v.slice(0, 300), detalle: "Repuesto especial", foto: "/img/repuestos.webp" }); setEspecial(""); }}>
-          <h2 className="h3" style={{ fontSize: 20 }}>Agregar un repuesto que no está en el catálogo</h2>
+          <h2 className="h3" style={{ fontSize: 20 }}>Fabricación o repuesto especial</h2>
           <div style={{ display: "flex", gap: 10, flexWrap: "wrap" }}>
             <div className="field" style={{ flex: "1 1 240px" }}><label htmlFor="custom">Referencia o descripción</label><input id="custom" value={especial} onChange={(e) => setEspecial(e.target.value)} placeholder="Ej.: retenedor 45×62×8, banda A-42" /></div>
             <button className="btn" style={{ alignSelf: "end" }}>Agregar</button>

@@ -29,7 +29,7 @@ export async function POST(req: NextRequest) {
     if (cfg && cfg.tienda_activa === false) return json({ error: "La tienda en línea está en pausa. Pida su cotización por WhatsApp." }, 409);
     const mapa = new Map((prods ?? []).map((x) => [x.id, x]));
     const faltan = d.items.filter((i) => !mapa.has(i.id));
-    if (faltan.length) return json({ error: "Algunos productos ya no están disponibles para compra en línea. Actualice su bolsa.", faltan: faltan.map((f) => f.id) }, 409);
+    if (faltan.length) return json({ error: "Algunos productos ya no están disponibles para compra en línea. Actualice su carrito.", faltan: faltan.map((f) => f.id) }, 409);
     if (d.entrega === "envio" && !tarifa) return json({ error: "Elija una ciudad de destino válida." }, 422);
 
     const lineas = d.items.map((i) => { const x = mapa.get(i.id)!; return { x, cantidad: i.cantidad, precio: Number(x.precio), peso: Number(x.peso_kg ?? 0) }; });

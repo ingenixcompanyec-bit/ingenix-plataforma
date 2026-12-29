@@ -11,7 +11,7 @@ export function TilesCategorias({ cats, ps }: { cats: Categoria[]; ps: Producto[
       {cats.map((c) => {
         const n = ps.filter((p) => p.categoria_id === c.id).length;
         return (
-          <li key={c.id}><Link href={urlCategoria(c.id)}>
+          <li key={c.id}><Link href={urlCategoria(c.id)} className="spot">
             <span className="cat-tiles__txt"><strong>{c.nombre}</strong><span>{n ? `${n} ${n === 1 ? "producto" : "productos"}` : "Bajo pedido"} <Flechita /></span></span>
           </Link></li>
         );

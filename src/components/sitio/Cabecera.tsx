@@ -65,11 +65,11 @@ export function Cabecera({ grupos }: { grupos: GrupoMenu[] }) {
             <Link className="icon-btn" href="/contacto" aria-label="Contacto">
               <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a1 1 0 0 1-1 1A16 16 0 0 1 4 5a1 1 0 0 1 1-1Z" stroke="currentColor" strokeWidth="1.7" fill="none" strokeLinejoin="round" /></svg>
             </Link>
-            <Link className="icon-btn cart-btn" href="/cotizacion" aria-label={`Ver cotización (${n} ítems)`}>
+            <Link className="icon-btn cart-btn" href="/cotizacion" aria-label={`Ver cotización de servicios (${n} ítems)`}>
               <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M7 3h7l4 4v14H7z" stroke="currentColor" strokeWidth="1.7" fill="none" strokeLinejoin="round" /><path d="M10 11h6M10 15h6" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" /></svg>
               <span className="badge" hidden={!n}>{n}</span>
             </Link>
-            <Link className="icon-btn cart-btn" href="/bolsa" aria-label={`Ver bolsa de compra (${nb} artículos)`}>
+            <Link className="icon-btn cart-btn" href="/bolsa" aria-label={`Ver carrito de compras (${nb} artículos)`}>
               <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M5 8h14l-1 12H6z" stroke="currentColor" strokeWidth="1.7" fill="none" strokeLinejoin="round" /><path d="M9 8V6.5a3 3 0 0 1 6 0V8" stroke="currentColor" strokeWidth="1.7" fill="none" strokeLinecap="round" /></svg>
               <span className="badge" hidden={!nb}>{nb}</span>
             </Link>

@@ -9,13 +9,16 @@ export default async function Productos({ searchParams }: PageProps<"/admin/prod
   const sp = await searchParams;
   const cat = typeof sp.cat === "string" ? sp.cat : "";
   const { sb } = await requerirPersonal("admin");
-  const [{ data: cats }, { data: prods }, { data: lins }] = await Promise.all([
+  const [{ data: cats }, { data: prods }, { data: lins }, { data: alis }] = await Promise.all([
     sb.from("categorias").select("*").order("orden"),
     (() => { let q = sb.from("productos").select("*").order("orden"); if (cat) q = q.eq("categoria_id", cat); return q; })(),
     sb.from("lineas").select("*").order("orden"),
+    sb.from("aliados").select("nombre").eq("tipo", "marca").order("nombre"),
   ]);
   const nomLinea = (id: unknown) => (lins ?? []).find((l) => l.id === id)?.nombre ?? "sin línea";
-  const opciones = { categoria_id: (cats ?? []).map((c) => ({ valor: c.id, texto: c.nombre })) };
+  // Marca: una sola por producto. Lista = marcas del muro + las que ya usa algún producto.
+  const marcas = Array.from(new Set([...(alis ?? []).map((a) => String(a.nombre)), ...(prods ?? []).map((p) => p.marca).filter(Boolean).map(String)])).sort((a, b) => a.localeCompare(b, "es"));
+  const opciones = { categoria_id: (cats ?? []).map((c) => ({ valor: c.id, texto: c.nombre })), marca: marcas.map((m) => ({ valor: m, texto: m })) };
   return (
     <>
       <Encabezado titulo="Productos" />

@@ -41,7 +41,7 @@ export const bolsa = {
   agregar(it: Omit<ItemBolsa, "cantidad">, n = 1) {
     const l = b.leer(), ex = l.find((x) => x.clave === it.clave);
     b.guardar(ex ? l.map((x) => (x.clave === it.clave ? { ...it, cantidad: Math.min(10000, x.cantidad + n) } : x)) : [...l, { ...it, cantidad: n }]);
-    avisar(`${it.nombre} se agregó a su bolsa`, "/bolsa", "Ver bolsa");
+    avisar(`${it.nombre} se agregó a su carrito`, "/bolsa", "Ver carrito");
   },
   cantidad(clave: string, n: number) { b.guardar(b.leer().map((x) => (x.clave === clave ? { ...x, cantidad: Math.max(1, Math.min(10000, n || 1)) } : x))); },
   quitar(clave: string) { b.guardar(b.leer().filter((x) => x.clave !== clave)); },

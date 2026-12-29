@@ -29,7 +29,7 @@ export function Pie({ sitio, grupos }: { sitio: Sitio; grupos: GrupoMenu[] }) {
       <div className="foot-mid">
         {/* eslint-disable-next-line @next/next/no-img-element */}
         <Link href="/" aria-label="INGENIX, inicio"><img src="/logo.svg" alt="INGENIX" width={175} height={44} /></Link>
-        <Link className="btn" href="/cotizacion">Cotizar ahora</Link>
+        <Link className="btn" href="/servicios">Cotizar un servicio</Link>
       </div>
       <div className="foot-bot">
         <span>© {new Date().getFullYear()} INGENIX · Ambato, Ecuador{sitio.datos_de_ejemplo ? " · Datos de contacto de ejemplo" : ""} · Fotografías: Pexels (licencia libre)</span>

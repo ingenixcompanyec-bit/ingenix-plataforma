@@ -11,7 +11,7 @@ const dinero = (n: number) => "$" + n.toLocaleString("es-EC", { minimumFractionD
 const Check = () => <svg className="chk" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5" stroke="currentColor" strokeWidth="2.4" fill="none" strokeLinecap="round" strokeLinejoin="round" /></svg>;
 
 /** Botón «Agregar a la bolsa» (solo para productos con precio publicado). */
-export function BotonComprar({ item, cantidad = 1, clase = "btn", texto = "Agregar a la bolsa" }: { item: Omit<ItemBolsa, "cantidad">; cantidad?: number; clase?: string; texto?: string }) {
+export function BotonComprar({ item, cantidad = 1, clase = "btn", texto = "Agregar al carrito" }: { item: Omit<ItemBolsa, "cantidad">; cantidad?: number; clase?: string; texto?: string }) {
   const [ok, setOk] = useState(false);
   useEffect(() => { if (!ok) return; const t = setTimeout(() => setOk(false), 1800); return () => clearTimeout(t); }, [ok]);
   return (
@@ -56,7 +56,7 @@ export function Bolsa({ tarifas, iva, gratisDesde, retiro, payphone, activa, can
   const [metodo, setMetodo] = useState<"payphone" | "transferencia">(payphone ? "payphone" : "transferencia");
   const [d, setD] = useState<Campos>(VACIO);
   const [errores, setErrores] = useState<Record<string, string[]>>({});
-  const [error, setError] = useState(cancelado ? "El pago se canceló. Su bolsa sigue guardada: puede intentarlo de nuevo." : "");
+  const [error, setError] = useState(cancelado ? "El pago se canceló. Su carrito sigue guardado: puede intentarlo de nuevo." : "");
   const [enviando, setEnviando] = useState(false);
 
   const provincias = useMemo(() => [...new Set(tarifas.map((t) => t.provincia))], [tarifas]);
@@ -92,7 +92,7 @@ export function Bolsa({ tarifas, iva, gratisDesde, retiro, payphone, activa, can
 
   if (!items.length) return (
     <div className="bolsa-vacia">
-      <h2>Su bolsa está vacía</h2>
+      <h2>Su carrito está vacío</h2>
       <p>Los productos con precio publicado se pueden comprar en línea. Para el resto, pida una cotización.</p>
       <div className="row"><Link className="btn" href="/productos">Ver productos</Link><Link className="btn ghost" href="/cotizacion">Ir a mi cotización</Link></div>
     </div>
@@ -103,7 +103,7 @@ export function Bolsa({ tarifas, iva, gratisDesde, retiro, payphone, activa, can
       <div className="bolsa-main">
         {paso === "bolsa" ? (
           <>
-            <h2 className="bolsa-h">Revise su bolsa <span>{n} {n === 1 ? "artículo" : "artículos"}</span></h2>
+            <h2 className="bolsa-h">Su carrito <span>{n} {n === 1 ? "artículo" : "artículos"}</span></h2>
             <ul className="bolsa-lista">
               {items.map((i) => (
                 <li key={i.clave}>
@@ -122,7 +122,7 @@ export function Bolsa({ tarifas, iva, gratisDesde, retiro, payphone, activa, can
           </>
         ) : (
           <form className="pago-form" onSubmit={pagar} noValidate>
-            <button type="button" className="volver" onClick={() => setPaso("bolsa")}>‹ Volver a la bolsa</button>
+            <button type="button" className="volver" onClick={() => setPaso("bolsa")}>‹ Volver al carrito</button>
             <h2 className="bolsa-h">Datos de facturación</h2>
             <div className="two">{campo("nombre", "Nombre o razón social", { autoComplete: "name", required: true })}{campo("identificacion", "Cédula o RUC", { inputMode: "numeric", maxLength: 13, required: true })}</div>
             <div className="two">{campo("email", "Correo electrónico", { type: "email", autoComplete: "email", required: true })}{campo("telefono", "Teléfono celular", { type: "tel", autoComplete: "tel", required: true })}</div>

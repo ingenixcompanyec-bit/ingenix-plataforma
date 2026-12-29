@@ -1,4 +1,6 @@
-import { Cobertura, Flecha, Hero, InformeEjemplo, Intro, Tarjeta, img } from "@/components/sitio/Piezas";
+import Link from "next/link";
+import { Cobertura, Flecha, InformeEjemplo } from "@/components/sitio/Piezas";
+import { Magnetico, PalabraRotativa } from "@/components/sitio/Dinamico";
 import { aliados, sitio } from "@/lib/datos";
 
 export default async function Inicio() {
@@ -6,14 +8,32 @@ export default async function Inicio() {
   const logos = marcas.filter((m) => m.logo_url);
   return (
     <>
-      <Hero ruta={[["/", "Mantenimiento predictivo y repuestos"]]} titulo={s.hero_titulo || "Que ninguna máquina se detenga por sorpresa"} foto={s.hero_imagen_url || img("hero")} />
-      <Intro lead={s.hero_texto || "Medimos la condición real de sus equipos con termografía, vibraciones, aislamiento, ultrasonido, análisis de gases de combustión y escaneo 3D, convertimos esos datos en decisiones de mantenimiento claras y le suministramos los repuestos y equipos correctos de varias marcas. Todo con un solo aliado, cerca de su planta."} titulo="¿Necesita asesoría técnica?">
-        <Flecha href="/contacto">Hable con un ingeniero de INGENIX</Flecha>
-      </Intro>
-      <section id="s-serv" style={{ paddingTop: 0 }}><div className="wrap cards3">
-        <Tarjeta foto={img("vibraciones")} kicker="Monitoreo de condición" titulo="Detecte la falla antes de que detenga su línea" texto="Termografía, vibraciones, aislamiento y ultrasonido en una sola visita, con un informe priorizado en 48 horas hábiles." href="/servicios" enlace="Explore el monitoreo de condición" />
-        <Tarjeta foto={img("rodamientos")} kicker="Repuestos y equipos" titulo="El repuesto correcto, elegido a partir de la medición" texto="Rodamientos, bandas, retenedores, filtros, repuestos específicos y maquinaria de varias marcas, con garantía y trazabilidad." href="/productos" enlace="Explore el catálogo" />
-        <Tarjeta foto={img("planes")} kicker="Ingeniería de mantenimiento" titulo="Un plan que su equipo pueda cumplir" texto="Planes preventivos y predictivos basados en la criticidad de sus activos y en sus modos de falla reales." href="/servicios/planes" enlace="Explore los planes de mantenimiento" />
+      <section className="hx">
+        <div className="wrap hx-in">
+          <p className="hx-pill"><i aria-hidden="true" />Mantenimiento predictivo · Repuestos · Ambato</p>
+          <h1 className="hx-t">Que ninguna máquina<br />se detenga por <PalabraRotativa palabras={["sorpresa", "calor", "vibración", "desgaste", "un rodamiento"]} /></h1>
+          <p className="hx-lead">Medimos, diagnosticamos y le entregamos el repuesto correcto. Todo con un solo aliado, cerca de su planta.</p>
+          <div className="hx-acts">
+            <Magnetico href="/servicios">Cotizar un servicio</Magnetico>
+            <Magnetico href="/productos" clase="btn ghost">Comprar repuestos</Magnetico>
+          </div>
+        </div>
+        <div className="hx-chips" aria-hidden="true">
+          <span style={{ "--x": "72%", "--y": "16%", "--d": "0s" } as React.CSSProperties}>ΔT 38 °C</span>
+          <span style={{ "--x": "86%", "--y": "30%", "--d": "-2s" } as React.CSSProperties}>7,1 mm/s</span>
+          <span style={{ "--x": "80%", "--y": "58%", "--d": "-4s" } as React.CSSProperties}>IR 5,4 GΩ</span>
+          <span style={{ "--x": "90%", "--y": "76%", "--d": "-1s" } as React.CSSProperties}>O₂ 3,2 %</span>
+          <span style={{ "--x": "70%", "--y": "84%", "--d": "-3s" } as React.CSSProperties}>+9 dB</span>
+        </div>
+      </section>
+      <div className="cinta" aria-hidden="true"><div>
+        {[0, 1].map((k) => <span key={k}>Termografía ✦ Vibraciones ✦ Ultrasonido ✦ Aislamiento ✦ Gases de combustión ✦ Escaneo 3D ✦ Planes de mantenimiento ✦ Rodamientos ✦ Filtros ✦ Bandas ✦ </span>)}
+      </div></div>
+      <section id="s-serv"><div className="wrap bento">
+        <Link href="/servicios" className="bento-c spot b1"><small>01 · Servicios</small><h2>Detecte la falla antes de que detenga su línea</h2><p>Termografía, vibraciones, ultrasonido, aislamiento y gases, con informe en 48 horas.</p><span className="bento-go">Cotizar servicios →</span></Link>
+        <Link href="/productos" className="bento-c spot b2"><small>02 · Tienda</small><h2>Repuestos con precio y envío a todo el país</h2><p>Rodamientos, filtros, bandas, retenedores y más, de las marcas que conoce.</p><span className="bento-go">Ver productos →</span></Link>
+        <Link href="/servicios/planes" className="bento-c spot b3"><small>03 · Ingeniería</small><h2>Un plan que su equipo pueda cumplir</h2><span className="bento-go">Planes de mantenimiento →</span></Link>
+        <Link href="/servicios/gases-calderas" className="bento-c spot b4"><small>Nuevo</small><h2>Análisis de gases en calderas</h2><span className="bento-go">Conocer →</span></Link>
       </div></section>
       {logos.length > 0 && (
         <section id="s-marcas" style={{ paddingTop: 0 }}><div className="wrap">

@@ -3,12 +3,11 @@ import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { ComprarProducto } from "@/components/sitio/Tienda";
-import { AgregarProducto } from "@/components/sitio/AgregarProducto";
 import { EsquemaRodamiento } from "@/components/sitio/EsquemaRodamiento";
 import { Flecha, Migas } from "@/components/sitio/Piezas";
-import { categoria, marcasDeProducto, producto, productos, type Producto } from "@/lib/datos";
+import { categoria, marcasDeProducto, producto, productos, sitio, type Producto } from "@/lib/datos";
 import { MarcaFicha } from "@/components/sitio/Marcas";
-import { dinero } from "@/lib/formato";
+import { dinero, enlaceWhatsapp } from "@/lib/formato";
 import { urlCategoria, urlProducto } from "@/lib/urls";
 
 export const revalidate = 60;
@@ -33,7 +32,7 @@ export default async function FichaProducto({ params }: PageProps<"/productos/[c
   const { cat: catId, item } = await params;
   const [p, cat] = await Promise.all([producto(catId, item), categoria(catId)]);
   if (!p) notFound();
-  const marcas = await marcasDeProducto(p.marca, p.categoria_id);
+  const [marcas, s] = await Promise.all([marcasDeProducto(p.marca, p.categoria_id), sitio()]);
   const foto = p.imagen_url || null; // solo fotos reales del producto: sin fotos de stock
   const nombre = [p.nombre, p.referencia].filter(Boolean).join(" ");
   const esp = (p.especificaciones ?? []).filter((s) => s.s !== "Nota");
@@ -61,13 +60,17 @@ export default async function FichaProducto({ params }: PageProps<"/productos/[c
           {p.especificacion && <p className="ficha-dim">{p.especificacion}</p>}
           {p.mostrar_precio && p.precio != null
             ? <p className="ficha-precio">{dinero(p.precio)} <small>+ IVA</small></p>
-            : <p className="ficha-nota">Precio a confirmar: agréguelo a su pedido y le respondemos con el valor y el plazo.</p>}
+            : <p className="ficha-precio ficha-precio--pend">Precio por confirmar</p>}
           {p.mostrar_precio && p.precio != null ? (
             <>
               <ComprarProducto item={{ clave: p.id, ref: p.referencia ?? p.nombre, nombre: p.nombre, foto, url: urlProducto(p), precio: Number(p.precio), peso: Number(p.peso_kg ?? 0) }} />
-              <p className="ficha-nota">¿Necesita volumen o crédito? <a href="/cotizacion">Pida una cotización</a>.</p>
             </>
-          ) : <AgregarProducto id={p.id} nombre={nombre} detalle={`${cat?.nombre ?? ""}${p.especificacion ? " · " + p.especificacion : ""}`} foto={foto} />}
+          ) : (
+            <div className="ficha-acts">
+              <a className="btn" href={enlaceWhatsapp(s.whatsapp_numero, `Hola INGENIX, quisiera el precio y disponibilidad de ${nombre}${p.marca ? ` (${p.marca})` : ""}.`)} target="_blank" rel="noopener">Consultar precio por WhatsApp</a>
+              <p className="ficha-nota">En cuanto tenga precio publicado podrá comprarlo aquí y agregarlo a su carrito.</p>
+            </div>
+          )}
           <ul className="ficha-pros">
             <li>Originales o de calidad equivalente certificada</li>
             <li>Envío a todo el Ecuador desde Ambato</li>

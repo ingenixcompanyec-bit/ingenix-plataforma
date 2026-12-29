@@ -5,8 +5,7 @@ import { useMemo, useState } from "react";
 import type { Categoria, Producto } from "@/lib/datos";
 import { dinero } from "@/lib/formato";
 import { urlCategoria, urlProducto } from "@/lib/urls";
-import { BotonAgregar, Cantidad, Segmentado } from "./Interactivos";
-import { BotonComprar } from "./Tienda";
+import { Segmentado } from "./Interactivos";
 
 type Col = { sim: string; nombre: string; uni: string };
 const num = (v: string) => Number(v.replace(/\./g, "").replace(",", "."));
@@ -81,30 +80,28 @@ export function Catalogo({ categorias, productos, inicial, fija = false }: { cat
                 <button type="button" aria-pressed={vista === "tabla"} onClick={() => setVista("tabla")}>Tabla técnica</button>
                 <button type="button" aria-pressed={vista === "tarjetas"} onClick={() => setVista("tarjetas")}>Tarjetas</button>
               </div>
-            ) : <p className="note">La marca, el precio y el plazo se confirman en la cotización.</p>}
+            ) : null}
           </div>
           {!lista.length ? (
             <div className="empty">
               <p style={{ marginBottom: 16 }}>No encontramos productos con esos filtros.</p>
               <div style={{ display: "flex", gap: 12, justifyContent: "center", flexWrap: "wrap" }}>
-                <Link className="btn" href="/cotizacion">Pedirlo como repuesto especial</Link>
+                <Link className="btn" href="/contacto">Consultar por otro producto</Link>
                 <button className="btn ghost" onClick={limpiar}>Quitar filtros</button>
               </div>
             </div>
           ) : vista === "tabla" && cols.length ? (
             <div className="tabla-tec" role="region" aria-label="Tabla técnica" tabIndex={0}>
               <table>
-                <thead><tr><th scope="col">Designación</th><th scope="col">Marca</th>{cols.map((c) => <th scope="col" key={c.sim} title={c.nombre}>{c.sim}{c.uni && <small> {c.uni}</small>}</th>)}{conPrecio && <th scope="col">Precio <small>+ IVA</small></th>}<th scope="col"><span className="sr">Agregar</span></th></tr></thead>
+                <thead><tr><th scope="col">Designación</th><th scope="col">Marca</th>{cols.map((c) => <th scope="col" key={c.sim} title={c.nombre}>{c.sim}{c.uni && <small> {c.uni}</small>}</th>)}{conPrecio && <th scope="col">Precio <small>+ IVA</small></th>}<th scope="col"><span className="sr">Detalle</span></th></tr></thead>
                 <tbody>
                   {lista.map((p) => (
                     <tr key={p.id}>
                       <th scope="row"><Link href={urlProducto(p)}>{p.referencia ?? p.nombre}</Link></th>
-                      <td className="td-marca">{p.marca ?? "Multimarca"}</td>
+                      <td className="td-marca">{p.marca ?? "—"}</td>
                       {cols.map((c) => <td key={c.sim}>{valor(p, c.sim) || "—"}</td>)}
-                      {conPrecio && <td>{p.mostrar_precio && p.precio != null ? dinero(p.precio) : "Consultar"}</td>}
-                      <td>{p.mostrar_precio && p.precio != null
-                        ? <BotonComprar clase="btn sm" texto="Comprar" item={itemBolsa(p, p.imagen_url || catDe[p.categoria_id]?.imagen_url || null)} />
-                        : <BotonAgregar clase="btn sm ghost" texto="Cotizar" cantidad={1} item={item(p, catDe[p.categoria_id]?.nombre ?? "", p.imagen_url || catDe[p.categoria_id]?.imagen_url || null)} />}</td>
+                      {conPrecio && <td>{p.mostrar_precio && p.precio != null ? dinero(p.precio) : "Por confirmar"}</td>}
+                      <td><Link href={urlProducto(p)} className="btn sm ghost">Ver detalles</Link></td>
                     </tr>
                   ))}
                 </tbody>
@@ -113,7 +110,7 @@ export function Catalogo({ categorias, productos, inicial, fija = false }: { cat
             </div>
           ) : (
             <div className="products">
-              {lista.map((p) => <Tarjeta key={p.id} p={p} foto={p.imagen_url || catDe[p.categoria_id]?.imagen_url || null} cat={catDe[p.categoria_id]?.nombre ?? ""} />)}
+              {lista.map((p) => <Tarjeta key={p.id} p={p} />)}
             </div>
           )}
         </div>
@@ -122,32 +119,19 @@ export function Catalogo({ categorias, productos, inicial, fija = false }: { cat
   );
 }
 
-const item = (p: Producto, cat: string, foto: string | null) => ({
-  clave: `p:${p.id}`, tipo: "producto" as const, ref: p.id, nombre: [p.nombre, p.referencia].filter(Boolean).join(" "),
-  detalle: `${cat}${p.especificacion ? " · " + p.especificacion : ""}`, foto,
-});
-
-const itemBolsa = (p: Producto, foto: string | null) => ({
-  clave: p.id, ref: p.referencia ?? p.nombre, nombre: p.nombre, foto, url: urlProducto(p), precio: Number(p.precio), peso: Number(p.peso_kg ?? 0),
-});
-
-function Tarjeta({ p, foto, cat }: { p: Producto; foto: string | null; cat: string }) {
-  const [n, setN] = useState(1);
+function Tarjeta({ p }: { p: Producto }) {
   const url = urlProducto(p);
+  const conPrecio = p.mostrar_precio && p.precio != null;
   return (
-    <article className="prod">
+    <article className="prod spot">
       <div className="body">
-        <div className="ref">{p.referencia && <span>{p.referencia}</span>}<span className="prod-marca">{p.marca ?? "Multimarca"}</span></div>
+        <div className="ref">{p.referencia && <span>{p.referencia}</span>}{p.marca && <span className="prod-marca">{p.marca}</span>}</div>
         <h3><Link href={url} className="prod-link">{p.nombre}</Link></h3>
         <p>{[p.especificacion, p.aplicacion].filter(Boolean).join(" · ")}</p>
-        <Link href={url} className="ficha-link">{p.especificaciones?.length ? "Ver ficha técnica" : "Ver detalle"}</Link>
-        {p.mostrar_precio && p.precio != null && <p className="precio">{dinero(p.precio)} <small className="note">+ IVA</small></p>}
       </div>
       <div className="act">
-        <Cantidad valor={n} cambiar={setN} etiqueta={`Cantidad de ${p.nombre}`} />
-        {p.mostrar_precio && p.precio != null
-          ? <BotonComprar clase="btn sm" texto="Agregar" cantidad={n} item={itemBolsa(p, foto)} />
-          : <BotonAgregar clase="btn sm ghost" texto="Cotizar" cantidad={n} item={item(p, cat, foto)} />}
+        <span className="precio">{conPrecio ? <>{dinero(p.precio!)} <small className="note">+ IVA</small></> : <small className="note">Precio por confirmar</small>}</span>
+        <Link href={url} className="btn sm">Ver detalles</Link>
       </div>
     </article>
   );

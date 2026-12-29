@@ -3,7 +3,7 @@ import { Bolsa } from "@/components/sitio/Tienda";
 import { envios, sitio } from "@/lib/datos";
 import { payphoneConfigurado } from "@/lib/payphone";
 
-export const metadata: Metadata = { title: "Bolsa de compra", robots: { index: false }, alternates: { canonical: "/bolsa" } };
+export const metadata: Metadata = { title: "Carrito de compras", robots: { index: false }, alternates: { canonical: "/bolsa" } };
 
 export default async function PaginaBolsa({ searchParams }: PageProps<"/bolsa">) {
   const [s, e, sp] = await Promise.all([sitio(), envios(), searchParams]);
