@@ -727,3 +727,46 @@ section .kicker{display:block;font-size:14px;font-weight:600;color:var(--blue);m
 .prod .act .precio{line-height:1.2}
 .prod .act .precio .note{white-space:nowrap}
 main h2{font-weight:600;letter-spacing:-.035em;color:#15161b}
+
+/* ---------- Portada fundida con la barra superior + más animación (2026-12-29) ---------- */
+:root{--hdr:76px}
+@media (max-width:640px){:root{--hdr:64px}}
+/* En páginas con portada clara, la barra es transparente arriba y se vuelve vidrio al bajar */
+body:has(.pagina>.hx:first-child,.pagina>.hero-min:first-child) .top:not(.scrolled){background:transparent;backdrop-filter:none;-webkit-backdrop-filter:none;border-bottom-color:transparent}
+body:has(.pagina>.hx:first-child,.pagina>.hero-min:first-child) .top{transition:background .5s ease,backdrop-filter .5s ease,border-color .5s ease,box-shadow .5s ease}
+body:has(.pagina>.hx:first-child,.pagina>.hero-min:first-child) .top.scrolled{box-shadow:0 8px 30px -20px rgba(17,20,40,.35)}
+.pagina>.hx:first-child,.pagina>.hero-min:first-child{margin-top:calc(var(--hdr) * -1)}
+.pagina>.hx:first-child{padding-top:calc(clamp(56px,10vw,140px) + var(--hdr))}
+.pagina>.hero-min:first-child{padding-top:calc(clamp(40px,6vw,80px) + var(--hdr))}
+/* Aurora: manchas de color que se mueven lento detrás de la portada */
+.hx::before,.hx::after,.hero-min{isolation:isolate}
+.hx::before,.hx::after{content:"";position:absolute;z-index:0;border-radius:50%;filter:blur(60px);opacity:.55;pointer-events:none;will-change:transform}
+.hx::before{width:46vw;height:46vw;max-width:640px;max-height:640px;left:-10vw;top:-18vw;background:radial-gradient(circle,rgba(79,195,232,.55),transparent 65%);animation:aurora1 18s ease-in-out infinite alternate}
+.hx::after{width:52vw;height:52vw;max-width:720px;max-height:720px;right:-14vw;top:4vw;background:radial-gradient(circle,rgba(35,64,255,.32),transparent 65%);animation:aurora2 22s ease-in-out infinite alternate}
+@keyframes aurora1{to{transform:translate(18vw,10vw) scale(1.15)}}
+@keyframes aurora2{to{transform:translate(-16vw,8vw) scale(.9)}}
+.hero-min{position:relative;overflow-x:clip;overflow-y:visible;background:none}
+.hero-min::before{content:"";position:absolute;z-index:-1;inset:-40% -10% auto auto;width:60vw;height:60vw;max-width:760px;max-height:760px;border-radius:50%;background:radial-gradient(circle,rgba(35,64,255,.13),transparent 62%);filter:blur(40px);animation:aurora2 24s ease-in-out infinite alternate}
+/* Parallax de los datos flotantes con el mouse */
+.hx-chips{position:absolute;inset:0;transform:translate3d(calc(var(--px,0) * -26px),calc(var(--py,0) * -18px),0);transition:transform .6s cubic-bezier(.2,.8,.2,1)}
+/* Transición entre páginas más rica */
+@keyframes pagina{from{opacity:0;transform:translateY(14px);filter:blur(6px)}to{opacity:1;transform:none;filter:none}}
+/* Títulos de sección: se revelan como una cortina */
+.js main h2.rv{opacity:1;clip-path:inset(0 0 100% 0);transform:translateY(18px);transition:clip-path 1s cubic-bezier(.2,.8,.2,1),transform 1s cubic-bezier(.2,.8,.2,1)}
+.js main h2.rv.in{clip-path:inset(0 0 -12% 0);transform:none}
+/* Enlaces con flecha: la flecha avanza */
+.arrow::before{transition:transform .3s cubic-bezier(.2,.8,.2,1)}
+.arrow:hover::before{transform:translateX(5px)}
+.arrow:hover span{text-decoration:none;background:linear-gradient(currentColor,currentColor) 0 100%/100% 1.5px no-repeat}
+.arrow span{background:linear-gradient(currentColor,currentColor) 0 100%/0 1.5px no-repeat;transition:background-size .35s cubic-bezier(.2,.8,.2,1)}
+/* Brillo que cruza los botones */
+.btn{position:relative;overflow:hidden}
+.btn::after{content:"";position:absolute;inset:0;transform:translateX(-120%) skewX(-20deg);background:linear-gradient(90deg,transparent,rgba(255,255,255,.35),transparent);pointer-events:none}
+.btn:hover::after{transform:translateX(120%) skewX(-20deg);transition:transform .8s ease}
+/* Tarjetas de producto y categorías: elevación suave */
+.prod{transition:transform .4s cubic-bezier(.2,.8,.2,1),box-shadow .4s}
+.prod:hover{transform:translateY(-4px);box-shadow:0 24px 48px -28px rgba(17,20,40,.35)}
+/* Logos: aparecen y se elevan al pasar */
+.marquee img{transition:transform .3s,opacity .3s}
+.marquee li:hover img{transform:scale(1.12);opacity:1}
+@media (prefers-reduced-motion:reduce){.hx::before,.hx::after,.hero-min::before{animation:none}.hx-chips{transform:none}.js main h2.rv{clip-path:none;transform:none}.btn::after{display:none}.pagina{animation:none}}

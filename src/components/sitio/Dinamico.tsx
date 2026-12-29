@@ -37,6 +37,8 @@ export function EfectosGlobales() {
     const barra = document.getElementById("progreso");
     const scroll = () => { if (barra) barra.style.transform = `scaleX(${Math.min(1, scrollY / Math.max(1, document.documentElement.scrollHeight - innerHeight))})`; };
     const luz = (e: PointerEvent) => {
+      const hx = document.querySelector<HTMLElement>(".hx");
+      if (hx && e.pointerType === "mouse" && !quieto()) { hx.style.setProperty("--px", String(e.clientX / innerWidth - 0.5)); hx.style.setProperty("--py", String(e.clientY / innerHeight - 0.5)); }
       const el = (e.target as HTMLElement | null)?.closest<HTMLElement>(".spot"); if (!el) return;
       const b = el.getBoundingClientRect();
       el.style.setProperty("--mx", `${e.clientX - b.left}px`); el.style.setProperty("--my", `${e.clientY - b.top}px`);
